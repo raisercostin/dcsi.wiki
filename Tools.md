@@ -1,4 +1,5 @@
-- local dev tools
+# Local Dev Tools
+
     - tools 
         - ide 
             - eclipse jee neon 4.6
@@ -58,3 +59,21 @@
     - java 
         - jdk8u131 - Java SE Development Kit
             - [~ oracle.com &gt; Technetwork &gt; Java &gt; Javase &gt; Downloads &gt; Jdk8-downloads-2133151 ](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
+# Infrastructure
+- servers
+  - build
+    - travis
+    - jenkins
+  - code quality
+    - Codacy
+    - codecov
+- colaboration
+  - wiki
+  - google drive
+  - scm (git)
+    - public
+    - private
+  - others
+    - doodle
+    - roweb static pages
