@@ -3,8 +3,8 @@
 ## Resources
 - private chat on slack - https://dcsi-team.slack.com
 - working space
-  - sources - https://github.com/raisercostin/dcsi.git
   - this wiki - https://github.com/raisercostin/dcsi.wiki.git
+  - sources - https://github.com/raisercostin/dcsi.git
   - sources (branches by team)
     - ship1 - https://github.com/raisercostin/dcsi/tree/team/intern-ship1
     - ship2 - https://github.com/raisercostin/dcsi/tree/team/intern-ship2
