@@ -1,1 +1,72 @@
-Welcome to the dcsi wiki!
+# Internship Java for Enterprise Security
+
+## Resources
+- private chat on slack - https://dcsi-team.slack.com
+- working space
+  - sources - https://github.com/raisercostin/dcsi.git
+  - this wiki - https://github.com/raisercostin/dcsi.wiki.git
+- Internship
+  - announcement - https://junio.ro/jobs/i-ittelecom-j-internship-java-for-enterprise-security-c-roweb-development-00197
+  - test - https://www.roweb.ro/internship.html
+
+## Tools
+- local dev tools
+    - tools 
+        - ide 
+            - eclipse jee neon 4.6
+                - [~ https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip ](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip) 
+        - build 
+            - maven-3.5.0
+                - [~ mirrors.hostingromania.ro &gt; Apache.org &gt; Maven &gt; Maven-3 &gt; 3.5.0 &gt; Binaries &gt; Apache-maven-3.5.0-bin ](http://mirrors.hostingromania.ro/apache.org/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip)
+        - scm 
+            - git-2.13.0
+                - [~ https://github.com/git-for-windows/git/releases/download/v2.13.0.windows.1/Git-2.13.0-64-bit.exe ](https://github.com/git-for-windows/git/releases/download/v2.13.0.windows.1/Git-2.13.0-64-bit.exe)
+                - +linux tools 
+            - windows 
+                - tortoisegit-2.4.0.2
+                    - [~ https://download.tortoisegit.org/tgit/2.4.0.0/TortoiseGit-2.4.0.2-64bit.msi ](https://download.tortoisegit.org/tgit/2.4.0.0/TortoiseGit-2.4.0.2-64bit.msi)
+        - editor 
+            - sublime 
+                - [~ https://www.sublimetext.com/ ](https://www.sublimetext.com/)
+    - shell 
+        - windows 
+            - cmder 
+                - [~ cmder.net ](http://cmder.net/)
+        - linux 
+            - bash 
+        - osx 
+            - bash 
+    - ofm - ortodox file manager 
+        - windows 
+            - totalcmd
+        - *nix 
+            - mc
+        - * java 
+            - trolcommander
+    - package manager 
+        - windows 
+            - chocolatey 
+        - osx 
+            - brew+cask 
+        - ubuntu 
+            - apt-get 
+    - remote shell 
+        - windows 
+            - mobaxterm
+                - [~ mobaxterm.mobatek.net ](http://mobaxterm.mobatek.net/)
+                    - ssh 
+            - putty
+                - ssh 
+            - winscp
+                - file transfer 
+    - virtualization 
+        - docker
+            - light virtual environment 
+        - vagrant
+            - vm manager and provisioning 
+        - virtualbox
+            - free virtual machine 
+- language 
+    - java 
+        - jdk8u131 - Java SE Development Kit
+            - [~ oracle.com &gt; Technetwork &gt; Java &gt; Javase &gt; Downloads &gt; Jdk8-downloads-2133151 ](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
