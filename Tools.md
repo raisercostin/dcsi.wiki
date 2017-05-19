@@ -26,7 +26,7 @@
             - bash 
     - ofm - ortodox file manager 
         - windows 
-            - totalcmd
+            - totalcmd - https://www.ghisler.com/download.htm
         - *nix 
             - mc
         - * java 
