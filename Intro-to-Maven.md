@@ -18,21 +18,21 @@ mvn archetype:generate
 
 ## Others
 - Windows
-> cd \dev\apache-maven
-> cd mvn-workspace
-> dir ..\
-> mvn archetype:generate
-> dir
-> mvn help:effective-pom
-> cd ship1
-> mvn help:effective-pom
-> mvn test
-> mvn clean
-> mvn test
-> mvn eclipse
-> mvn eclipse:help
-> mvn eclipse:eclipse
-> mvn run
-> mvn exec:java
-> mvn exec:java -DmainClass=ro.dcsi.internship.App
-> mvn exec:java -Dexec.mainClass=ro.dcsi.internship.App
+```
+cd \dev\apache-maven
+cd mvn-workspace
+dir ..\
+mvn archetype:generate
+dir
+mvn help:effective-pom
+cd ship1
+mvn help:effective-pom
+mvn test
+mvn clean
+mvn test
+mvn eclipse
+mvn eclipse:help
+mvn eclipse:eclipse
+mvn run
+mvn exec:java -Dexec.mainClass=ro.dcsi.internship.App
+```
