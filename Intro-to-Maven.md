@@ -5,7 +5,18 @@ http://mirror.evowise.com/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0
 ## Windows
 - don't forget to add `..\apache-maven\bin` to your PATH environment variable.
 
-## WIP: Commands
+# Create sample java maven project
+
+```
+mvn archetype:generate
+> template: maven-archetype-quickstart:1.1
+> groupId: ro.dcsi.internship
+> artifactId: ship2
+> version: 1.0-SNAPSHOT
+> package: ro.dcsi.internship
+```
+
+## Others
 - Windows
 > cd \dev\apache-maven
 > cd mvn-workspace
