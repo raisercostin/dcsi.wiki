@@ -1,10 +1,11 @@
 # Local Dev Tools
 
-    - tools 
-        - ide 
-            - eclipse jee neon 4.6
-                - [~ https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip ](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip) 
-        - build 
+- tools 
+  - ide 
+    - eclipse jee neon 4.6
+     - [~ https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip ](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip) 
+    - build 
+
             - [[Intro to Maven]] - maven-3.5.0
         - scm 
             - git-2.13.0
