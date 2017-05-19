@@ -1,4 +1,4 @@
-* [[about lucian]]
+* [[about Lucian]]
 * [[About Costin]]
 * [[About Gabriel]]
 * [[About Cosmin]]
