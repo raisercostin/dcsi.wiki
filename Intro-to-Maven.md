@@ -9,7 +9,8 @@ http://mirror.evowise.com/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0
 
 ```
 mvn archetype:generate
-> template: maven-archetype-quickstart:1.1
+> template: maven-archetype-quickstart
+> version: 1.1
 > groupId: ro.dcsi.internship
 > artifactId: ship2
 > version: 1.0-SNAPSHOT
