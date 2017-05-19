@@ -5,8 +5,7 @@
             - eclipse jee neon 4.6
                 - [~ https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip ](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip) 
         - build 
-            - maven-3.5.0
-                - [~ mirrors.hostingromania.ro &gt; Apache.org &gt; Maven &gt; Maven-3 &gt; 3.5.0 &gt; Binaries &gt; Apache-maven-3.5.0-bin ](http://mirrors.hostingromania.ro/apache.org/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip)
+            - [[Intro to Maven]] - maven-3.5.0
         - scm 
             - git-2.13.0
                 - [~ https://github.com/git-for-windows/git/releases/download/v2.13.0.windows.1/Git-2.13.0-64-bit.exe ](https://github.com/git-for-windows/git/releases/download/v2.13.0.windows.1/Git-2.13.0-64-bit.exe)
