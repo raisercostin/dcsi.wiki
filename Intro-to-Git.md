@@ -7,4 +7,54 @@
   * [pdf](http://files.zeroturnaround.com/pdf/zt_git_cheat_sheet.pdf)
   * [article](https://zeroturnaround.com/rebellabs/git-commands-and-best-practices-cheat-sheet)
   ![thanks to JRebel](https://zeroturnaround.com/wp-content/uploads/2016/02/Git-Cheat-Sheet-pdf-v2.png)
-
+* some useful commands
+  ```
+  git add *App.java
+  git add *AppTest.java
+  git add -A
+  git add .gitignore 
+  git add App.java
+  git add README.md 
+  git branch -a
+  git checkout -b user/costin
+  git checkout -b user/costin-madalin
+  git checkout -b user/costin-ship3
+  git checkout -b user/costin-ship3b
+  git checkout master
+  git checkout user-Andrei
+  git checkout user-Gabi
+  git checkout user-Gabriel
+  git checkout user-Lucian
+  git checkout user-Madalin
+  git checkout user-Stefan
+  git checkout user-Victor
+  git checkout user-Victor\
+  git checkout user/costin-ship3
+  git clone https://github.com/raisercostin/dcsi.git
+  git clone https://github.com/raisercostin/dcsi.git ship2
+  git clone https://github.com/raisercostin/dcsi.git ship3
+  git commit
+  git commit -am "add backlog"
+  git commit -am "restructure/refactor"
+  git commit -m "read users"
+  git commit -m "refactored"
+  git config --global credential.helper wincred
+  git config --global user.email "raisercostin@gmail.com"
+  git config --global user.name "raisercostin"
+  git fetch
+  git merge user/costin
+  git merge user/costin-ship3
+  git merge user/costin-ship3b
+  git pull
+  git push
+  git push --set-upstream origin user/costin-madalin
+  git push --set-upstream origin user/costin-ship3
+  git push --set-upstream origin user/costin-ship3b
+  git push --set-upstream origin user/costin-ship3c
+  git push --set-upstream origin user/costin
+  git status
+  mvn compile
+  mvn eclipse:eclipse
+  mvn eclipse:eclipse -DdownloadSources
+  mvn test
+  ```
