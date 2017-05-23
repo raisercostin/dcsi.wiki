@@ -28,8 +28,8 @@
     - ofm - ortodox file manager 
         - windows 
             - totalcmd - https://www.ghisler.com/download.htm
-        - *nix 
-            - mc
+            - FAR [http://farmanager.com/](http://farmanager.com/)
+        - mc
         - * java 
             - trolcommander
     - package manager 
@@ -47,7 +47,7 @@
             - putty
                 - ssh 
             - winscp
-                - file transfer 
+                - file transfer (covered by Total Commander as well)
     - virtualization 
         - docker
             - light virtual environment 
