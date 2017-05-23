@@ -25,6 +25,7 @@
       * [[Convention Over Configuration]]
       * [[Continuous Integration]]
       * [[Continuous Delivery]]
+      * [[Code License]]
     * Smells
       * [[Global State]]
   * [[Tools]]
