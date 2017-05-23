@@ -3,7 +3,7 @@
 * [[Refactoring]]
 * [[Technical Debt]]
 * Idioms 
-  * [[Java Exception Handling]]
+  * [[idiom:Java Exception Handling]]
 * Principles
   * [[principle:PLS]] - Principle of Least Surprise
   * [[principle:KISS]] - Keep It Simple
