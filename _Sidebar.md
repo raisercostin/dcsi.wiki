@@ -17,6 +17,7 @@
       * [[principle:PLS]]
       * [[principle:KISS]]
       * [[principle:DRY]]
+      * [[principle:Fail Fast]]
     * Concepts
       * [[Refactoring]]
       * [[TDD]]
