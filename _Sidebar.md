@@ -18,6 +18,10 @@
       * [[principle:PLS]]
       * [[principle:KISS]]
       * [[principle:DRY]]
+    * Concepts
+      * [[Refactoring]]
+      * [[TDD]]
+      * [[Technical Debt]]
   * [[Tools]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
