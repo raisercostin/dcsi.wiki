@@ -28,7 +28,7 @@
     - ofm - ortodox file manager 
         - windows 
             - totalcmd - https://www.ghisler.com/download.htm
-            - FAR [http://farmanager.com/](http://farmanager.com/)
+            - FAR - http://farmanager.com/download.php?l=en
         - mc
         - * java 
             - trolcommander
