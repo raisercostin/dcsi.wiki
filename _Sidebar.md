@@ -17,6 +17,7 @@
     * [[Principles]]
       * [[PLS]]
       * [[KISS]]
+      * [[DRY]]
   * [[Tools]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
