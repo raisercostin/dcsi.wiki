@@ -23,6 +23,7 @@
       * [[TDD]]
       * [[Technical Debt]]
       * [[Convention Over Configuration]]
+      * [[Continuous Integration]]
   * [[Tools]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
