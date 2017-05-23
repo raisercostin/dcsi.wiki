@@ -8,7 +8,7 @@
     - Tom DeMarco - The Deadline
   - concepts
     - https://en.wikipedia.org/wiki/Convention_over_configuration
-    - https://en.wikipedia.org/wiki/Principle_of_least_astonishment
+    - [[principle:PLS]]
     - https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 
 ## Basics of Computer Security
