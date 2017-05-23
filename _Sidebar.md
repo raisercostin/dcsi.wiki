@@ -24,6 +24,7 @@
       * [[Technical Debt]]
       * [[Convention Over Configuration]]
       * [[Continuous Integration]]
+      * [[Continuous Delivery]]
   * [[Tools]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
