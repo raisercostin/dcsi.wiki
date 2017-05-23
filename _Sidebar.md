@@ -15,9 +15,9 @@
 	* [[Sprint 8]]
   * Guides
     * [[Principles]]
-      * [[PLS]]
+      * [[principle:PLS]]
       * [[principle:KISS]]
-      * [[DRY]]
+      * [[principle:DRY]]
   * [[Tools]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
