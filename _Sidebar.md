@@ -13,6 +13,9 @@
 	* [[Sprint 6]]
 	* [[Sprint 7]]
 	* [[Sprint 8]]
+  * Guides
+    * [[Principles]]
+      * [[PLS]]
   * [[Tools]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
