@@ -1,8 +1,11 @@
 # Good Tests
   * Should
-    * 
+    * be self contained: in order to pass shouldn't be preceded by manual/automatic execution of other tests/main/tools.
   * Should not
     * have absolute paths - not portable between devs' environments
+    * not contain complex code:
+      * no `if` - see [junit's Theories](https://github.com/junit-team/junit4/wiki/theories)
+
 # Causes of Failed Tests
 We investigate a failed test from the most probable cause to least probable
 * most probable
