@@ -22,6 +22,7 @@
       * [[Refactoring]]
       * [[TDD]]
       * [[Technical Debt]]
+      * [[Convention Over Configuration]]
   * [[Tools]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
