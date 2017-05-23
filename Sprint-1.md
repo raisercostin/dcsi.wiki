@@ -7,7 +7,7 @@
     - Robert Martin - Clean Code
     - Tom DeMarco - The Deadline
   - concepts
-    - https://en.wikipedia.org/wiki/Convention_over_configuration
+    - [[Convention Over Configuration]]
     - [[principle:PLS]]
     - https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 
