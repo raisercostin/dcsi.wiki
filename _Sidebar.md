@@ -26,6 +26,7 @@
   * [[Tools]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
+    * [[Intro to Tests]]
   * Teams
     * [[Lead]]
       * [[About Costin]]
