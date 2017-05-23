@@ -1,0 +1,1 @@
+* http://principles-wiki.net/principles:fail_fast
