@@ -16,7 +16,7 @@
   * Guides
     * [[Principles]]
       * [[PLS]]
-      * [[KISS]]
+      * [[principle:KISS]]
       * [[DRY]]
   * [[Tools]]
     * [[Intro to Git]]
