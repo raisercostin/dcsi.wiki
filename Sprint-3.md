@@ -17,7 +17,7 @@
     * good upfront design
     * focus on what is to be solved
 * Principles
-  * PLS - Principle of Least Surprise
+  * [[PLS]] - Principle of Least Surprise
 
 # Homework
 * Test readUsers from a file
