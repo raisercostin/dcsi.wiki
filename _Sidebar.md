@@ -25,6 +25,8 @@
       * [[Convention Over Configuration]]
       * [[Continuous Integration]]
       * [[Continuous Delivery]]
+    * Smells
+      * [[Global State]]
   * [[Tools]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
