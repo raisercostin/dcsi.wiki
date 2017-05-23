@@ -1,7 +1,6 @@
 # Table of Contents
   * [[Home]]
   * [[Backlog]]
-    * [[To Do Next Time]]
     * [[UserSync App Backlog]]
 	* [[Sprint 1]]
 	* [[Sprint 2]]
