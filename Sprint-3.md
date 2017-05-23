@@ -17,8 +17,9 @@
     * good upfront design
     * focus on what is to be solved
 * Principles
-  * [[PLS]] - Principle of Least Surprise
-  * [[principle:KISS]]
+  * [[principle:PLS]] - Principle of Least Surprise
+  * [[principle:KISS]] - Keep It Simple
+  * [[principle:DRY]] - Don't Repeat Yourself
 
 # Homework
 * Test readUsers from a file
