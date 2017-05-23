@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Meeting Notes
 * [[Intro to Tests]]
 * Idioms 
