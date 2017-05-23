@@ -17,6 +17,7 @@
         - editor 
             - sublime 
                 - [~ https://www.sublimetext.com/ ](https://www.sublimetext.com/)
+            - Windows only: Notepad++ https://notepad-plus-plus.org/download/
     - shell 
         - windows 
             - cmder 
@@ -45,7 +46,7 @@
             - mobaxterm
                 - [~ mobaxterm.mobatek.net ](http://mobaxterm.mobatek.net/)
                     - ssh 
-            - putty
+            - puttytray https://puttytray.goeswhere.com/
                 - ssh 
             - winscp
                 - file transfer (covered by Total Commander as well)
