@@ -29,7 +29,8 @@
         - windows 
             - totalcmd - https://www.ghisler.com/download.htm
             - FAR - http://farmanager.com/download.php?l=en
-        - mc
+        - *NIX        
+            - mc (Midnight Commander)
         - * java 
             - trolcommander
     - package manager 
