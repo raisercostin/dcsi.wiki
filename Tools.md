@@ -31,7 +31,7 @@
             - FAR - http://farmanager.com/download.php?l=en
         - *NIX        
             - mc (Midnight Commander)
-        - * java 
+        - java 
             - trolcommander
     - package manager 
         - windows 
