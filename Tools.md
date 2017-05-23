@@ -50,13 +50,14 @@
                 - ssh 
             - winscp
                 - file transfer (covered by Total Commander as well)
-    - virtualization 
+    - virtualization
         - docker
-            - light virtual environment 
+            - Container based (sort of light virtual environment)
         - vagrant
             - vm manager and provisioning 
         - virtualbox
-            - free virtual machine 
+            - free virtual machine (not compatible with Docker on Windows)
+        - Microsoft Hyper-V (Windows 8/10 Pro only)
 - language 
     - java 
         - jdk8u131 - Java SE Development Kit
