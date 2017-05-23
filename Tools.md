@@ -52,7 +52,7 @@
                 - file transfer (covered by Total Commander as well)
     - virtualization
         - docker
-            - Container based (sort of light virtual environment)
+            - Containers running in a VM (sort of light virtual environment)
         - vagrant
             - vm manager and provisioning 
         - virtualbox
