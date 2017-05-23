@@ -16,6 +16,7 @@
   * Guides
     * [[Principles]]
       * [[PLS]]
+      * [[KISS]]
   * [[Tools]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
