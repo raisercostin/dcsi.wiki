@@ -18,6 +18,7 @@
     * focus on what is to be solved
 * Principles
   * [[PLS]] - Principle of Least Surprise
+  * [[principle:KISS]]
 
 # Homework
 * Test readUsers from a file
