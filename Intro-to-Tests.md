@@ -1,6 +1,7 @@
 # Good Tests
   * Should
     * be self contained: in order to pass shouldn't be preceded by manual/automatic execution of other tests/main/tools.
+    * generate temporary files inside `target\` folder to follow [[Intro to Maven]] conventions. See [[Convention over Configuration]]
   * Should not
     * have absolute paths - not portable between devs' environments
     * not contain complex code:
