@@ -63,6 +63,12 @@
         - jdk8u131 - Java SE Development Kit
             - [~ oracle.com &gt; Technetwork &gt; Java &gt; Javase &gt; Downloads &gt; Jdk8-downloads-2133151 ](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
+OSX tools:
+Commander one similar to muCommander
+https://itunes.apple.com/us/app/commander-one-dual-pane-file-manager/id1035236694?mt=12
+SourceTree - GUI for git, for windows too
+https://www.sourcetreeapp.com/
+
 # Infrastructure
 - servers
   - build
