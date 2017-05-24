@@ -6,6 +6,7 @@
     * have absolute paths - not portable between devs' environments
     * not contain complex code:
       * no `if` - see [junit's Theories](https://github.com/junit-team/junit4/wiki/theories)
+      * no `try`/`catch`
 
 # Causes of Failed Tests
 We investigate a failed test from the most probable cause to least probable
