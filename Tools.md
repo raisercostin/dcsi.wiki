@@ -3,6 +3,9 @@
 - tools 
   - ide 
     - eclipse jee neon 4.6
+     - docs
+       - https://www.eclipse.org/eclipse/news/4.6/
+       - Tips And Tricks
      - [~ https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip ](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip) 
     - build 
 
