@@ -7,6 +7,10 @@
   * [pdf](http://files.zeroturnaround.com/pdf/zt_git_cheat_sheet.pdf)
   * [article](https://zeroturnaround.com/rebellabs/git-commands-and-best-practices-cheat-sheet)
   ![thanks to JRebel](https://zeroturnaround.com/wp-content/uploads/2016/02/Git-Cheat-Sheet-pdf-v2.png)
+* patterns
+  * authorization patterns
+    * with pull-requests
+    * as collaborators
 * some useful commands
   ```
   git add *App.java
