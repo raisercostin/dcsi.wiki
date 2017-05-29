@@ -1,3 +1,9 @@
+# Done
+- [x] read username and email columns
+- [x] read ignoring a header
+- [x] read with swapped columns but with same names: username, email, ...
+
+# Backlog
 - prereq 
     - java installed 
         - to start idm server 
