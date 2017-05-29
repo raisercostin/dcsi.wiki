@@ -2,7 +2,7 @@
 - [x] connect to ForgeRock OpenIDM 
   - private network instance at http://dcs-xps:8080 user:openidm-admin pass:openidm-admin
     - [x] manually
-    - [x] programatically
+    - [x] programatically - http://dcs-xps:8080/admin/#apiExplorer
   - local instance at http://localhost:8080 user:openidm-admin pass:openidm-admin
     - [x] manually
     - [x] programatically
