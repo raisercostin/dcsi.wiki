@@ -10,7 +10,9 @@
     - [x] manually
     - [x] programatically
 - use curl to list all the users
-  - windows ```curl -X GET ^
+  - windows
+```
+curl -X GET ^
   --header 'Accept: application/json' ^
   --header 'X-Requested-With: Swagger-UI' ^
   --header "X-OpenIDM-Username: openidm-admin" ^
