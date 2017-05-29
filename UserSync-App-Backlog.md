@@ -1,12 +1,10 @@
+# TODO Shortlist
+
 # Done
 - [x] read username and email columns
 - [x] read ignoring a header
 - [x] read with swapped columns but with same names: username, email, ...
-
-# Backlog
-
 - [x] Import 100 users from a csv file.
-
     - [x] Project built with maven.
     - [x] Make a test with junit that checks user creation.
     - [x] Make test pass.
@@ -14,8 +12,9 @@
         ~ stackoverflow.com > Questions > 10462507 > Any-good-library-to-read-and-write-csv-files
     - [ ] read users from a file
 	- [ ] write users to a file
-
 - [x] Export 100 users to a csv file.
+
+# Ideas
 ## First time running
 1. Go to the project path using:  
 `cd %PATH%`
@@ -25,7 +24,7 @@
 `mvn eclipse:eclipse`
 
 
-# Backlog
+## Backlog
 - prereq 
     - java installed 
         - to start idm server 
