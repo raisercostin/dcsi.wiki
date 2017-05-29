@@ -1,0 +1,3 @@
+- [PKI](http://lmgtfy.com/?q=pki)
+- [HTTPS](http://lmgtfy.com/?q=https)
+- [digital certificate](http://lmgtfy.com/?q=digital certificate)
