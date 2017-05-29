@@ -1,7 +1,14 @@
 # TODO Shortlist
-- [x] connect to local network instance of ForgeRock OpenIDM http://dcs-xps:8080 user:openidm-admin pass:openidm-admin
-  - [x] manually
-  - [x] programatically
+- [x] connect to ForgeRock OpenIDM 
+  - private network instance at http://dcs-xps:8080 user:openidm-admin pass:openidm-admin
+    - [x] manually
+    - [x] programatically
+  - local instance at http://localhost:8080 user:openidm-admin pass:openidm-admin
+    - [x] manually
+    - [x] programatically
+  - secure local instance at https://localhost:8443 user:openidm-admin pass:openidm-admin
+    - [x] manually
+    - [x] programatically
 
 # Done
 - [x] read username and email columns
