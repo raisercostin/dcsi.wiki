@@ -14,7 +14,7 @@
   - linux
 ```
 curl -X GET \
-  --header 'Accept: application/json'
+  --header 'Accept: application/json' \
   --header 'X-Requested-With: Swagger-UI' \
   --header "X-OpenIDM-Username: openidm-admin" \
   --header "X-OpenIDM-Password: openidm-admin" \
