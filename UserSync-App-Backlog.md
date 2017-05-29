@@ -1,4 +1,7 @@
 # TODO Shortlist
+- programatically load/save users to ForgeRock in ForgeRockUsersDao class.
+  - [ ] choose json library/or manual
+  - [ ] choose http library
 - [x] connect to ForgeRock OpenIDM 
   - private network instance at http://dcs-xps:8080 user:openidm-admin pass:openidm-admin
     - [x] manually
