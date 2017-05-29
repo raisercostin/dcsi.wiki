@@ -1,5 +1,5 @@
 # TODO Shortlist
-- [x] connect to local network instance of ForgeRock OpenIDM `http://dcs-xps:8080` user:openidm-admin pass:openidm-admin
+- [x] connect to local network instance of ForgeRock OpenIDM http://dcs-xps:8080 user:openidm-admin pass:openidm-admin
   - [x] manually
   - [x] programatically
 
