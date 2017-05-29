@@ -10,7 +10,8 @@
     - [x] manually
     - [x] programatically
 - use curl to list all the users
-  - windows ```
+  - windows
+  ```
 curl -X GET ^
   --header 'Accept: application/json' ^
   --header 'X-Requested-With: Swagger-UI' ^
@@ -18,7 +19,8 @@ curl -X GET ^
   --header "X-OpenIDM-Password: openidm-admin" ^
   "http://dcs-xps:8080/openidm/managed/user?_prettyPrint=true&_queryId=query-all"
 ```
-  - linux ```
+  - linux
+  ```
 curl -X GET \
   --header 'Accept: application/json' \
   --header 'X-Requested-With: Swagger-UI' \
@@ -26,7 +28,8 @@ curl -X GET \
   --header "X-OpenIDM-Password: openidm-admin" \
   "http://dcs-xps:8080/openidm/managed/user?_prettyPrint=true&_queryId=query-all"
 ```
-  - create user ```
+  - create user
+  ```
 curl -X PUT --header 'Content-Type: application/json' --header 'Accept: application/json' --header 'If-None-Match: *' --header 'X-Requested-With: Swagger-UI' -d '{ \ 
    "_id": "1234", \ 
    "mail": "raisercostin+dcsi2%40gmail.com", \ 
