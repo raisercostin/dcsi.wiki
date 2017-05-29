@@ -12,32 +12,32 @@
 - use curl to list all the users
   - windows
   ```
-curl -X GET ^
-  --header 'Accept: application/json' ^
-  --header 'X-Requested-With: Swagger-UI' ^
-  --header "X-OpenIDM-Username: openidm-admin" ^
-  --header "X-OpenIDM-Password: openidm-admin" ^
-  "http://dcs-xps:8080/openidm/managed/user?_prettyPrint=true&_queryId=query-all"
-```
+  curl -X GET ^
+   --header 'Accept: application/json' ^
+   --header 'X-Requested-With: Swagger-UI' ^
+   --header "X-OpenIDM-Username: openidm-admin" ^
+   --header "X-OpenIDM-Password: openidm-admin" ^
+   "http://dcs-xps:8080/openidm/managed/user?_prettyPrint=```true&_queryId=query-all"
+  ```
   - linux
   ```
-curl -X GET \
+  curl -X GET \
   --header 'Accept: application/json' \
   --header 'X-Requested-With: Swagger-UI' \
   --header "X-OpenIDM-Username: openidm-admin" \
   --header "X-OpenIDM-Password: openidm-admin" \
   "http://dcs-xps:8080/openidm/managed/user?_prettyPrint=true&_queryId=query-all"
-```
+  ```
   - create user
   ```
-curl -X PUT --header 'Content-Type: application/json' --header 'Accept: application/json' --header 'If-None-Match: *' --header 'X-Requested-With: Swagger-UI' -d '{ \ 
+  curl -X PUT --header 'Content-Type: application/json' --header 'Accept: application/json' --header 'If-None-Match: *' --header 'X-Requested-With: Swagger-UI' -d '{ \ 
    "_id": "1234", \ 
    "mail": "raisercostin+dcsi2%40gmail.com", \ 
    "userName": "costin2", \ 
    "sn": "sn1234", \ 
    "givenName": "costin2name" \ 
- }' 'http://dcs-xps:8080/openidm/managed/user/100'
-```
+  }' 'http://dcs-xps:8080/openidm/managed/user/100'
+  ```
 # Done
 ## Sprint 1-4
 - [x] read username and email columns
