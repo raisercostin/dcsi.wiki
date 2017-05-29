@@ -1,4 +1,7 @@
 # TODO Shortlist
+- [x] connect to local network instance of ForgeRock OpenIDM `http://dcs-xps:8080` user:openidm-admin pass:openidm-admin
+  - [x] manually
+  - [x] programatically
 
 # Done
 - [x] read username and email columns
@@ -8,11 +11,12 @@
     - [x] Project built with maven.
     - [x] Make a test with junit that checks user creation.
     - [x] Make test pass.
-    - [x] csv library  
+    - [x] csv library
         ~ stackoverflow.com > Questions > 10462507 > Any-good-library-to-read-and-write-csv-files
-    - [ ] read users from a file
-	- [ ] write users to a file
+    - [x] read users from a file
+    - [x] write users to a file
 - [x] Export 100 users to a csv file.
+- [x] Generate 100 users to a csv file.
 
 # Ideas
 ## First time running
@@ -47,10 +51,8 @@
         - server 
             - [~ http://localhost:8080 ](http://localhost:8080/)
             - [~ https://localhost:8443 ](https://localhost:8443/)
-
         - user 
             - openidm-admin 
-
         - pass 
             - openidm-admin 
 
