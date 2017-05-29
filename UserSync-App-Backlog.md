@@ -68,7 +68,7 @@
 - [x] read username and email columns
 - [x] read ignoring a header
 - [x] read with swapped columns but with same names: username, email, ...
-- [x] Import 100 users from a csv file.
+- [x] Import 100 users from a csv file ( http://edoceo.com/utilitas/csv-file-format )
     - [x] Project built with maven.
     - [x] Make a test with junit that checks user creation.
     - [x] Make test pass.
