@@ -49,12 +49,12 @@ curl ^
 --header "X-OpenIDM-Password: openidm-admin" ^
 --header 'X-Requested-With: Swagger-UI' ^
 -d '{ ^
- "_id": "204", ^
- "mail": "raisercostin+dcsi4@gmail.com", ^
- "userName": "costin4", ^
- "sn": "sn204", ^
- "givenName": "costin4name" ^
-}' ^
+ "_id": "204", 
+ "mail": "raisercostin+dcsi4@gmail.com", 
+ "userName": "costin4", 
+ "sn": "sn204", 
+ "givenName": "costin4name" 
+}' 
  'http://dcs-xps:8080/openidm/managed/user/204'
 ```
 
