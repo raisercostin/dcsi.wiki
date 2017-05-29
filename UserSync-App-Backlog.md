@@ -28,33 +28,38 @@
   --header "X-OpenIDM-Password: openidm-admin" \
   "http://dcs-xps:8080/openidm/managed/user?_prettyPrint=true&_queryId=query-all"
   ```
-  - create user
+- create user
+  - linux
   ```
-  curl -X PUT --header 'Content-Type: application/json' --header 'Accept: application/json' --header 'If-None-Match: *' --header 'X-Requested-With: Swagger-UI' -d '{ \ 
-   "_id": "1234", \ 
-   "mail": "raisercostin+dcsi2%40gmail.com", \ 
-   "userName": "costin2", \ 
-   "sn": "sn1234", \ 
-   "givenName": "costin2name" \ 
+  curl -X PUT \
+  --header 'Content-Type: application/json' \
+  --header 'Accept: application/json' \
+  --header 'If-None-Match: *' \
+  --header 'X-Requested-With: Swagger-UI' \
+  -d '{ \ 
+    "_id": "1234", \ 
+    "mail": "raisercostin+dcsi2%40gmail.com", \ 
+    "userName": "costin2", \ 
+    "sn": "sn1234", \ 
+    "givenName": "costin2name" \ 
   }' 'http://dcs-xps:8080/openidm/managed/user/100'
   ```
     - windows
   ```
-  curl ^
-  -X PUT ^
+  curl -X PUT ^
   --header 'Content-Type: application/json' ^
   --header 'Accept: application/json' ^
   --header 'If-None-Match: *' ^
   --header "X-OpenIDM-Username: openidm-admin" ^
   --header "X-OpenIDM-Password: openidm-admin" ^
   --header 'X-Requested-With: Swagger-UI' ^
-  -d '{ 
-  "_id": "204", 
-  "mail": "raisercostin+dcsi4@gmail.com", 
-  "userName": "costin4", 
-  "sn": "sn204", 
-  "givenName": "costin4name" 
-  }' 
+  -d '{ ^
+    "_id": "204", ^
+    "mail": "raisercostin+dcsi4@gmail.com", ^
+    "userName": "costin4", ^
+    "sn": "sn204", ^
+    "givenName": "costin4name" ^
+  }' ^
   'http://dcs-xps:8080/openidm/managed/user/204'
   ```
 
