@@ -19,7 +19,7 @@
    --header "X-OpenIDM-Password: openidm-admin" ^
    "http://dcs-xps:8080/openidm/managed/user?_prettyPrint=true&_queryId=query-all"
   ```
-  - linux
+  - linux/OSX
   ```
   curl -X GET \
   --header 'Accept: application/json' \
@@ -29,7 +29,7 @@
   "http://dcs-xps:8080/openidm/managed/user?_prettyPrint=true&_queryId=query-all"
   ```
 - create user
-  - linux
+  - linux/OSX
   ```
   curl -X PUT \
   --header 'Content-Type: application/json' \
