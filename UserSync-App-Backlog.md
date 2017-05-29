@@ -11,12 +11,14 @@
     - [x] programatically
 - use curl to list all the users
   - windows
-```curl -X GET ^
+```
+curl -X GET ^
   --header 'Accept: application/json' ^
   --header 'X-Requested-With: Swagger-UI' ^
   --header "X-OpenIDM-Username: openidm-admin" ^
   --header "X-OpenIDM-Password: openidm-admin" ^
-  "http://dcs-xps:8080/openidm/managed/user?_prettyPrint=true&_queryId=query-all"```
+  "http://dcs-xps:8080/openidm/managed/user?_prettyPrint=true&_queryId=query-all"
+```
   - linux
 ```
 curl -X GET \
