@@ -66,6 +66,11 @@
         - jdk8u131 - Java SE Development Kit
             - [~ oracle.com &gt; Technetwork &gt; Java &gt; Javase &gt; Downloads &gt; Jdk8-downloads-2133151 ](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
+- working with API:
+   - curl
+      - Linux: `apt install curl` (ubuntu), `yum install curl` (Redhat, Oracle, Centos)
+   - Postman - Chrome addon
+
 OSX tools:
 Commander one similar to muCommander
 https://itunes.apple.com/us/app/commander-one-dual-pane-file-manager/id1035236694?mt=12
