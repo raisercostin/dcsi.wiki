@@ -48,7 +48,7 @@ curl ^
 --header "X-OpenIDM-Username: openidm-admin" ^
 --header "X-OpenIDM-Password: openidm-admin" ^
 --header 'X-Requested-With: Swagger-UI' ^
--d '{ ^
+-d '{ 
  "_id": "204", 
  "mail": "raisercostin+dcsi4@gmail.com", 
  "userName": "costin4", 
