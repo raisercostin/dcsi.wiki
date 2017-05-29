@@ -9,6 +9,15 @@
   - secure local instance at https://localhost:8443 user:openidm-admin pass:openidm-admin
     - [x] manually
     - [x] programatically
+- use curl to list all the users
+  ```
+curl -X GET \
+  --header 'Accept: application/json' \
+  --header 'X-Requested-With: Swagger-UI' \
+  --header "X-OpenIDM-Username: openidm-admin" \
+  --header "X-OpenIDM-Password: openidm-admin" \
+  "http://dcs-xps:8080/openidm/managed/user?_prettyPrint=true&_queryId=query-all"
+```
 
 # Done
 - [x] read username and email columns
