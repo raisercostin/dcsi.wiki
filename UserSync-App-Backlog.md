@@ -32,17 +32,19 @@
   - linux/OSX
   ```
   curl -X PUT \
-  --header 'Content-Type: application/json' \
-  --header 'Accept: application/json' \
-  --header 'If-None-Match: *' \
-  --header 'X-Requested-With: Swagger-UI' \
-  -d '{ \ 
-    "_id": "1234", \ 
-    "mail": "raisercostin+dcsi2%40gmail.com", \ 
-    "userName": "costin2", \ 
-    "sn": "sn1234", \ 
-    "givenName": "costin2name" \ 
-  }' 'http://dcs-xps:8080/openidm/managed/user/100'
+--header 'Content-Type: application/json' \
+--header 'Accept: application/json' \
+--header 'If-None-Match: *' \
+--header 'X-Requested-With: Swagger-UI' \
+--header "X-OpenIDM-Username: openidm-admin" \
+--header "X-OpenIDM-Password: openidm-admin" \
+-d '{
+  "_id": "3242", 
+  "mail": "PUTstefan@gmail.com", 
+  "userName": "PUTstefan", 
+  "sn": "sn3242", 
+  "givenName": "PUTstefan2name" 
+}' 'http://10.3.67.68:8080/openidm/managed/user/105'
   ```
     - windows
   ```
