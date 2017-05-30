@@ -3,7 +3,8 @@
 - ide 
   - eclipse jee neon 4.6
     - plugins
-       - https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/
+       - csveditor - https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/
+       - UML diagrams (class, sequence) - http://www.objectaid.com/
     - docs
       - https://www.eclipse.org/eclipse/news/4.6/
       - Tips And Tricks
