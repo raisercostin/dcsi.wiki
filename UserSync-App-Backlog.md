@@ -8,6 +8,11 @@
 - [x] install ForgeRock OpenIDM from
   - download after registration - https://www.forgerock.com/downloads/download-openidm-trial-downloading/
   - how to install - https://backstage.forgerock.com/docs/idm/5/install-guide
+  - start local ForgeRock server
+    ```
+    cd openidm
+    startup.bat
+    ```
 - [x] connect to ForgeRock OpenIDM 
   - private network instance at `http://dcs-xps:8080` with
     default user: `openidm-admin`
