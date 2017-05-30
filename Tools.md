@@ -1,3 +1,5 @@
+See also http://raisercostin.org/bliki/MyDevelopmentTools
+
 # Local Dev Tools
 
 - ide 
