@@ -19,6 +19,9 @@
     * from local repository `git branch -d the-local-branch`
     * from remote repository `git push origin :the-remote-branch`
   * add remote repo `git remote add new-repo-name http://server.org/.../new-remote-repo.git`
+  * configure local repo as remote
+    - `git config --unset core.bare`
+    - `git config receive.denyCurrentBranch updateInstead`
 * others
   ```
   git add *App.java
