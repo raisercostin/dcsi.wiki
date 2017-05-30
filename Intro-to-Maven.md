@@ -1,3 +1,7 @@
+# FAQ
+1. Where to find libraries?
+   Use mvnrepository to find libraries and versions - https://mvnrepository.com/artifact/junit/junit/4.12
+
 # Download
 http://mirror.evowise.com/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip
 # Install
