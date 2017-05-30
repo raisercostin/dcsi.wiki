@@ -18,6 +18,8 @@
   * delete branch (see https://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote)
     * from local repository `git branch -d the-local-branch`
     * from remote repository `git push origin :the-remote-branch`
+  * add remote repo `git remote add new-repo-name http://server.org/.../new-remote-repo.git`
+* others
   ```
   git add *App.java
   git add *AppTest.java
