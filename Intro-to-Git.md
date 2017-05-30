@@ -12,9 +12,11 @@
     * with pull-requests
     * as collaborators
 * some useful commands
+  * pushing stuff (including deleting from remote) - https://stackoverflow.com/questions/5480258/how-to-delete-a-git-remote-tag. By omitting the source ref (the part before the colon), you push 'nothing' to the destination, deleting the ref on the remote end.
+    `git push where-to-push source-ref:destination-ref`
   * delete branch (see https://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote)
-    * from local repository `git branch -d the_local_branch`
-    * from remote repository `git push origin :the_remote_branch`
+    * from local repository `git branch -d the-local-branch`
+    * from remote repository `git push origin :the-remote-branch`
   ```
   git add *App.java
   git add *AppTest.java
