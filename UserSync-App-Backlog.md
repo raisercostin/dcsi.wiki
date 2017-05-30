@@ -2,16 +2,21 @@
 - programatically load/save users to ForgeRock in ForgeRockUsersDao class.
   - [ ] choose json library/or manual
   - [ ] choose http library
+- [x] install ForgeRock OpenIDM from
+  - download after registration - https://www.forgerock.com/downloads/download-openidm-trial-downloading/
+  - how to install - https://backstage.forgerock.com/docs/idm/5/install-guide
 - [x] connect to ForgeRock OpenIDM 
-  - private network instance at http://dcs-xps:8080 user:openidm-admin pass:openidm-admin
+  - private network instance at `http://dcs-xps:8080` with
+    default user: `openidm-admin`
+    default pass: `openidm-admin`
     - [x] manually
     - [x] programatically - http://dcs-xps:8080/admin/#apiExplorer
-  - local instance at http://localhost:8080 user:openidm-admin pass:openidm-admin
+  - local instance at http://localhost:8080
     - [x] manually
-    - [x] programatically
-  - secure local instance at https://localhost:8443 user:openidm-admin pass:openidm-admin
+    - [x] programatically - http://localhost:8080/admin/#apiExplorer
+  - secure local instance at https://localhost:8443
     - [x] manually
-    - [x] programatically
+    - [x] programatically - https://localhost:8443/admin/#apiExplorer
 - use [curl]() to list all the users
   - windows
   ```
