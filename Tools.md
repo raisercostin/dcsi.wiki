@@ -1,18 +1,20 @@
 # Local Dev Tools
 
-- tools 
-  - ide 
-    - eclipse jee neon 4.6
-     - docs
-       - https://www.eclipse.org/eclipse/news/4.6/
-       - Tips And Tricks
-     - [~ https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip ](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip) 
-    - build 
+- ide 
+  - eclipse jee neon 4.6
+    - plugins
+       - https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/
+    - docs
+      - https://www.eclipse.org/eclipse/news/4.6/
+      - Tips And Tricks
+    - [~ https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip ](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip) 
 
-            - [[Intro to Maven]] - maven-3.5.0
-        - scm 
-            - git-2.13.0
-                - [~ https://github.com/git-for-windows/git/releases/download/v2.13.0.windows.1/Git-2.13.0-64-bit.exe ](https://github.com/git-for-windows/git/releases/download/v2.13.0.windows.1/Git-2.13.0-64-bit.exe)
+- build 
+  - [[Intro to Maven]] - maven-3.5.0
+- scm 
+  - git-2.13.0
+     - [~ https://github.com/git-for-windows/git/releases/download/v2.13.0.windows.1/Git-2.13.0-64-bit.exe ](https://github.com/git-for-windows/git/releases/download/v2.13.0.windows.1/Git-2.13.0-64-bit.exe)
+
                 - +linux tools 
             - windows 
                 - tortoisegit-2.4.0.2
