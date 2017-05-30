@@ -1,7 +1,10 @@
 # TODO Shortlist
-- programatically load/save users to ForgeRock in ForgeRockUsersDao class.
+- [ ] programatically load/save users to ForgeRock in ForgeRockUsersDao class.
   - [ ] choose json library/or manual
   - [ ] choose http library
+
+# Done
+## Sprint 5
 - [x] install ForgeRock OpenIDM from
   - download after registration - https://www.forgerock.com/downloads/download-openidm-trial-downloading/
   - how to install - https://backstage.forgerock.com/docs/idm/5/install-guide
@@ -73,7 +76,6 @@
   'http://dcs-xps:8080/openidm/managed/user/204'
   ```
 
-# Done
 ## Sprint 1-4
 - [x] read username and email columns
 - [x] read ignoring a header
