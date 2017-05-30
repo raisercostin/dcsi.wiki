@@ -12,6 +12,9 @@
     * with pull-requests
     * as collaborators
 * some useful commands
+  * delete branch
+    * from local repository
+    * from remote repository `git push origin :remote_branch`
   ```
   git add *App.java
   git add *AppTest.java
