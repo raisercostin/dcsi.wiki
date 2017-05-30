@@ -32,6 +32,7 @@
   * [[Tools]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
+    * [[Intro to Coding]]
     * [[Intro to Tests]]
   * Teams
     * [[Lead]]
