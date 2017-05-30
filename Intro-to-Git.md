@@ -12,9 +12,9 @@
     * with pull-requests
     * as collaborators
 * some useful commands
-  * delete branch
-    * from local repository
-    * from remote repository `git push origin :remote_branch`
+  * delete branch (see https://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote)
+    * from local repository `git branch -d the_local_branch`
+    * from remote repository `git push origin :the_remote_branch`
   ```
   git add *App.java
   git add *AppTest.java
