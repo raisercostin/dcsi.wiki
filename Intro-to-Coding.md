@@ -14,3 +14,5 @@
    - see [[Checked Exceptions vs Unchecked Exceptions]]
 4. Do not use
    - static fields
+5. Try to use
+   - final fields
