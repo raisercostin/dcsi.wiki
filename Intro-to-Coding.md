@@ -11,5 +11,6 @@
    - [[Fail Fast]]
    - A logged exception at info level is always a bug.
    - The exception should give enough details to be able to investigate the problem without debugging. If the investigation lasts more than 30s you have a bug on investigation of the exception.
+   - see [[Checked Exceptions vs Unchecked Exceptions]]
 4. Do not use
    - static fields
