@@ -22,6 +22,7 @@
   * configure local repo as remote
     - `git config --unset core.bare`
     - `git config receive.denyCurrentBranch updateInstead`
+  * merging but ignoring any proposed change: `git merge origin/branch-to-ignore -s ours`
 * others
   ```
   git add *App.java
