@@ -12,7 +12,10 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
       - https://www.eclipse.org/eclipse/news/4.6/
       - Tips And Tricks
     - [~ https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip ](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip) 
+# Security tools
+- http://keystore-explorer.org/
 
+# Others
 - build 
   - [[Intro to Maven]] - maven-3.5.0
 - scm 
