@@ -1,9 +1,7 @@
 # Table of Contents
   * [[Home]]
-  * [[Backlog2]]
-    * [[Ship2-1]]
-    * [[Ship2-2]]
-  * [[Backlog1]]
+  * Backlogs
+    * [[Backlog1]]
     * [[UserSync App Backlog]]
 	* [[Sprint 1]]
 	* [[Sprint 2]]
@@ -12,6 +10,7 @@
 	  * [[Homework|Sprint 3]]
 	* [[Sprint 4]]
 	* [[Sprint 5]]
+    * [[Backlog2]]
   * Guides
     * [[Principles]]
       * [[principle:PLS]]
