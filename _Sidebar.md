@@ -1,7 +1,11 @@
 # Table of Contents
   * [[Home]]
   * Teams
+    * [[Lead]]
+      * [[About Costin]]
+      * [[About Cristi]]
     * [[Ship-2]]
+      * [[Ship-2-Team]]
       * [[Backlog2]] - 2017-June
       * [[Sprint-2.1]]
       * [[Sprint-2.1-Home]]
@@ -10,6 +14,7 @@
       * [[Sprint-2.4]]
       * [[Sprint-2.5]]
     * [[Ship-1]]
+      * [[Ship-1-Team]]
       * [[Backlog-1]] - 2017-May
       * [[Sprint-1.1]]
       * [[Sprint-1.2]]
@@ -38,9 +43,3 @@
     * [[Intro to Maven]]
     * [[Intro to Coding]]
     * [[Intro to Tests]]
-  * Teams
-    * [[Lead]]
-      * [[About Costin]]
-      * [[About Cristi]]
-    * [[Ship-1-Team]]
-    * [[Ship-2-Team]]
