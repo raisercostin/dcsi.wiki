@@ -7,7 +7,7 @@
   - sources - https://github.com/raisercostin/dcsi.git
 
 ## Teams
-- [[Team1]] - [[Backlog2]]
+- [[Team1]] - [[Backlog1]]
 - [[Team2]] - [[Backlog2]]
 
 - Internship
