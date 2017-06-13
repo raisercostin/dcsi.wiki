@@ -6,7 +6,16 @@
 ## Sprint 3
   - [ ] - read csv files. Some advice: https://dzone.com/articles/how-to-read-csv-files-in-java
 ## Sprint 4
-  - [ ] - configure Travis [[Continuous Integration]] Server
+  - [ ] configure Travis [[Continuous Integration]] Server
+  - [ ] CsvExporter and CsvExporter2 to merge (according to DRY)
+  - [ ] add headers with username/email to csv, to survive column addition/deletion/move
+      ```
+      username,count,email,bla bla,dada
+      a,1,ae,a,a
+      b,2,be,b,b
+      c,3,ce,c,c
+      ```
+  - [ ] optional - try to merge after file/folder renames/movement.
 ## Sprint 5
 - Comenzi:
 ```
