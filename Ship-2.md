@@ -7,8 +7,7 @@ Useful stuff:
   * [[Ship-2-Team]]
     - [[Ship-2-Team-1]]
     - [[Ship-2-Team-2]]
-
-  * [[Backlog2]] - 2017-June
+  * [[Backlog2]]
   * Sprints
     * [[Sprint-2.1]]
     * [[Sprint-2.1-Home]]
