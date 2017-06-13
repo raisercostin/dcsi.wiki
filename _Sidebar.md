@@ -1,19 +1,18 @@
 # Table of Contents
   * [[Home]]
   * Backlogs
-    * [[Backlog1]]
-    * [[Backlog1]]
-      * [[Sprint-1.1]]
-      * [[Sprint-1.2]]
-      * [[Sprint-1.3]]
-      * [[Sprint-1.4]]
-      * [[Sprint-1.5]]
-    * [[Backlog2]]
+    * [[Backlog2]] - 2017-June
       * [[Sprint-2.1]]
       * [[Sprint-2.2]]
       * [[Sprint-2.3]]
       * [[Sprint-2.4]]
       * [[Sprint-2.5]]
+    * [[Backlog1]] - 2017-May
+      * [[Sprint-1.1]]
+      * [[Sprint-1.2]]
+      * [[Sprint-1.3]]
+      * [[Sprint-1.4]]
+      * [[Sprint-1.5]]
   * Guides
     * [[Principles]]
       * [[principle:PLS]]
