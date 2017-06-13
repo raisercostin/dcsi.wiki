@@ -1,0 +1,22 @@
+- Sprint-2.1
+  - [ ] install java
+  - [ ] install maven
+  - [ ] install git
+  - [ ] install/configure shell
+    - [ ] windows: cmder
+    - [ ] osx: iTerm
+  - [ ] install OFM
+    - [ ] windows: totalcmd
+    - [ ] osx: trolCommander
+    - [ ] linux: mc/???
+  - [ ] install IDE: eclipse/intelij/netbeans
+  - [ ] install a visual git client
+    - [ ] windows: TortoiseGit
+    - [ ] osx: ???
+    - [ ] linux: ???
+- Backlog-2
+- Ideas
+  - [ ] - add the project to `user/<username>` branch. The project means: pom.xml, java sources and java test sources.
+  - [ ] - to read Chapter 2 from Test Driven Development
+  - [ ] - read csv files. Some advice: https://dzone.com/articles/how-to-read-csv-files-in-java
+  - [ ] - configure Travis [[Continuous Integration]] Server
