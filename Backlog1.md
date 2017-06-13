@@ -80,8 +80,23 @@
   }' ^
   'http://dcs-xps:8080/openidm/managed/user/204'
   ```
+# Sprints
+## Sprint 1
+### Basics of Computer Security
+   - presentation: https://drive.google.com/drive/folders/0B4xJ6jT06hywTkphbnlzSllPOTA
+### Meeting Notes
+  - presentation - https://drive.google.com/open?id=1hNr-M8HO-XaX1WuUxEnpwqCpdz-0Hzz95aEq2i8W4OA
+  - books
+    - Kent Beck - Test Driven Development - read chapter 2
+    - Andrew Hunt - Pragmatic Programmer
+    - Robert Martin - Clean Code
+    - Tom DeMarco - The Deadline
+  - concepts
+    - [[Convention Over Configuration]]
+    - [[principle:PLS]]
+    - https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 
-# Sprint 1-4
+## Sprint 1-4
 - [x] read username and email columns
 - [x] read ignoring a header
 - [x] read with swapped columns but with same names: username, email, ...
