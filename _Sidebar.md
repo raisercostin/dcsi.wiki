@@ -1,23 +1,15 @@
 # Table of Contents
   * [[Home]]
-  * Ships
-    * [[Ship-2]]
+  * Current Ship
+    * [[Ship-2]] - 2017-June
       * [[Ship-2-Team]]
-      * [[Backlog2]] - 2017-June
+      * [[Backlog2]]
       * [[Sprint-2.1]]
       * [[Sprint-2.1-Home]]
       * [[Sprint-2.2]]
       * [[Sprint-2.3]]
       * [[Sprint-2.4]]
       * [[Sprint-2.5]]
-    * [[Ship-1]]
-      * [[Ship-1-Team]]
-      * [[Backlog-1]] - 2017-May
-      * [[Sprint-1.1]]
-      * [[Sprint-1.2]]
-      * [[Sprint-1.3]]
-      * [[Sprint-1.4]]
-      * [[Sprint-1.5]]
   * Guides
     * [[Principles]]
       * [[principle:PLS]]
@@ -40,3 +32,12 @@
     * [[Intro to Maven]]
     * [[Intro to Coding]]
     * [[Intro to Tests]]
+  * Ships
+    * [[Ship-1]] - 2017-May
+      * [[Ship-1-Team]]
+      * [[Backlog-1]]
+      * [[Sprint-1.1]]
+      * [[Sprint-1.2]]
+      * [[Sprint-1.3]]
+      * [[Sprint-1.4]]
+      * [[Sprint-1.5]]
