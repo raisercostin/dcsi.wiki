@@ -1,9 +1,6 @@
 # Table of Contents
   * [[Home]]
-  * Teams
-    * [[Lead]]
-      * [[About Costin]]
-      * [[About Cristi]]
+  * Ships
     * [[Ship-2]]
       * [[Ship-2-Team]]
       * [[Backlog2]] - 2017-June
