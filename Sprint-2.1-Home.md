@@ -1,0 +1,15 @@
+  - [ ] install java
+  - [ ] install maven
+  - [ ] install git
+  - [ ] install/configure shell
+    - [ ] windows: cmder
+    - [ ] osx: iTerm
+  - [ ] install OFM
+    - [ ] windows: totalcmd
+    - [ ] osx: trolCommander
+    - [ ] linux: mc/???
+  - [ ] install IDE: eclipse/intelij/netbeans
+  - [ ] install a visual git client
+    - [ ] windows: TortoiseGit
+    - [ ] osx: ???
+    - [ ] linux: ???
