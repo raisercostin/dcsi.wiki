@@ -1,9 +1,9 @@
-  - [ ] install java
-  - [ ] install maven
-  - [x] install git
   - [ ] install/configure shell
     - [ ] windows: cmder
     - [ ] osx: iTerm
+  - [ ] install java8
+  - [ ] install maven
+  - [x] install git
   - [ ] install OFM
     - [ ] windows: totalcmd
     - [ ] osx: trolCommander
