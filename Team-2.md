@@ -1,5 +1,5 @@
 * [[About Alin Penea]]
-* [[About Laur]]
+* [[About Laur Tor2]]
 * [[About Oanca Andrei- Madalin]] 
 * [[Catalin G]]
 * [[About Costin]]
