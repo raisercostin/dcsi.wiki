@@ -1,5 +1,6 @@
 See also http://raisercostin.org/bliki/MyDevelopmentTools
 - https://web.archive.org/
+- launchy
 
 # Local Dev Tools
 
