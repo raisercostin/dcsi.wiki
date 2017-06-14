@@ -74,3 +74,4 @@
   mvn eclipse:eclipse -DdownloadSources
   mvn test
   ```
+* github badges - https://shields.io/
