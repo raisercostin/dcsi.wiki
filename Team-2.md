@@ -1,6 +1,6 @@
 * [[About Alin Penea]]
 * [[About Laur Tor2]]
-* [[About Oanca Andrei- Madalin]] 
+* [[About Oanca Andrei - Madalin]] 
 * [[Catalin G]]
 * [[About Costin]]
 * [[About Cristescu Bogdan Ion]]
