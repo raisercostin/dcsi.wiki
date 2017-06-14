@@ -3,8 +3,6 @@
 * [[About Oanca Andrei- Madalin]] 
 * [[Catalin G]]
 * [[About Costin]]
-  * ceva
-  * altceva
 * [[About Cristescu Bogdan Ion]]
 * [[About Radu]]
 * [[About Bogdan]]
