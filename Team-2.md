@@ -5,5 +5,5 @@
 * [[About Costin]]
 * [[About Cristescu Bogdan Ion]]
 * [[About Radu]]
-   
+* [[About Bogdan]]
 *Add cool stuff, probleme commit
