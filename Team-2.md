@@ -3,3 +3,4 @@
 * [[About Oanca Andrei- Madalin]] 
 * [[Catalin G]]
 * [[About Costin]]
+* [[About Cristescu Bogdan Ion]]
