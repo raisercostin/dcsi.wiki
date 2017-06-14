@@ -25,6 +25,8 @@
       * [[Continuous Integration]]
       * [[Continuous Delivery]]
       * [[Code License]]
+      * [[Fluent Interface]]
+      * [[Exception Handling]]
     * Smells
       * [[Global State]]
   * [[Tools]]
