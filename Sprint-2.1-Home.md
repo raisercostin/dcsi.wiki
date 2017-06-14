@@ -1,6 +1,6 @@
   - [ ] install java
   - [ ] install maven
-  - [ ] install git
+  - [x] install git
   - [ ] install/configure shell
     - [ ] windows: cmder
     - [ ] osx: iTerm
