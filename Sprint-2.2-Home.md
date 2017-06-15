@@ -1,2 +1,3 @@
-- [ ] create a maven project
-- [ ] 
+- [ ] create a new java project into a personal branch `user/<username>` started from `ships/ship2` branch. The project means: pom.xml, java sources and java test sources, .gitignore files from `https://github.com/raisercostin/dcsi.git`
+- [ ] to read Chapter 2 from Test Driven Development (attached file to slack)
+- [ ] read csv files. Some advice: https://web.archive.org/web/20170527105058/https://dzone.com/articles/how-to-read-csv-files-in-java
