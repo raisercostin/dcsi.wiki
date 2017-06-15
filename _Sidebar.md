@@ -8,6 +8,7 @@
       * [[Sprint-2.1]]
       * [[Sprint-2.1-Home]]
       * [[Sprint-2.2]]
+      * [[Sprint-2.2-Home]]
       * [[Sprint-2.3]]
       * [[Sprint-2.4]]
       * [[Sprint-2.5]]
