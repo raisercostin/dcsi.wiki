@@ -1,6 +1,8 @@
 See also http://raisercostin.org/bliki/MyDevelopmentTools
 - https://web.archive.org/
 - launchy
+- http://semver.org/
+- http://agilemanifesto.org/
 
 # Local Dev Tools
 

@@ -1,5 +1,2 @@
 - Ideas
-  - [ ] - add the project to `user/<username>` branch. The project means: pom.xml, java sources and java test sources.
-  - [ ] - to read Chapter 2 from Test Driven Development
-  - [ ] - read csv files. Some advice: https://web.archive.org/web/20170527105058/https://dzone.com/articles/how-to-read-csv-files-in-java
   - [ ] - configure Travis [[Continuous Integration]] Server
