@@ -2,13 +2,15 @@
 [Introduction to the Standard Directory Layout](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
 # FAQ
 1. Where to find libraries?
-   Use mvnrepository to find libraries and versions - https://mvnrepository.com/artifact/junit/junit/4.12
+   - Use **mvnrepository** to find libraries and versions - https://mvnrepository.com/artifact/junit/junit/4.12
 2. No compiler on `mvn compile`
-   Check if maven can access your java compiler: `javac -version`
+   - Check if maven can access your java compiler: `javac -version`
 
 # Download
 https://maven.apache.org/download.cgi
+
 http://mirror.evowise.com/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip
+
 # Install
 
 ## Windows
