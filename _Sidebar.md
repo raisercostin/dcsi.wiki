@@ -30,6 +30,7 @@
       * [[Code License]]
       * [[Fluent Interface]]
       * [[Exception Handling]]
+      * [Software Versioning](https://en.wikipedia.org/wiki/Software_versioning)
     * Smells
       * [[Global State]]
   * [[Tools]]
