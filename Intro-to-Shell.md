@@ -1,1 +1,2 @@
 - http://mywiki.wooledge.org/BashPitfalls
+- see [[Config Java Tools]]
