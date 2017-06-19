@@ -5,6 +5,7 @@
    - Use **mvnrepository** to find libraries and versions - https://mvnrepository.com/artifact/junit/junit/4.12
 2. No compiler on `mvn compile`
    - Check if maven can access your java compiler: `javac -version`
+   - See [[Config Java Tools]]
 
 # Download
 https://maven.apache.org/download.cgi
