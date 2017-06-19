@@ -1,3 +1,5 @@
+# Guides
+[Introduction to the Standard Directory Layout](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
 # FAQ
 1. Where to find libraries?
    Use mvnrepository to find libraries and versions - https://mvnrepository.com/artifact/junit/junit/4.12
