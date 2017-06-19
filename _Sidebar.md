@@ -32,6 +32,7 @@
     * Smells
       * [[Global State]]
   * [[Tools]]
+    * [[Intro to Shell]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
     * [[Intro to Coding]]
