@@ -50,3 +50,7 @@ mvn exec:java -Dexec.mainClass=ro.dcsi.internship.App
 # ToDo
 - maven file layout
 - [[Convention Over Configuration]]
+- sample pom - http://central.maven.org/maven2/junit/junit/4.12/junit-4.12.pom
+- generated artifacts - http://central.maven.org/maven2/junit/junit/4.12/
+- library dependencies
+- [[Transitive Dependencies]]
