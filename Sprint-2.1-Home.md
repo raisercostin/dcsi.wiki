@@ -1,7 +1,8 @@
   - [ ] install/configure shell
     - [ ] windows: cmder
     - [ ] osx: iTerm
-  - [ ] install java8 `java -version`
+  - [ ] install java8 jre `java -version`
+  - [ ] install java8 jdk `javac -version`
   - [ ] install maven `mvn -version`
   - [x] install git `git version`
   - [ ] install OFM
