@@ -8,3 +8,5 @@
       - `echo $PATH`
       - `echo $JAVA_HOME` - needed by maven
   - `mvn compile`
+
+See [[Intro to Shell]]
