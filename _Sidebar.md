@@ -13,6 +13,7 @@
       * [[Sprint-2.4]]
       * [[Sprint-2.5]]
   * Guides
+    * [[Asking for Help]]
     * [[Principles]]
       * [[principle:PLS]]
       * [[principle:KISS]]
