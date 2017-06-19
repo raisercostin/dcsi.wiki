@@ -45,3 +45,6 @@ mvn eclipse:eclipse
 mvn run
 mvn exec:java -Dexec.mainClass=ro.dcsi.internship.App
 ```
+# ToDo
+- maven file layout
+- [[Convention Over Configuration]]
