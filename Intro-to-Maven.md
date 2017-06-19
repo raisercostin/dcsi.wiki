@@ -20,7 +20,7 @@ mvn archetype:generate
 > template: maven-archetype-quickstart
 > version: 1.1
 > groupId: ro.dcsi.internship
-> artifactId: ship2
+> artifactId: usersync
 > version: 1.0-SNAPSHOT
 > package: ro.dcsi.internship
 ```
