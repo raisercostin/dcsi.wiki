@@ -1,0 +1,16 @@
+# Meeting notes
+- [[Asking Help]]
+- [[Intro to Agile]] - [[Daily Stand-up Meeting]]
+- [[Magical Thinking]]
+- [[Semantic Versioning]]
+- [[Intro to Maven]]
+  - project layout
+  - library unique id
+  - declarative build tool
+  - actions
+    - phases
+    - plugins
+- [[Standing on The Shoulder of Giants]]
+- [[Daily Routine]]
+- [[Top Down Thinking]]
+- [[Intro to Software Design]]
