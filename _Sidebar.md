@@ -23,7 +23,7 @@
       * [[principle:Open Closed]]
     * Concepts
       * [[Refactoring]]
-      * [[TDD]]
+      * [[Test Driven Development]]
       * [[Technical Debt]]
       * [[Convention Over Configuration]]
       * [[Continuous Integration]]
