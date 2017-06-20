@@ -1,6 +1,7 @@
 Books
 - 
 Wikis
-- [canonical c2.com wiki](http://c2.com/cgi/wiki)
+- [canonical wiki - c2.com](http://c2.com/cgi/wiki)
   - [Single Responsibility Principle](http://c2.com/cgi/wiki?SingleResponsibilityPrinciple)
+- [canonical bliki - Martin Fowler](https://martinfowler.com/intro.html)
 - https://en.wikibooks.org/wiki/Subject:Books_by_subject
