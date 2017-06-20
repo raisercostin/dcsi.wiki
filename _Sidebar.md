@@ -34,7 +34,8 @@
       * [[Semantic Versioning]]
     * Smells
       * [[Global State]]
-  * [[Intros]]
+  * Intros
+    * [[Intro to Agile]]
     * [[Intro to Shell]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
