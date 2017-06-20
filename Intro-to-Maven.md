@@ -14,6 +14,12 @@
 - actions
   - phases
   - plugins
+## Advantages
+- manage integration with IDE: where are sources, dependencies, ...
+- automatic download of libraries, sources
+- no scm (git) pollution with binary files
+- manage transitive dependencies
+- manage integration with build servers: Jenkins needed for [[Continuous Integration]]
 
 # FAQ
 1. Where to find libraries?
