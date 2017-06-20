@@ -13,6 +13,7 @@
 - [[Standing on The Shoulder of Giants]]
 - [[Daily Routine]]
 - [[Top Down Thinking]]
+- [[Data Structures]]
 - [[Intro to Software Design]]
 
 # Activities
