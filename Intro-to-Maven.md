@@ -1,5 +1,20 @@
-# Guides
-[Introduction to the Standard Directory Layout](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
+# Concepts
+
+- Maven Project Layout
+  - [Introduction to the Standard Directory Layout](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
+- [[Convention Over Configuration]]
+- artifacts (libraries, sources, docs, pom, metadata) - [sample](http://central.maven.org/maven2/junit/junit/4.12/)
+  - library unique id
+  - library dependencies
+  - repositories
+  - [[Transitive Dependencies]]
+- declarative build tool
+  - pom sample - http://central.maven.org/maven2/junit/junit/4.12/junit-4.12.pom
+  - pom reference
+- actions
+  - phases
+  - plugins
+
 # FAQ
 1. Where to find libraries?
    - Use **mvnrepository** to find libraries and versions - https://mvnrepository.com/artifact/junit/junit/4.12
@@ -22,7 +37,8 @@ http://mirror.evowise.com/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0
 - `sudo apt-get update`
 - `sudo apt-get install maven`
 
-# Create sample java maven project
+# Usage
+## Create sample java maven project
 
 ```
 mvn archetype:generate
@@ -54,10 +70,3 @@ mvn eclipse:eclipse
 mvn run
 mvn exec:java -Dexec.mainClass=ro.dcsi.internship.App
 ```
-# ToDo
-- maven file layout
-- [[Convention Over Configuration]]
-- sample pom - http://central.maven.org/maven2/junit/junit/4.12/junit-4.12.pom
-- generated artifacts - http://central.maven.org/maven2/junit/junit/4.12/
-- library dependencies
-- [[Transitive Dependencies]]
