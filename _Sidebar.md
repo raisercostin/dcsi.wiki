@@ -40,6 +40,7 @@
     * [[Intro to Maven]]
     * [[Intro to Coding]]
     * [[Intro to Tests]]
+    * [[Intro to OFM]]
   * Ships
     * [[Ship-1]] - 2017-May
       * [[Ship-1-Team]]
