@@ -2,9 +2,33 @@
 
 - Maven Project Layout
   - [Introduction to the Standard Directory Layout](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
+  - structure
+    ```
+    pom.xml            <-- project definition
+    .gitignore         <-- not maven specific but present in git projects
+    README.md          <-- not maven but useful for github: a markdown file
+    src/               <-- sources
+      main/            <-- sources needed for library
+        java/          <-- java sources
+        resources/     <-- other files that will be added to library and reachable in classpath
+        webapp/        <-- java web application resources
+        scripts/
+        php/           <-- other type of resources. With different compilators.
+        scala/
+      test/            <-- sources for Unit Tests. will not be bundled in library
+        java/          <-- sources
+        resources/     <-- sources
+      it/              <-- sources for Integration Tests. will not be bundled in library
+        java/
+        resources/
+    target/            <-- generated files. Can be deleted to remove all generated files.
+    ```
 - [[Convention Over Configuration]]
 - artifacts (libraries, sources, docs, pom, metadata) - [sample](http://central.maven.org/maven2/junit/junit/4.12/)
-  - library unique id
+  - library unique id: `<groupId>:<artifactId>:<version>`
+    - groupId - is the group that manages the artifact/library. Is the reversed domain name to ensure the uniqueness of the group based on the domain uniqueness.
+    - artifactId - is the artifact unique id inside a group. The artifact is the generalized name for a library. Could also be an archive with sources, documents, metadata etc.
+    - version - is the version of the artifact. For details see [[semantic versioning]].
   - library dependencies
   - repositories
   - [[Transitive Dependencies]]
