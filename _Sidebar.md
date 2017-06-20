@@ -32,6 +32,7 @@
       * [[Fluent Interface]]
       * [[Exception Handling]]
       * [[Semantic Versioning]]
+      * [[Take It Offline]]
     * Smells
       * [[Global State]]
   * Intros
