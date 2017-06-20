@@ -1,5 +1,5 @@
 # Meeting notes
-- [[Asking Help]]
+- [[Asking for Help]]
 - [[Intro to Agile]] - [[Daily Stand-up Meeting]]
 - [[Magical Thinking]]
 - [[Semantic Versioning]]
