@@ -41,6 +41,8 @@
     * [[Intro to Coding]]
     * [[Intro to Tests]]
     * [[Intro to OFM]]
+    * [[Data Structures]]
+  * [[Resources]]
   * Ships
     * [[Ship-1]] - 2017-May
       * [[Ship-1-Team]]
