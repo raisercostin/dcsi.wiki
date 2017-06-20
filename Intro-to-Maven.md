@@ -1,4 +1,4 @@
-# Concepts
+## Concepts
 
 - Maven Project Layout
   - [Introduction to the Standard Directory Layout](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
@@ -54,7 +54,7 @@
 - manage transitive dependencies
 - manage integration with build servers: Jenkins needed for [[Continuous Integration]]
 
-# FAQ
+## FAQ
 1. Where to find libraries?
    - Use **mvnrepository** to find libraries and versions - https://mvnrepository.com/artifact/junit/junit/4.12
    - See lib.jar, lib-sources.jar and lib.pom http://central.maven.org/maven2/junit/junit/4.12/
@@ -62,22 +62,22 @@
    - Check if maven can access your java compiler: `javac -version`
    - See [[Config Java Tools]]
 
-# Download
+## Download
 https://maven.apache.org/download.cgi
 
 http://mirror.evowise.com/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip
 
-# Install
+## Install
 
-## Windows
+### Windows
 - don't forget to add `..\apache-maven\bin` to your PATH environment variable.
 
-## Ubuntu
+### Ubuntu
 - `sudo apt-get update`
 - `sudo apt-get install maven`
 
-# Usage
-## Create sample java maven project
+## Usage
+### Create sample java maven project
 
 ```
 mvn archetype:generate
@@ -89,7 +89,7 @@ mvn archetype:generate
 > package: ro.dcsi.internship
 ```
 
-## Others
+### Others
 - Windows
 ```
 cd \dev\apache-maven
