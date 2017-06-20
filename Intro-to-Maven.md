@@ -34,10 +34,19 @@
   - [[Transitive Dependencies]]
 - declarative build tool
   - pom sample - http://central.maven.org/maven2/junit/junit/4.12/junit-4.12.pom
-  - pom reference
+  - [pom reference](https://maven.apache.org/pom.html)
 - actions
-  - phases
-  - plugins
+  - [phases and lifecycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html)
+    These are executed via `mvn <phase>`: `mvn clean`, `mvn compile`, `mvn test`
+  - [plugins](https://maven.apache.org/plugins/index.html)
+    These are executed via `mvn <plugin>:<plucinCommand>`: `mvn eclipse:clean`, `mvn eclipse:eclipse -DdownloadSources`
+
+## Resources
+- Better Builds With Maven - free maven book - http://www.scribd.com/doc/238927/Better-Builds-With-Maven
+- https://maven.apache.org/articles.html
+- https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
+- https://maven.apache.org/guides/getting-started/index.html
+
 ## Advantages
 - manage integration with IDE: where are sources, dependencies, ...
 - automatic download of libraries, sources
