@@ -1,0 +1,2 @@
+- [ ] make all the tests pass by implementing readFromCsv method.
+- [ ] to read Chapter 2 and 3 from Test Driven Development [search it in slack](https://dcsi-team.slack.com/messages/search/driven)
