@@ -16,7 +16,7 @@
   * Guides
     * [[Asking for Help]]
     * [[Principles]]
-      * [[principle/PLS]]
+      * [[principle~PLS]]
       * [[principle~KISS]]
       * [[principle~DRY]]
       * [[principle~Fail Fast]]
