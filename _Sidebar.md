@@ -16,11 +16,11 @@
   * Guides
     * [[Asking for Help]]
     * [[Principles]]
-      * [[principle:PLS]]
-      * [[principle:KISS]]
-      * [[principle:DRY]]
-      * [[principle:Fail Fast]]
-      * [[principle:Open Closed]]
+      * [[principle~PLS]]
+      * [[principle~KISS]]
+      * [[principle~DRY]]
+      * [[principle~Fail Fast]]
+      * [[principle~Open Closed]]
     * Concepts
       * [[Refactoring]]
       * [[Test Driven Development]]
