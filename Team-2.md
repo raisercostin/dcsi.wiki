@@ -3,8 +3,7 @@
   - Alin - [[About Alin Penea]]
   - Andrei - [[About Oanca Andrei- Madalin]] 
 - Second 
-  - [[About Catalin G]]
-  - [[About Radu]]
-
-* [[About Cristescu Bogdan Ion]]
-* [[About Bogdan]]
+  - Catalin - [[About Catalin G]]
+  - Radu - [[About Radu]]
+  - Bogdan - [[About Bogdan]]
+  - [[About Cristescu Bogdan Ion]]
