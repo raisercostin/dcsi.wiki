@@ -1,1 +1,1 @@
-- [[Checked Exceptions]]
+- [[Exception Handling]]
