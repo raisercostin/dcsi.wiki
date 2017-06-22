@@ -17,5 +17,5 @@ example
 	- linux `JAVA_HOME=/usr/local/jdk1.8.0_131`
 - To use binaries from those homes, add them to the special **PATH** variable. The binaries are usually in a `bin` directory
 	- windows `set PATH=%JAVA_HOME%\bin;%PATH%`
-	- linux/macos `export PATH=$JAVA_HOME/bin:$PATH`
-- Variables changes DO NOT (this is by design) propagate for running programs, so they should be restarted
+	- linux/osx `export PATH=$JAVA_HOME/bin:$PATH`
+- Variables changes DO NOT propagate for running programs, so they should be restarted. This is by design.
