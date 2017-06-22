@@ -1,7 +1,7 @@
 # Table of Contents
   * [[Home]]
   * Current Ship
-    * [[Ship-2]] - 2017-June
+    * [[Ship 2]] - 2017-June
       * [[Team 2]]
       * [[Backlog 2]]
       * [[Sprint 2.1]]
