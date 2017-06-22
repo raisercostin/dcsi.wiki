@@ -1,3 +1,8 @@
+
+## Golum
+- install jruby: https://github.com/jruby/jruby/wiki/GettingStarted
+- install local gollum: jruby -S gem install gollum
+
 ## Resources
 - https://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/
 - http://www.nomachetejuggling.com/2012/05/15/personal-wiki-using-github-and-gollum-on-os-x/
@@ -18,3 +23,4 @@
 ## Others
 - Golum syntax - not valid anymore since github has other fork.
   - https://github.com/github/gollum/wiki - Github runs wiki using gollum so here is the syntax.
+
