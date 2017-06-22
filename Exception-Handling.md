@@ -1,4 +1,5 @@
 [![Download](https://img.shields.io/badge/page-stub-red.svg)](label~Stub)
+[![Download](https://img.shields.io/badge/page-idiomjava-red.svg)](label~JavaIdiom)
 
 ## Rules
 
