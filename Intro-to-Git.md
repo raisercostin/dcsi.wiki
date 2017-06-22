@@ -24,6 +24,7 @@
     - `git config --unset core.bare`
     - `git config receive.denyCurrentBranch updateInstead`
   * merging but ignoring any proposed change: `git merge origin/branch-to-ignore -s ours`
+- [how to remove folders from history](https://stackoverflow.com/questions/10067848/remove-folder-and-its-contents-from-git-githubs-history)
 * others
   ```
   git add *App.java
