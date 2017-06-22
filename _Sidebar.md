@@ -48,6 +48,8 @@
     * [[Intro to Software Design]]
     * [[Intro to OFM]]
     * [[Data Structures]]
+    * Admin section
+      * [[Intro to Wiki Over Git]]
   * [[Resources]]
   * Ships
     * [[Ship 1]] - 2017-May
