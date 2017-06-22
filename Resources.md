@@ -10,3 +10,4 @@
   - [Single Responsibility Principle](http://c2.com/cgi/wiki?SingleResponsibilityPrinciple)
 - [canonical bliki - Martin Fowler](https://martinfowler.com/intro.html)
 - https://en.wikibooks.org/wiki/Subject:Books_by_subject
+- Design wiki - http://principles-wiki.net/principles:don_t_repeat_yourself
