@@ -2,6 +2,7 @@
 ## Golum
 - install jruby: https://github.com/jruby/jruby/wiki/GettingStarted
 - install local gollum: jruby -S gem install gollum
+  - still doesn't work on windows: https://github.com/gollum/gollum/wiki/Installation#windows
 
 ## Resources
 - https://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/
