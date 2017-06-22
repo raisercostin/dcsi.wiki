@@ -22,6 +22,9 @@
       * [[principle~DRY]]
       * [[principle~Fail Fast]]
       * [[principle~Open Closed]]
+    * [[Java Idioms]]
+      * [[Exception Handling]]
+      * [[Java Try With Resources]]
     * Concepts
       * [[Refactoring]]
       * [[Test Driven Development]]
