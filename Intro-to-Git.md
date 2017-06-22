@@ -3,6 +3,7 @@
   * flow practices - http://nvie.com/posts/a-successful-git-branching-model/
   * gitflow - https://datasift.github.io/gitflow/index.html
   * cheatsheet - https://danielkummer.github.io/git-flow-cheatsheet
+  - common sense average topics - http://think-like-a-git.net/sections/experimenting-with-git/references-make-commits-reachable.html
 * cheatsheet file lifecycle
   * [pdf](http://files.zeroturnaround.com/pdf/zt_git_cheat_sheet.pdf)
   * [article](https://zeroturnaround.com/rebellabs/git-commands-and-best-practices-cheat-sheet)
