@@ -82,6 +82,8 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - curl
     - Linux: `apt install curl` (ubuntu), `yum install curl` (Redhat, Oracle, Centos)
   - Postman - Chrome addon
+- misc
+  - http://launchy.net/
 
 # Infrastructure
 - servers
@@ -99,7 +101,6 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
     - public
     - private
   - others
-    - http://launchy.net/
     - doodle.com - collaborative scheduling
     - roweb static pages
 
