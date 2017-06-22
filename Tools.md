@@ -123,3 +123,4 @@ https://www.sourcetreeapp.com/
     - free, open source
       - https://app.wisemapping.com/c/maps/3/try (can be installed on premise)
       - http://app.mindmapmaker.org
+- diagrams, flowcharts: yED
