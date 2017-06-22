@@ -10,5 +10,5 @@
     - Tom DeMarco - The Deadline
   - concepts
     - [[Convention Over Configuration]]
-    - [[principle:PLS]]
+    - [[principle~PLS]]
     - https://en.wikipedia.org/wiki/List_of_software_development_philosophies
