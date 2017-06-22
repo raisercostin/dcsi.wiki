@@ -99,7 +99,6 @@ https://www.sourcetreeapp.com/
     - Codacy
     - codecov
 - colaboration
-  - wiki
   - google drive
   - scm (git)
     - public
@@ -107,6 +106,13 @@ https://www.sourcetreeapp.com/
   - others
     - doodle
     - roweb static pages
+
+# Creating documentation
+- wiki
+- google's: docs, sheets, slides
+- markdown editors
+  - https://stackedit.io
+  - https://app.classeur.io
 - mindmapping
   - offline
     - Freemind
