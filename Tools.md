@@ -1,8 +1,7 @@
 See also http://raisercostin.org/bliki/MyDevelopmentTools
 - https://web.archive.org/
 
-# Local Dev Tools
-- ide 
+# IDE 
   - eclipse jee neon 4.6
     - plugins
        - csveditor - https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/
@@ -15,7 +14,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 # Build 
   - [[Intro to Maven]] - maven-3.5.0
 
-# Scm 
+# SCM 
   - linux
     - sudo apt-get install git
   - windows
@@ -24,9 +23,14 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - osx
     - SourceTree - GUI for git, for windows too - https://www.sourcetreeapp.com/
 
-# Editors 
+# Text Editors 
   - sublime text - https://www.sublimetext.com/
-  - windows only: notepad++ https://notepad-plus-plus.org/download/
+  - windows
+    - notepad++ https://notepad-plus-plus.org/download/
+  - linux
+    - vi
+    - nano
+    - mcedit
 
 # Shell
   - windows 
@@ -93,6 +97,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 
 # Security
 - keystore explorer - http://keystore-explorer.org/
+- openssl
 
 # Others
 - lanchy - http://launchy.net/
