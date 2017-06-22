@@ -26,7 +26,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 
 # Editors 
   - sublime text - https://www.sublimetext.com/
-  - windows only: Notepad++ https://notepad-plus-plus.org/download/
+  - windows only: notepad++ https://notepad-plus-plus.org/download/
 
 # Shell
   - windows 
@@ -47,7 +47,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - linux
     - ssh
 
-# OFM - ortodox file manager 
+# OFM - orthodox file manager 
   - windows 
     - totalcmd - https://www.ghisler.com/download.htm
     - FAR - http://farmanager.com/download.php?l=en
@@ -56,7 +56,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - java 
     - trolcommander
   - osx
-    - [Commander One ](https://itunes.apple.com/us/app/commander-one-dual-pane-file-manager/id1035236694?mt=12)
+    - [Commander One](https://itunes.apple.com/us/app/commander-one-dual-pane-file-manager/id1035236694?mt=12)
 
 # Package manager 
   - windows 
@@ -70,7 +70,8 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 
 # Virtualization
   - docker
-    - Containers running in a VM (sort of light virtual environment)
+    - containers
+      - on windows is running in a VM and depends on Hyper-V (sort of light virtual environment)
   - kubernetes
     - container cluster manager
   - vagrant
