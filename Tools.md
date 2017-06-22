@@ -11,15 +11,11 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
     - docs
       - https://www.eclipse.org/eclipse/news/4.6/
       - Tips And Tricks
-    - https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-jee-neon-3-win32-x86_64.zip
 
-# Security tools
-- http://keystore-explorer.org/
-
-# Others
-- build 
+# Build 
   - [[Intro to Maven]] - maven-3.5.0
-- scm 
+
+# Scm 
   - linux
     - sudo apt-get install git
   - windows
@@ -27,27 +23,42 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
     - tortoisegit-2.4.0.2 - https://download.tortoisegit.org/tgit/2.4.0.0/TortoiseGit-2.4.0.2-64bit.msi
   - osx
     - SourceTree - GUI for git, for windows too - https://www.sourcetreeapp.com/
-- editors 
+
+# Editors 
   - sublime text - https://www.sublimetext.com/
   - windows only: Notepad++ https://notepad-plus-plus.org/download/
-- shell
+
+# Shell
   - windows 
     - cmder - http://cmder.net/
   - linux 
     - bash 
   - osx 
     - bash 
-- ofm - ortodox file manager 
+
+# Remote shell 
+  - windows 
+    - mobaxterm - http://mobaxterm.mobatek.net/
+      - ssh 
+    - puttytray - https://puttytray.goeswhere.com/
+      - ssh 
+    - winscp
+      - file transfer (covered by Total Commander as well)
+  - linux
+    - ssh
+
+# OFM - ortodox file manager 
   - windows 
     - totalcmd - https://www.ghisler.com/download.htm
     - FAR - http://farmanager.com/download.php?l=en
-  - *NIX        
+  - linux        
     - mc (Midnight Commander)
   - java 
     - trolcommander
   - osx
     - [Commander One ](https://itunes.apple.com/us/app/commander-one-dual-pane-file-manager/id1035236694?mt=12)
-- package manager 
+
+# Package manager 
   - windows 
     - chocolatey 
   - osx 
@@ -56,15 +67,8 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
     - apt-get
   - centos, redhat
     - yum
-- remote shell 
-  - windows 
-    - mobaxterm - http://mobaxterm.mobatek.net/
-      - ssh 
-    - puttytray - https://puttytray.goeswhere.com/
-      - ssh 
-    - winscp
-      - file transfer (covered by Total Commander as well)
-- virtualization
+
+# Virtualization
   - docker
     - Containers running in a VM (sort of light virtual environment)
   - kubernetes
@@ -72,18 +76,25 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - vagrant
     - vm manager and provisioning 
   - virtualbox
-    - free virtual machine (not compatible with Docker on Windows)
+    - free virtual machine (not compatible with Hyper-V on Windows)
   - Microsoft Hyper-V (Windows 8/10 Pro only)
-- language 
+
+# Language 
   - java 
     - jdk8u131 - Java SE Development Kit
       - [~ oracle.com &gt; Technetwork &gt; Java &gt; Javase &gt; Downloads &gt; Jdk8-downloads-2133151 ](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-- working with API:
+
+# Working with API:
   - curl
-    - Linux: `apt install curl` (ubuntu), `yum install curl` (Redhat, Oracle, Centos)
-  - Postman - Chrome addon
-- misc
-  - http://launchy.net/
+    - linux: `apt install curl` (ubuntu), `yum install curl` (Redhat, Oracle, Centos)
+    - windows: installed with cmder
+  - postman - chrome addon
+
+# Security
+- keystore explorer - http://keystore-explorer.org/
+
+# Others
+- lanchy - http://launchy.net/
 
 # Infrastructure
 - servers
@@ -91,9 +102,9 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
     - travis
     - jenkins
   - code quality
-    - Codacy
+    - codacy
     - codecov
-- colaboration
+# Colaboration
   - github's wiki
   - slack
   - google drive
