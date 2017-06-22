@@ -2,6 +2,7 @@
 - https://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/
 - http://www.nomachetejuggling.com/2012/05/15/personal-wiki-using-github-and-gollum-on-os-x/
 - https://github.com/blog/774-git-powered-wikis-improved
+- http://albertomiorin.com/blog/2013/03/25/the-zen-of-wiki-with-gollum/
 
 ## Alternatives
 - github.com
