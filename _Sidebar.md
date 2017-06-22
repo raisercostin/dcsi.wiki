@@ -13,6 +13,7 @@
       * [[Sprint 2.3 Home]]
       * [[Sprint 2.4]]
       * [[Sprint 2.5]]
+  * [[Tools]]
   * Guides
     * [[Asking for Help]]
     * [[Principles]]
