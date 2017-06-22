@@ -51,7 +51,7 @@
   * [[Resources]]
   * Ships
     * [[Ship-1]] - 2017-May
-      * [[Ship-1-Team]]
+      * [[Team 1]]
       * [[Backlog-1]]
       * [[Sprint-1.1]]
       * [[Sprint-1.2]]
