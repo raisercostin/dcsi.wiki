@@ -107,3 +107,13 @@ https://www.sourcetreeapp.com/
   - others
     - doodle
     - roweb static pages
+- mindmapping
+  - offline
+    - Freemind
+  - online
+    - free
+      - https://mind42.com	
+      - https://irisdesk.io (collaborative, beta, buggy)
+    - free, open source
+      - https://app.wisemapping.com/c/maps/3/try (can be installed on premise)
+      - http://app.mindmapmaker.org
