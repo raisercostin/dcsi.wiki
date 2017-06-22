@@ -50,11 +50,11 @@
     * [[Data Structures]]
   * [[Resources]]
   * Ships
-    * [[Ship-1]] - 2017-May
+    * [[Ship 1]] - 2017-May
       * [[Team 1]]
-      * [[Backlog-1]]
-      * [[Sprint-1.1]]
-      * [[Sprint-1.2]]
-      * [[Sprint-1.3]]
-      * [[Sprint-1.4]]
-      * [[Sprint-1.5]]
+      * [[Backlog 1]]
+      * [[Sprint 1.1]]
+      * [[Sprint 1.2]]
+      * [[Sprint 1.3]]
+      * [[Sprint 1.4]]
+      * [[Sprint 1.5]]
