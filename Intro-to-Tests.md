@@ -24,15 +24,4 @@ We investigate a failed test from the most probable cause to least probable
   * bug in firmware
   * bug in hardware
 
-# TDD - Test Driven Development
-
-## TDD mantra
-1. break/add a test
-2. fix the test (hack the fix)
-3. cleanup ([[Refactor]] to reduce [[Technical Debt]])
-4. repeat from 1
-
-## Why tests are helpful
-* good upfront design
-* focus on what is to be solved
-* focus on next dev session if the session was finished by locally breaking a test
+see also [[Test Driven Development]]
