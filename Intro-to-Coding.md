@@ -17,3 +17,4 @@
 5. Try to use
    - final fields
 6. Beans, Getters and Setters are overhyped
+  - Immutable classes (do not confuse with final fields)
