@@ -1,5 +1,5 @@
 ## TDD mantra
-1. break/add a test
+1. break/add a test or merge :D
 2. fix the test (hack the fix)
 3. cleanup ([[Refactor]] to reduce [[Technical Debt]])
 4. repeat from 1
