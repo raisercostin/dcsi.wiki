@@ -29,10 +29,29 @@
   - use public final fields
 - Techniques
   - TDD's [[Pair Programming]]
+- Merging problems
+  - formatting: whitespace, end of lines, tabs, encoding
+  - respect location conventions
+  - two/three way compare
+  - git merge with conflicts: ours, theirs, mixed file
+  - copy in other files
+  - with totalcmd sync dirs
+    - recursive
+    - ignoring folders: `*.*|.git\ target\`
+    - by content, ignore date
+- Refactorings
+  - extract method
+  - rename class/method
+  - extract interface
+- TDD
+  - create code via quick fix (eclipse : `ctrl+1`)
 
 # Activities
-- [ ] mergining branches with conflicts
+- [ ] merging branches with conflicts
 - [ ] standard format
   - [[End Of Lines]]
   - [[Encoding]] - UTF8
   - [[Why use spaces against tabs|Use Spaces]]
+- [ ] Respect [[TDD Mantra|TDD]]
+- [ ] merge with totalcommander
+- [ ] allow multiple implementations
