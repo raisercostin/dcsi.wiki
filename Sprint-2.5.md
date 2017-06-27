@@ -1,5 +1,3 @@
-[![Download](https://img.shields.io/badge/page-stub-red.svg)](label~Stub)
-
 # Meeting notes
 - [[Null Object]]
 - [[Briciul lui Occam]]
