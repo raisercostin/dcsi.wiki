@@ -14,11 +14,21 @@
   - [[Static fields]] & [[Immutability]] & [[Global State]]
   - [[Final fields]]
 - Huge Coding Improvements (the Big Lessons)
-  - Basic -> C/C++/Pascal (code & parameters reuse)
+  - Basic -> C/C++/Pascal (code & parameters reuse, procedural control structures)
   - C++ -> STL (standard library usage, reuse through libraries)
   - C++ -> Java (automatic memory management & no pointer arithmetic & OS independence)
   - Java -> Spring Framework (adding [[Dependency Injection]])
-  - 
+  - Java -> Scala (get rid of loops and exceptions)
+    - functional immutable collections (www.vavr.io, old javaslang.io)
+    - lambda expressions (Java8)
+    - types for: exceptions, options(java's Optional)
+- Small Lessons
+  - use the proper tool
+  - discard getters - method getInteger vs field integer breaks [[Liskov Substitution Principle]]
+  - discard setters - immutable data
+  - use public final fields
+- Techniques
+  - TDD's [[Pair Programming]]
 
 # Activities
 - [ ] mergining branches with conflicts
