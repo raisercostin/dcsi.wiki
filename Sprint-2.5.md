@@ -13,6 +13,12 @@
 - Code review
   - [[Static fields]] & [[Immutability]] & [[Global State]]
   - [[Final fields]]
+- Huge Coding Improvements (the Big Lessons)
+  - Basic -> C/C++/Pascal (code & parameters reuse)
+  - C++ -> STL (standard library usage, reuse through libraries)
+  - C++ -> Java (automatic memory management & no pointer arithmetic & OS independence)
+  - Java -> Spring Framework (adding [[Dependency Injection]])
+  - 
 
 # Activities
 - [ ] mergining branches with conflicts
