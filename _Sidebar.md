@@ -14,6 +14,12 @@
       * [[Sprint 2.4 Home]]
       * [[Sprint 2.5]]
       * [[Sprint 2.5 Home]]
+      * [[Sprint 2.6]]
+      * [[Sprint 2.6 Home]]
+      * [[Sprint 2.7]]
+      * [[Sprint 2.7 Home]]
+      * [[Sprint 2.8]]
+      * [[Sprint 2.8 Home]]
   * [[Tools]]
   * Guides
     * [[Asking for Help]]
