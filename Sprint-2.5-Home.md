@@ -1,0 +1,4 @@
+- [ ] Implement a new readUsers/writeUsers through connection to ForgeRock
+  - [ ] select a http library
+  - [ ] select a json library (or not)
+- [ ] create tests
