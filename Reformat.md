@@ -10,10 +10,10 @@
 - UTF8
 - Ascii
 
-## Code formatters
+## Code Formatters
 - Java
 - Xml
-## Format validators
+## Code Validators
 - Java
 - Xml
 
