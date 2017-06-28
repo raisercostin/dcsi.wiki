@@ -39,3 +39,8 @@
 - http://wiki.pentaho.com/display/PEOpen/Code+Formatting+and+CheckStyle
 - http://maven.apache.org/plugins/maven-checkstyle-plugin/plugin-info.html
 - compatible eclipse cleanup with checkstyle - https://stackoverflow.com/questions/21211586/is-there-an-eclipse-clean-up-profile-that-matches-the-checkstyle-format-rules
+- https://stackoverflow.com/questions/5003830/automatic-eol-conversion-in-eclipse
+- https://github.com/google/styleguide
+- sonar - http://centrumsystems.com.au/coding-standards-harmony/
+- https://stackoverflow.com/questions/21211586/is-there-an-eclipse-clean-up-profile-that-matches-the-checkstyle-format-rules
+- google java guide - https://google.github.io/styleguide/javaguide.html
