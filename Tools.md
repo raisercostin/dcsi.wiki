@@ -15,11 +15,15 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 # Build 
   - [[Intro to Maven]] - maven-3.5.0
   - plugins
-    - checkstyle - http://eclipse-cs.sourceforge.net/#!/custom-config
+    - checkstyle - http://maven.apache.org/plugins/maven-checkstyle-plugin/plugin-info.html
 
 # Code Review Tools
   - [google style configs](https://github.com/google/styleguide/)
-  - google checkstyle config - https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml
+  - checkstyle
+    - http://checkstyle.sourceforge.net/
+    - google checkstyle config - https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml
+    - maven checkstyle
+
 # SCM 
   - linux
     - sudo apt-get install git
