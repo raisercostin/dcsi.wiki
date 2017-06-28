@@ -44,3 +44,4 @@
 - sonar - http://centrumsystems.com.au/coding-standards-harmony/
 - https://stackoverflow.com/questions/21211586/is-there-an-eclipse-clean-up-profile-that-matches-the-checkstyle-format-rules
 - google java guide - https://google.github.io/styleguide/javaguide.html
+- maven-checkstyle-plugin-2.17 depends on checkstyle-6.11.2 with default google_checks.xml https://raw.githubusercontent.com/checkstyle/checkstyle/checkstyle-6.11.2/src/main/resources/google_checks.xml
