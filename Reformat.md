@@ -21,3 +21,20 @@
 # Resources
 - https://eclipsesource.com/blogs/2013/07/09/invisible-chaos-mastering-white-spaces-in-eclipse/
 - ant tasks: https://ant.apache.org/manual/Tasks/fixcrlf.html
+- http://code.revelc.net/formatter-maven-plugin/examples.html#Custom_Configuration_File
+- configure checkstyle to reject specific EOLs
+  - https://github.com/checkstyle/checkstyle/issues/893
+  - https://stackoverflow.com/questions/15003871/how-to-make-maven-checking-the-source-end-of-line
+- eclipse source formatting - https://www.ralfebert.de/archive/java/source_formatting/
+- http://www.jillesvangurp.com/2015/01/29/enforcing-code-conventions-in-java/
+- https://stackoverflow.com/questions/1955514/best-practices-for-code-formatting-on-large-projects
+- eclipse checkstyle integration - http://eclipse-cs.sourceforge.net/#!/
+- convert from checkstyle to eclipse formatter: Doesn't work for now. https://stackoverflow.com/questions/8327498/converting-an-eclipse-formatter-file-to-a-checkstyle-file
+- checkstyle config https://stackoverflow.com/questions/34591512/configure-automatically-tab-character-for-eclipse-formatter-from-checkstyle-conf
+- config of checkstyle and java formatter https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Java-code-Formater-and-Checkstyle-configuration-for-development
+- sample sortpom - https://github.com/revelc/formatter-maven-plugin/blob/master/pom.xml
+- http://www.jillesvangurp.com/2015/01/29/enforcing-code-conventions-in-java/
+- eclipse code formatter for intelij https://blog.jetbrains.com/idea/2014/01/intellij-idea-13-importing-code-formatter-settings-from-eclipse/
+- https://stackoverflow.com/questions/12872283/using-checkstyle-to-format-code
+- http://wiki.pentaho.com/display/PEOpen/Code+Formatting+and+CheckStyle
+- http://maven.apache.org/plugins/maven-checkstyle-plugin/plugin-info.html
