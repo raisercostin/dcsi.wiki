@@ -108,4 +108,6 @@ mvn eclipse:help
 mvn eclipse:eclipse
 mvn run
 mvn exec:java -Dexec.mainClass=ro.dcsi.internship.App
+# display last plugin versions
+mvn versions:display-plugin-updates
 ```
