@@ -38,3 +38,4 @@
 - https://stackoverflow.com/questions/12872283/using-checkstyle-to-format-code
 - http://wiki.pentaho.com/display/PEOpen/Code+Formatting+and+CheckStyle
 - http://maven.apache.org/plugins/maven-checkstyle-plugin/plugin-info.html
+- compatible eclipse cleanup with checkstyle - https://stackoverflow.com/questions/21211586/is-there-an-eclipse-clean-up-profile-that-matches-the-checkstyle-format-rules
