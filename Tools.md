@@ -7,6 +7,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
        - csveditor - https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/
        - UML diagrams (class, sequence) - http://www.objectaid.com/
        - checkstyle - http://eclipse-cs.sourceforge.net/#!/custom-config
+         - config https://github.com/google/styleguide
     - docs
       - https://www.eclipse.org/eclipse/news/4.6/
       - Tips And Tricks
@@ -15,6 +16,9 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - [[Intro to Maven]] - maven-3.5.0
   - plugins
     - checkstyle - http://eclipse-cs.sourceforge.net/#!/custom-config
+
+# Code Review Tools
+  - [google style configs](https://github.com/google/styleguide/)
 
 # SCM 
   - linux
