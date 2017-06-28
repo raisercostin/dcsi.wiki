@@ -19,7 +19,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 
 # Code Review Tools
   - [google style configs](https://github.com/google/styleguide/)
-
+  - google checkstyle config - https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml
 # SCM 
   - linux
     - sudo apt-get install git
