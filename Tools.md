@@ -14,7 +14,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 # Build 
   - [[Intro to Maven]] - maven-3.5.0
   - plugins
-    - checkstyle
+    - checkstyle - http://eclipse-cs.sourceforge.net/#!/custom-config
 
 # SCM 
   - linux
