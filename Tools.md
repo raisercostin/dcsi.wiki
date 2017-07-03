@@ -32,6 +32,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
     - tortoisegit-2.4.0.2 - https://download.tortoisegit.org/tgit/2.4.0.0/TortoiseGit-2.4.0.2-64bit.msi
   - osx
     - SourceTree - GUI for git, for windows too - https://www.sourcetreeapp.com/
+    - GitKraken - GUI for git, for Windows and Linux too - https://www.gitkraken.com/
 
 # Text Editors 
   - sublime text - https://www.sublimetext.com/
