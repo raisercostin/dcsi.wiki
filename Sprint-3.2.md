@@ -1,2 +1,2 @@
 # Notes
-- Explain wiki
+- [[Intro to Wiki]]
