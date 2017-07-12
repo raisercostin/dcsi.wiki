@@ -1,2 +1,2 @@
 # [[About Dragos Dima]] 
--[[ About Liviu Cristinescu ]]
+- [[About Cristi Grigore]]
