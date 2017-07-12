@@ -8,7 +8,7 @@
 	- [[https://en.wikipedia.org/wiki/Environment_variable]]
 	- [[https://en.wikipedia.org/wiki/Path_(computing)]]
 - Many programs use a so called **HOME** variable, like:
-	- `JAVA_HOME` for JDK or JRE
+	- `JAVA_HOME` for JDK (JRE is not good because you will not have access to the compiler: javac)
 	- `M2_HOME` for Maven
 - The format of a HOME variable:
 `MY_HOME=InstallDir`
