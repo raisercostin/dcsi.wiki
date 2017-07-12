@@ -83,8 +83,8 @@ Unzip
 
 ## Validate Install
 ```
-> echo $MAVEN_VERSION
-> echo %MAVEN_VERSION%
+> echo $M2_HOME
+> echo %M2_HOME%
 > echo $PATH|grep maven
 > echo %PATH%|grep maven
 > mvn -version
