@@ -1,5 +1,7 @@
 # Notes
 - [[Intro to Wiki]]
+- End of lines
+
 # Activities
 - validare versiune git:
   ```
