@@ -3,6 +3,7 @@
     - [ ] osx: iTerm
   - [ ] install java8 jre `java -version`
   - [ ] install java8 jdk `javac -version`
+  - [ ] execute `echo %JAVA_HOME%` on windows, `echo $JAVA_HOME` on linux/osx
   - [ ] install maven `mvn -version`
   - [x] install git `git version`
   - [ ] install OFM
