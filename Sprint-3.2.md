@@ -1,4 +1,8 @@
 # Notes
 - [[Intro to Wiki]]
 # Activities
-- "git --version" instead of "git -version" -> pentru verificarea versiunii git
+- validare versiune git:
+  ```
+  > git --version
+  git version 2.11.0.windows.1
+   ```
