@@ -43,6 +43,7 @@
     * [[Intro to Shell]]
     * [[Intro to Git]]
     * [[Intro to Maven]]
+    * [[Intro to Wiki]]
     * [[Intro to Coding]]
     * [[Intro to Tests]]
     * [[Intro to Software Design]]
