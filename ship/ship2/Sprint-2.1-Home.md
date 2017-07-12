@@ -4,6 +4,11 @@
   - [ ] install java8 jre `java -version`
   - [ ] install java8 jdk `javac -version`
   - [ ] execute `echo %JAVA_HOME%` on windows, `echo $JAVA_HOME` on linux/osx
+  - [ ] execute
+      ```
+     > which java
+     /c/ProgramDa4a/Oracle/Java/javapath/java
+     ```
   - [ ] install maven `mvn -version` - see [[Intro-to-Maven|Intro-to-Maven#install]]
   - [x] install git `git version`
   - [ ] install OFM
