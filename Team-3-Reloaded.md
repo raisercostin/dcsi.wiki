@@ -1,4 +1,4 @@
-- [[About Dragos Dima]] ![](- ![] (https://www.haskell.org/happy/Happy.gif))
+- [[About Dragos Dima]] ![](https://www.haskell.org/happy/Happy.gif)
 - [[About Cristi Grigore]]
 - [[About Iacob Iulian]]
 - [[About Costin Grigore]] - ![](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAuUAAAAJGVjMDcyZTY3LTI2MTQtNDNmOC1hMjA0LTk0MjMyZThlZWU2YQ.jpg)
