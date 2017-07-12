@@ -1,4 +1,4 @@
-## Concepts
+# Concepts
 
 - Maven Project Layout
   - [Introduction to the Standard Directory Layout](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
@@ -41,20 +41,20 @@
   - [plugins](https://maven.apache.org/plugins/index.html)
     These are executed via `mvn <plugin>:<plucinCommand>`: `mvn eclipse:clean`, `mvn eclipse:eclipse -DdownloadSources`
 
-## Resources
+# Resources
 - Better Builds With Maven - free maven book - http://www.scribd.com/doc/238927/Better-Builds-With-Maven
 - https://maven.apache.org/articles.html
 - https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
 - https://maven.apache.org/guides/getting-started/index.html
 
-## Advantages
+# Advantages
 - manage integration with IDE: where are sources, dependencies, ...
 - automatic download of libraries, sources
 - no scm (git) pollution with binary files
 - manage transitive dependencies
 - manage integration with build servers: Jenkins needed for [[Continuous Integration]]
 
-## FAQ
+# FAQ
 1. Where to find libraries?
    - Use **mvnrepository** to find libraries and versions - https://mvnrepository.com/artifact/junit/junit/4.12
    - See lib.jar, lib-sources.jar and lib.pom http://central.maven.org/maven2/junit/junit/4.12/
@@ -62,12 +62,17 @@
    - Check if maven can access your java compiler: `javac -version`
    - See [[Config Java Tools]]
 
-## Download
-https://maven.apache.org/download.cgi
+# Install
 
-http://mirror.evowise.com/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip
+## Download
+- Download from
+  - https://maven.apache.org/download.cgi
+  - http://mirror.evowise.com/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip
 
 ## Install
+Unzip
+
+## Configure
 
 ### Windows
 - don't forget to add `..\apache-maven\bin` to your PATH environment variable.
@@ -76,7 +81,22 @@ http://mirror.evowise.com/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0
 - `sudo apt-get update`
 - `sudo apt-get install maven`
 
-## Usage
+## Validate Install
+```
+> echo $MAVEN_VERSION
+> echo %MAVEN_VERSION%
+> echo $PATH|grep maven
+> echo %PATH%|grep maven
+> mvn -version
+Apache Maven 3.3.9 (bb52d8502b132ec0a5a3f4c09453c07478323dc5; 2015-11-10T18:41:47+02:00)
+Maven home: C:\dev\apache-maven\bin\..
+Java version: 1.8.0_121, vendor: Oracle Corporation
+Java home: D:\forgerock\jdk1.8.0_121\jre
+Default locale: en_US, platform encoding: Cp1252
+OS name: "windows 10", version: "10.0", arch: "amd64", family: "dos"
+```
+
+# Usage
 ### Create sample java maven project
 
 ```
