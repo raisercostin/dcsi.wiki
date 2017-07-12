@@ -1,2 +1,3 @@
 - [[About Sorin Dragan]]
 - [[About Costin Grigore]]
+- [[About Lavinia Grigore]]
