@@ -1,4 +1,4 @@
-- [[About Dragos Dima]] ![](https://www.haskell.org/happy/Happy.gif)
+- [[About Dragos Dima]] Drg ![](https://www.haskell.org/happy/Happy.gif)
 - [[About Cristi Grigore]]
 - [[About Iacob Iulian]]
 - [[About Liviu Cristinescu]] - ![](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAPlAAAAJDk3YTk4OGRkLTYxYjQtNDI0My05MjhmLWI4NDhhNTg2MDk2Mg.jpg)
