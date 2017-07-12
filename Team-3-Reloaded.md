@@ -1,5 +1,5 @@
 - [[About Dragos Dima]] 
-- [[About Cristi Grigore]]
+- [[About Cristi Grigore]] - ![](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAuUAAAAJGVjMDcyZTY3LTI2MTQtNDNmOC1hMjA0LTk0MjMyZThlZWU2YQ.jpg)
 - [[About Iacob Iulian]]
 - [[About Costin Grigore]]
 - [[About Liviu Cristinescu]]
