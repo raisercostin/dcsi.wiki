@@ -19,3 +19,4 @@ example
 	- windows `set PATH=%JAVA_HOME%\bin;%PATH%`
 	- linux/osx `export PATH=$JAVA_HOME/bin:$PATH`
 - Variables changes DO NOT propagate for running programs, so they should be restarted. This is by design.
+- [![](http://zdnet4.cbsistatic.com/hub/i/2016/06/02/d3123d7a-c428-457c-bbc3-b56701c5c990/edit-system-path.jpg)](http://www.zdnet.com/article/windows-10-tip-point-and-click-to-edit-the-system-path-variable/)
