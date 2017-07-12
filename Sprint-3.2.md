@@ -1,6 +1,6 @@
 # Notes
 - [[Intro to Wiki]]
-- End of lines
+- [[End of lines|Reformat]]
 
 # Activities
 - validare versiune git:
