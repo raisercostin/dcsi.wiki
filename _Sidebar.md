@@ -3,6 +3,7 @@
   * Current Ship
     * [[Ship 3]] - 2017-July
       * [[Team 3]]
+      * [[Team 3 Reloaded]]
       * [[Backlog 3]]
       * [[Sprint 3.1]]
       * [[Sprint 3.1 Home]]
