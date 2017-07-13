@@ -6,7 +6,8 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 Cleanup
 - CCLeaner
 - DIst CLeanup
-Analyse Space
+
+Analyze Space
 - WinDirStat
 # File Tools
 # Source Tools
