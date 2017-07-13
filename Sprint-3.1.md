@@ -1,5 +1,5 @@
 # Notes
-- Presentation https://docs.google.com/presentation/d/1vN3h1S6eH7HXGNa6oZl_8Qklv12Wq9QAl4w9GeAbOEw/edit?usp=sharing
+- Presentation https://docs.google.com/presentation/d/1vN3h1S6eH7HXGNa6oZl_8Qklv12Wq9QAl4w9GeAbOEw/present
 - See [[Sprint 2.1]]
 - OS package manager
 - git as a file versioning system helps on several problems
