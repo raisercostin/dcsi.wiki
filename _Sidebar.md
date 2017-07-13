@@ -14,6 +14,12 @@
       * [[Sprint 3.4]]
       * [[Sprint 3.4 Home]]
   * [[Tools]]
+    * [[Environment Tools]]
+    * [[File Tools]]
+    * [[Source Tools]]
+    * [[Information Tools]]
+    * [[Collaboration Tools]]
+    * [[Infrastructure Tools]]
   * Guides
     * [[Asking for Help]]
     * [[Principles]]
