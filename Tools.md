@@ -1,6 +1,22 @@
 See also http://raisercostin.org/bliki/MyDevelopmentTools
 - https://web.archive.org/
+# Physical Tools
+# Environment Tools
+## Windows Administration
+Cleanup
+- CCLeaner
+- DIst CLeanup
+Analyse Space
+- WinDirStat
+# File Tools
+# Source Tools
+# Information Tools
+# Collaboration Tools
+# Infrastructure Tools
+# Language Tools
+# Concepts as Tools
 
+---
 # IDE 
   - eclipse jee neon 4.6
     - plugins
