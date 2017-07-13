@@ -5,7 +5,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 ## Windows Administration
 Cleanup
 - CCLeaner
-- DIst CLeanup
+- [DiskCleanup](https://www.computerhope.com/jargon/d/diskclea.htm)
 
 Analyze Space
 - WinDirStat
