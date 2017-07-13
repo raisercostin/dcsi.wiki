@@ -1,7 +1,7 @@
 See also http://raisercostin.org/bliki/MyDevelopmentTools
 - https://web.archive.org/
-# Physical Tools
-# Environment Tools
+# Physical
+# Environment
 ## Windows Administration
 Cleanup
 - CCLeaner
@@ -9,12 +9,12 @@ Cleanup
 
 Analyze Space
 - WinDirStat
-# File Tools
-# Source Tools
-# Information Tools
-# Collaboration Tools
-# Infrastructure Tools
-# Language Tools
+# File
+# Source
+# Information
+# Collaboration
+# Infrastructure
+# Language
 # Concepts as Tools
 
 ---
