@@ -77,3 +77,12 @@
   mvn test
   ```
 * github badges - https://shields.io/
+
+# Advanced
+1. List all tags that point to a commit
+
+    ```git tag --points-at f96e7cadce8eda56b037b10a31fbd3815eaa8b3f|xargs git tag -d```
+
+2. Delete a set of tags from console
+    ```xargs git tag -d <&1```
+
