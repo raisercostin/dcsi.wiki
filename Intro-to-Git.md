@@ -1,3 +1,7 @@
+For install go to Install section.
+
+# Usage
+
 Flow Practices - http://nvie.com/posts/a-successful-git-branching-model/
 
 * cheatsheet file lifecycle
@@ -88,3 +92,7 @@ Flow Practices - http://nvie.com/posts/a-successful-git-branching-model/
 
 2. Delete a set of tags from console
     ```xargs git tag -d <&1```
+
+# Install
+## OSX
+`brew install git`
