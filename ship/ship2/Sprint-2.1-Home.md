@@ -12,7 +12,7 @@
      /c/ProgramDa4a/Oracle/Java/javapath/java
      ```
   - [ ] install maven `mvn -version` - see [[Intro-to-Maven|Intro-to-Maven#install]]
-- [x] install git `git version`
+- [x] [[install git|Intro to Git]] (validate with `git version`)
 - [ ] install OFM
     - [ ] windows: totalcmd
     - [ ] osx: trolCommander
