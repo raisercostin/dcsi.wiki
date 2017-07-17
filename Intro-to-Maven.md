@@ -130,4 +130,15 @@ mvn run
 mvn exec:java -Dexec.mainClass=ro.dcsi.internship.App
 # display last plugin versions
 mvn versions:display-plugin-updates
+
+12606  java -version
+12607  javac -version
+12608  mvn -version
+12609  mvn archetype:generate
+12610  mc
+12611  pwd
+12612  cd work
+12613  mvn archetype:generate
+12614  mvn archetype:generate
+12615  history
 ```
