@@ -10,8 +10,9 @@ Cleanup
 Analyze Space
 - WinDirStat
 ## Shell
-- screen
-- htop
+- screen - start persistent shell sessions. you can reconnect to them
+- htop - monitor processors
+- bmon - monitor network
 # File
 # Source
 # Information
