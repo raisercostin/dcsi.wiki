@@ -9,6 +9,9 @@ Cleanup
 
 Analyze Space
 - WinDirStat
+## Shell
+- screen
+- htop
 # File
 # Source
 # Information
