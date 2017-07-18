@@ -13,6 +13,7 @@ Analyze Space
 - screen - start persistent shell sessions. you can reconnect to them
 - htop - monitor processors
 - bmon - monitor network
+- sensors
 # File
 # Source
 # Information
