@@ -104,7 +104,7 @@ Analyze Space
     - brew+cask 
   - ubuntu 
     - apt-get
-  - centos, redhat
+  - centos, redhat, oracle
     - yum
 
 # Virtualization
@@ -163,18 +163,20 @@ Analyze Space
 
 # Creating documentation
 - wiki
-- google's: docs, sheets, slides
+- google: docs, sheets, slides
 - markdown editors
-  - https://stackedit.io
+  - https://stackedit.io (also integrates with google drive)
   - https://app.classeur.io
 - mindmapping
   - offline
     - Freemind
   - online
     - free
+      - http://minditxyz.herokuapp.com
       - https://mind42.com	
       - https://irisdesk.io (collaborative, beta, buggy)
     - free, open source
       - https://app.wisemapping.com/c/maps/3/try (can be installed on premise)
       - http://app.mindmapmaker.org
-- diagrams, flowcharts: yED
+- diagrams, flowcharts
+  - yED - http://www.yworks.com/downloads#yEd
