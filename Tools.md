@@ -88,12 +88,14 @@ Analyze Space
   - windows 
     - totalcmd - https://www.ghisler.com/download.htm
     - FAR - http://farmanager.com/download.php?l=en
+    - mc (Midnight Commander port for windows) - https://sourceforge.net/projects/mcwin32/
   - linux        
     - mc (Midnight Commander)
   - java 
     - trolcommander
   - osx
     - [Commander One](https://itunes.apple.com/us/app/commander-one-dual-pane-file-manager/id1035236694?mt=12)
+    - mc (Midnight Commander port for osx) - http://louise.hu/poet/tag/mc/
 
 # Package manager 
   - windows 
@@ -127,13 +129,17 @@ Analyze Space
     - linux: `apt install curl` (ubuntu), `yum install curl` (Redhat, Oracle, Centos)
     - windows: installed with cmder
   - postman - chrome addon
+  - SoapUI - https://www.soapui.org/downloads/soapui.html
 
 # Security
 - keystore explorer - http://keystore-explorer.org/
 - openssl
 
-# Others
-- lanchy - http://launchy.net/
+# Launcher
+- windows
+  - wox - http://getwox.com
+- osx
+  - built in
 
 # Infrastructure
 - servers
