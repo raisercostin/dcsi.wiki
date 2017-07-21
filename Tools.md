@@ -9,8 +9,10 @@ Cleanup
 
 Analyze Space
 - WinDirStat
+
 ## Shell
 - screen - start persistent shell sessions. you can reconnect to them
+  - A modern alternative: tmux (https://gist.github.com/MohamedAlaa/2961058)
 - htop - monitor processors
 - bmon - monitor network
 - sensors
