@@ -25,7 +25,7 @@
     * [[Concepts as Tools|Tools#concepts]]
   * Guides
     * [[Asking for Help]]
-    * [[Principles]]
+    * Principles
       * [[principle~PLS]]
       * [[principle~KISS]]
       * [[principle~DRY]]
