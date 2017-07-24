@@ -25,3 +25,6 @@ We investigate a failed test from the most probable cause to least probable
   * bug in hardware
 
 see also [[Test Driven Development]]
+
+# Notes
+- Do not comment tests add @Ignore
