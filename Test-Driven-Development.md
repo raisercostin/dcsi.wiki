@@ -10,3 +10,7 @@
 * focus on next dev session if the session was finished by locally breaking a test
 
 See http://agiledata.org/essays/tdd.html
+
+
+Kent Beck - TDD
+https://www.dropbox.com/s/h1c7wkdocmi6ii7/all%20-%20Kent%20Beck%20-%20Test%20Driven%20Development%20By%20Example%20%282002%29.pdf?dl=0
