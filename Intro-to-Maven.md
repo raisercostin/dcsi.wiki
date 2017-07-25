@@ -40,7 +40,7 @@
     These are executed via `mvn <phase>`: `mvn clean`, `mvn compile`, `mvn test`
   - [plugins](https://maven.apache.org/plugins/index.html)
     These are executed via `mvn <plugin>:<plucinCommand>`: `mvn eclipse:clean`, `mvn eclipse:eclipse -DdownloadSources`, `mvn origin:origin -DdownloadSources`
-  - [formatting] : `mvn formatter:format`, `mvn antrun:run`
+  - formatting : `mvn formatter:format`, `mvn antrun:run`
 
 # Resources
 - Better Builds With Maven - free maven book - http://www.scribd.com/doc/238927/Better-Builds-With-Maven
