@@ -28,3 +28,6 @@ see also [[Test Driven Development]]
 
 # Notes
 - Do not comment tests add @Ignore
+
+# Small Guide to JUnit
+* https://drive.google.com/open?id=0B94RYjKLv-avSGMwTFVyR0JHekk
