@@ -1,3 +1,5 @@
+# Summary
+
 # Docker Usage Patterns
 
 ## Import/Export Container
@@ -6,11 +8,20 @@ You can transfer a image via a file `<myapp>-<version>.tar`. After you import th
 docker export --output="<myapp>-<version>.tar" <container>
 docker import <myapp>-<version>.tar <local/myapp>-<version>
 ```
-
-Resources
-- https://docs.docker.com/engine/reference/commandline/import
-- https://docs.docker.com/engine/reference/commandline/export
+### DoNot
+- install your registry: a heavy process for just one image export/import
+### Resources
+- save containers
+  - https://docs.docker.com/engine/reference/commandline/import
+  - https://docs.docker.com/engine/reference/commandline/export
+- save images - https://stackoverflow.com/questions/23935141/how-to-copy-docker-images-from-one-host-to-another-without-via-repository
+- https://github.com/sameersbn/docker-gitlab/blob/master/docs/container_registry.md
+- https://about.gitlab.com/2016/05/23/gitlab-container-registry/
+- https://blog.docker.com/2013/07/how-to-use-your-own-registry/
 
 ## How to cleanup
 
 - https://gist.github.com/bastman/5b57ddb3c11942094f8d0a97d461b430
+
+# Resouces
+- http://blog.thoward37.me/articles/where-are-docker-images-stored/
