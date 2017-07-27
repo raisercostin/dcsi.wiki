@@ -3,10 +3,11 @@ For install go to Install section.
 # Authorization Patterns
 
 In git a user can have read or read/write access. Usually there are no permission control over parts of the folders from git. There is a form of permission control on branches.
+The patterns are:
 
 1. Read Only
 2. Read/Write
-3. Read/Write On Specific Branches & Pull Request
+3. Pull Request
 
 ## Read Only
 By default in Github/Gitlab the owner is the only one that has write rights. All other users have read rights so they can clone and fork. Forking in github will give you access to a writable entire repository.
