@@ -17,6 +17,11 @@ Your own projects or projects where you where added as a collaborator.
 
 ## Pull Requests
 Pull requests are a way that allows a forker to contribute back to the original repository. After you make some changes in a place you are allowed to write (repository or branch) you may ask for an accept of a merge: that is the pull request. The owner is informed and can make a decision to accept or reject your pull request. The name clarifies this: you cannot make a push so you ask the owner to pull from your branch/repository.
+See more about it:
+- git - https://git-scm.com/docs/git-request-pull
+- gitlab - https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html
+- github - https://help.github.com/articles/about-pull-requests/
+- bitbucket - https://www.atlassian.com/git/tutorials/making-a-pull-request
 
 # Usage
 
