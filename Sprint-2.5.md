@@ -56,6 +56,7 @@
 - [ ] merge with totalcommander
 - [ ] allow multiple implementations
 - [x] install ForgeRock OpenIDM from
+  - https://backstage.forgerock.com/downloads/OpenIDM/Identity%20Management/5.0.0/IDM%20Zip#list
   - download after registration - https://www.forgerock.com/downloads/download-openidm-trial-downloading/
   - how to install - https://backstage.forgerock.com/docs/idm/5/install-guide
   - start local ForgeRock server
