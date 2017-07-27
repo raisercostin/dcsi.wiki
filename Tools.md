@@ -182,3 +182,6 @@ Analyze Space
       - http://app.mindmapmaker.org
 - diagrams, flowcharts
   - yED - http://www.yworks.com/downloads#yEd
+
+# Viewer
+- JSON viewer - http://jsonviewer.stack.hu/
