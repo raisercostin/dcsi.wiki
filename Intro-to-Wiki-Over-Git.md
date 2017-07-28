@@ -1,3 +1,5 @@
+## Sync
+- [Syc Wiki in your project via a submodule](https://coderwall.com/p/3aamsa/sync-documentation-between-source-and-wiki-on-github)
 
 ## Golum
 - install jruby: https://github.com/jruby/jruby/wiki/GettingStarted
