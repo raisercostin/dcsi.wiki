@@ -183,5 +183,6 @@ Analyze Space
 - diagrams, flowcharts
   - yED - http://www.yworks.com/downloads#yEd
 
-# Viewer
+# JSON
 - JSON viewer - http://jsonviewer.stack.hu/
+- JSON cheatsheet - https://www.cheatography.com/mackan90096/cheat-sheets/json/
