@@ -6,7 +6,7 @@
 You can transfer a image via a file `<myapp>-<version>.tar`. After you import the container as a image you can start a new container with specific settings/ports via `docker run` using the `<local/myapp>-<version>` as the image tag.
 ```
 docker export --output="<myapp>-<version>.tar" <container>
-docker import <myapp>-<version>.tar <local/myapp>-<version>
+docker import <myapp>-<version>.tar <local/myapp>:<version>
 ```
 ### DoNot
 - install your registry: a heavy process for just one image export/import
