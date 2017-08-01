@@ -19,6 +19,9 @@ Analyze Space
 # File
 # Source
 # Information
+## Diagrams
+- https://www.yworks.com/products/yed - yEd is a powerful desktop application that can be used to quickly and effectively generate high-quality diagrams. yEd is freely available and runs on all major platforms: Windows, Unix/Linux, Mac OS X and [online](https://www.yworks.com/yed-live/).
+
 # Collaboration
 # Infrastructure
 # Language
