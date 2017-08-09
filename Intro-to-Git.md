@@ -117,8 +117,19 @@ Flow Practices - http://nvie.com/posts/a-successful-git-branching-model/
     ```git tag --points-at f96e7cadce8eda56b037b10a31fbd3815eaa8b3f|xargs git tag -d```
 
 2. Delete a set of tags from console
-    ```xargs git tag -d <&1```
+   ```xargs git tag -d <&1```
+
+3. Get history for a file or files  
+   See https://stackoverflow.com/questions/7375528/how-to-extract-one-file-with-commit-history-from-a-git-repo-with-index-filter
+   ```git filter-branch --index-filter '
+                        git read-tree --empty
+                        git reset $GIT_COMMIT -- $your $files $here
+                ' \
+        -- --all -- $your $files $here
+   ```
 
 # Install
 ## OSX
 `brew install git`
+
+# How 
