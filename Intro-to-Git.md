@@ -120,7 +120,9 @@ Flow Practices - http://nvie.com/posts/a-successful-git-branching-model/
    ```xargs git tag -d <&1```
 
 3. Get history for a file or files  
-   See https://stackoverflow.com/questions/7375528/how-to-extract-one-file-with-commit-history-from-a-git-repo-with-index-filter
+   See
+     - https://stackoverflow.com/questions/7375528/how-to-extract-one-file-with-commit-history-from-a-git-repo-with-index-filter
+     - http://gbayer.com/development/moving-files-from-one-git-repository-to-another-preserving-history/
    ```git filter-branch --index-filter '
                         git read-tree --empty
                         git reset $GIT_COMMIT -- $your $files $here
