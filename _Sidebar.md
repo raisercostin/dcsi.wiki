@@ -63,6 +63,7 @@
     * [[Data Structures]]
     * Admin section
       * [[Intro to Wiki Over Git]]
+    * [[Intro to Libraries]]
   * [[Resources]]
   * Ships
     * [[Ship 1]] - 2017-May
