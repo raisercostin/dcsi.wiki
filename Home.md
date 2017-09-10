@@ -1,8 +1,7 @@
 # Internship Java for Enterprise Security
 
-Currently active
-- [[Team 3]]
-- [[Team 3 Reloaded]]
+Starting **Practice Session 4** ...
+
 
 ## Resources
 - private chat on slack - https://dcsi-team.slack.com
