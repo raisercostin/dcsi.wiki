@@ -1,7 +1,7 @@
 # Internship Java for Enterprise Security
 
 Starting **Practice Session 4** ...
-
+Luni de la ora 17 la 20.
 
 ## Resources
 - private chat on slack - https://dcsi-team.slack.com
