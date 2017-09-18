@@ -1,2 +1,2 @@
--Ioana Gabriela
-- Alexandru Militaru
+- Ioana Gabriela
+- Costin Grigore
