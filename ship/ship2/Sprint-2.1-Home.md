@@ -9,7 +9,7 @@
   - [ ] execute
       ```
      > which java
-     /c/ProgramDa4a/Oracle/Java/javapath/java
+     /c/ProgramData/Oracle/Java/javapath/java
      ```
   - [ ] install maven `mvn -version` - see [[Intro-to-Maven|Intro-to-Maven#install]]
 - [x] [[install git|Intro to Git]] (validate with `git version`)
