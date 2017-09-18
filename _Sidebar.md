@@ -6,7 +6,7 @@
       * [[Team 4 Reloaded]]
       * [[Backlog 4]]
       * [[Sprint 4.1]] [[see 3.1|Sprint 3.1]]
-      * [[Sprint 4.1 Home]] [[see 4.1|Sprint 4.1 Home]]
+      * [[Sprint 4.1 Home]] [[see 4.1|Sprint 3.1 Home]]
       * [[Sprint 4.2]] [[see 3.2|Sprint 3.2]]
       * [[Sprint 4.2 Home]] [[see 3.2|Sprint 3.2 Home]]
       * [[Sprint 4.3]]
