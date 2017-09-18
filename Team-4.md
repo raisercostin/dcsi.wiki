@@ -1,3 +1,3 @@
 - Ioana Gabriela
 - Costin Grigore
-- Alexandru Militaru
+- Vlad Vasile
