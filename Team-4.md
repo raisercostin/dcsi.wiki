@@ -1,5 +1,5 @@
-- Ioana Gabriela
 - Costin Grigore
+- Ioana Gabriela
 - Vlad Vasile
 - Alexandru Militaru
 - Gabriel Agapie
