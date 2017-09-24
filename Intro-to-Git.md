@@ -102,6 +102,9 @@ Flow Practices - http://nvie.com/posts/a-successful-git-branching-model/
   mvn eclipse:eclipse -DdownloadSources
   mvn test
   ```
+git config core.autocrlf false
+
+
 * github badges - https://shields.io/
 
 # Advanced
