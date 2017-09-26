@@ -66,6 +66,10 @@
     * [[Intro to Tests]]
     * [[Intro to Software Design]]
     * [[Intro to OFM]]
+    * Language Environments
+      * [[Intro to Java]]
+      * [[Intro to Ruby]]
+      * [[Intro to Python]]
     * [[Intro to Docker]]
     * [[Intro to WebDevelopment]]
     * [[Data Structures]]
