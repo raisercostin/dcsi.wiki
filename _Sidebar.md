@@ -68,6 +68,9 @@
     * [[Intro to OFM]]
     * Language Environments
       * [[Intro to Java]]
+      * [[Intro to Scala]]
+      * [[Intro to Kotlin]]
+      * [[Intro to Java Script]]
       * [[Intro to Ruby]]
       * [[Intro to Python]]
     * [[Intro to Docker]]
