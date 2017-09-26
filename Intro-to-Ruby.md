@@ -21,7 +21,61 @@ Use a ruby version management tool: [RVM](https://rvm.io/) or [rbenv](https://gi
 - `rbenv install -l` - list all available ruby versions
 - `rbenv install jruby-1.7.0-preview1` - install specific ruby version in the current environment
 - `rbenv local jruby-1.7.0-preview1` - selects as local environment that ruby version
-
+- `gem install <package>` - installs in that environment the package
+```
+vagrant@vagrant-ubuntu-trusty-64:~/c/work2$ gem env
+RubyGems Environment:
+  - RUBYGEMS VERSION: 1.8.23
+  - RUBY VERSION: 1.9.3 (2013-11-22 patchlevel 484) [x86_64-linux]
+  - INSTALLATION DIRECTORY: /var/lib/gems/1.9.1
+  - RUBY EXECUTABLE: /usr/bin/ruby1.9.1
+  - EXECUTABLE DIRECTORY: /usr/local/bin
+  - RUBYGEMS PLATFORMS:
+    - ruby
+    - x86_64-linux
+  - GEM PATHS:
+     - /var/lib/gems/1.9.1
+     - /home/vagrant/.gem/ruby/1.9.1
+  - GEM CONFIGURATION:
+     - :update_sources => true
+     - :verbose => true
+     - :benchmark => false
+     - :backtrace => false
+     - :bulk_threshold => 1000
+  - REMOTE SOURCES:
+     - http://rubygems.org/
+vagrant@vagrant-ubuntu-trusty-64:~/c/work2$ rbenv local
+rbenv: no local version configured for this directory
+vagrant@vagrant-ubuntu-trusty-64:~/c/work2$ rbenv versions
+* system (set by /home/vagrant/.rbenv/version)
+  1.9.1-p378
+  1.9.3-rc1
+vagrant@vagrant-ubuntu-trusty-64:~/c/work2$ rbenv local 1.9.3-rc1
+vagrant@vagrant-ubuntu-trusty-64:~/c/work2$ rbenv local
+1.9.3-rc1
+vagrant@vagrant-ubuntu-trusty-64:~/c/work2$ gem env
+RubyGems Environment:
+  - RUBYGEMS VERSION: 1.8.23
+  - RUBY VERSION: 1.9.3 (2013-11-22 patchlevel 484) [x86_64-linux]
+  - INSTALLATION DIRECTORY: /var/lib/gems/1.9.1
+  - RUBY EXECUTABLE: /usr/bin/ruby1.9.1
+  - EXECUTABLE DIRECTORY: /usr/local/bin
+  - RUBYGEMS PLATFORMS:
+    - ruby
+    - x86_64-linux
+  - GEM PATHS:
+     - /var/lib/gems/1.9.1
+     - /home/vagrant/.gem/ruby/1.9.1
+  - GEM CONFIGURATION:
+     - :update_sources => true
+     - :verbose => true
+     - :benchmark => false
+     - :backtrace => false
+     - :bulk_threshold => 1000
+  - REMOTE SOURCES:
+     - http://rubygems.org/
+vagrant@vagrant-ubuntu-trusty-64:~/c/work2$
+```
 ## Project environment
 Use bundler for this.
 
