@@ -6,7 +6,8 @@ There are two main implementations of ruby: the standard one in c/c++ and JRuby 
 # Environments
 An ruby environment will contain various 3rd party packages installed with `gem install <package>`.
 There are 3 forms:
-### Root environment
+
+## Root environment
 Install as root via `sudo gem install <package>`. If this is not used you will get a `Permission denied - /var/lib/gems` error. 
 
 This is not recommended as you will give root access to ruby packages.
