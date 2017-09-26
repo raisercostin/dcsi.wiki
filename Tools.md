@@ -13,7 +13,7 @@ Analyze Space
 ## Shell
 - tmux - start persistent shell sessions. you can reconnect to them tmux (https://gist.github.com/MohamedAlaa/2961058)
   - screen - the old alternative
-- htop - monitor processors
+- htop - monitor processors - http://hisham.hm/htop/
 - bmon - monitor network
 - sensors
 # File
