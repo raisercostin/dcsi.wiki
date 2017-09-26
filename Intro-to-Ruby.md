@@ -13,8 +13,13 @@ This is not recommended as you will give root access to ruby packages.
 
 ## User environment
 Use a ruby version management tool: [RVM](https://rvm.io/) or [rbenv](https://github.com/sstephenson/rbenv). Rbenv is more lightweight. Rvm is more mature.
+
 ### rbenv
-Install it with `sudo apt-get install rbenv`.
+- `sudo apt-get install rbenv ruby-build` - Install rbenv.
+- `rbenv versions` - list ruby versions
+- `rbenv install -l` - list all available ruby versions
+- `rbenv install jruby-1.7.0-preview1` - install specific ruby version in the current environment
+- `rbenv local jruby-1.7.0-preview1` - selects as local environment that ruby version
 
 ## Project environment
 Use bundler for this.
