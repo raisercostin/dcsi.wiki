@@ -16,6 +16,28 @@ This is not recommended as you will give root access to ruby packages.
 Use a ruby version management tool: [RVM](https://rvm.io/) or [rbenv](https://github.com/sstephenson/rbenv). Rbenv is more lightweight. Rvm is more mature.
 
 ### rbenv
+
+#### Install
+
+##### New Method
+See https://gorails.com/setup/ubuntu/14.04
+```
+cd
+git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+exec $SHELL
+
+git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
+echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
+exec $SHELL
+
+rbenv install 2.4.2
+rbenv global 2.4.2
+ruby -v
+```
+
+##### Old Method
 - `sudo apt-get install rbenv ruby-build` - Install rbenv.
 - `rbenv versions` - list ruby versions
 - `rbenv install -l` - list all available ruby versions
