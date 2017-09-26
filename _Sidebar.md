@@ -33,6 +33,8 @@
     * [[Concepts as Tools|Tools#concepts]]
   * Guides
     * [[Asking for Help]]
+    * Aspects
+      * [[Security]]
     * Principles
       * [[principle~PLS]]
       * [[principle~KISS]]
