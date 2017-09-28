@@ -1,2 +1,2 @@
 - [[SRP]] - Single Responsibility Principle
-- Addagio: Premature optimization is the root of all evil. Optimization is done after a bug is filled with proof that the new code is improving.
+- Addagio: Premature optimization is the root of all evil. Optimization is done after a bug is filled with proof that the new code is improving the situation.
