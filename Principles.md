@@ -1,1 +1,2 @@
 - [[SRP]] - Single Responsibility Principle
+- Addagio: Premature optimization is the root of all evil.
