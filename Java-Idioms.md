@@ -1,0 +1,1 @@
+- Never use java keyword `assert` (except you really know what you're doing) - the code sometimes doesn't run, is perceived as a non-deterministic program by a normal user.
