@@ -1,6 +1,13 @@
 # Rules to follow when writing code:
 
 1. Use principles as guide in unknown territory
+2. Simple classes
+   - Should
+     - be immutable
+     - ideally : `public final Type field;`
+     - initialized once at construction time
+   - Should Not
+     - have getters/setters
 2. The absolute needed libraries are:
    - junit - testing api
    - slf4j - logging api
