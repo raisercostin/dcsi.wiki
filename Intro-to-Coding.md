@@ -4,7 +4,7 @@
 2. Simple classes
    - Should
      - be immutable
-     - ideally : `public final Type field;`
+     - ideally : `private final Type field;` . If really needed `public final Type field;`
      - initialized once at construction time
    - Should Not
      - have getters/setters
