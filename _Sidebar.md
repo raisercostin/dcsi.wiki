@@ -35,7 +35,7 @@
     * [[Asking for Help]]
     * Aspects
       * [[Security]]
-    * Principles
+    * [[Principles]]
       * [[principle~PLS]]
       * [[principle~KISS]]
       * [[principle~DRY]]
