@@ -1,0 +1,2 @@
+- install eclipse plugins for code review: checkclipse, see [[Tools]]/Eclipse
+- [[install eclipse plugin objectaid & others|Tools]]
