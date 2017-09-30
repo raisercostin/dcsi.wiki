@@ -20,6 +20,7 @@
 - Where to find images:
   - windows: https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
     "Test Microsoft Edge and versions of IE8 through IE11 using free virtual machines you download and manage locally."
+    The password to your VM is "Passw0rd!"
 
 # Create Own Images
 You can create your own images. VirtualBox can create them with the free version.
