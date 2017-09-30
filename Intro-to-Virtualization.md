@@ -10,7 +10,7 @@
   - vagrant folder (the one where you cloned) is automatically shared with the windows. That is the perfect place to put kits.
   - Go to: `Oracle VM VirtualBox>Devices>Install Guest Additions` - and install the cd (to have better integration with guest system).
   - You might want to change the password from `Passw0rd!` to other one.
-  - Install chocolatey: `win`>`cmd`>right click on Command Prompt>Run as Administrator` then execute `@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"` (see https://chocolatey.org/install#install-with-cmdexe)
+  - Install chocolatey: `win>cmd>right click on Command Prompt>Run as Administrator` then execute `@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"` (see https://chocolatey.org/install#install-with-cmdexe)
 # Options
 - Virtual machines:
   - VirtualBox
