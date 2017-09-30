@@ -13,5 +13,10 @@
 # Create Own Images
 You can create your own images. VirtualBox can create them with the free version.
 
-## Resources
+## Windows on Vagrant
+- https://github.com/jnyryan/vagrant-windows10
+
+## Windows
+Some tutorials here:
+- https://www.extremetech.com/computing/198427-how-to-install-windows-10-in-a-virtual-machine
 - https://superuser.com/questions/961322/find-a-windows-10-iso-to-install-it-in-a-virtual-machine
