@@ -12,7 +12,26 @@
   - You might want to change the password from `Passw0rd!` to other one.
   - Install chocolatey: `win>cmd>right click on Command Prompt>Run as Administrator` then execute 
     ```@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"``` (see https://chocolatey.org/install#install-with-cmdexe)
-  - install via chocolatey in Administrator cmd: `choco install /Y cmder irfanview keepass launchy MobaXTerm nodepadplusplus.install teamviewer TotalCommander 7zip.install keepass.install`
+  - install via chocolatey in Administrator cmd: `choco install /Y cmder irfanview keepass.install launchy MobaXTerm notepadplusplus.install teamviewer TotalCommander 7zip.install`
+```
+In the end you should have:
+Installed:
+ - irfanview v4.44
+ - totalcommander v9.0.1.20170417
+ - mobaxterm v10.4
+ - 7zip.portable v16.04
+ - chocolatey-core.extension v1.3.1
+ - cmder v1.3.2
+ - teamviewer v12.0.83369
+ - keepass.install v2.36
+ - launchy v2.5.0.20140301
+ - 7zip.install v16.4.0.20170506
+ - vcredist2010 v10.0.40219.2
+ - autohotkey.portable v1.1.26.01
+ - chocolatey-uninstall.extension v1.2.0
+ - notepadplusplus.install v7.5.1
+```
+
 # Options
 - Virtual machines:
   - VirtualBox
