@@ -1,12 +1,15 @@
 # Start a image
-- add box
-    `vagrant box add win10 "c:\Downloads\MSEdge - Win10_preview.box"`
-- list local installed vagrant boxes
-    `vagrant box list`
-- bring a vagrant file locally
-    `git clone https://github.com/jnyryan/vagrant-windows10 windows`
-- start a vagrant box
-    `cd windows;vagrant up`
+
+## Windows 10 on VirtualBox via Vagrant
+- download box from: https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/ . Select `vagrant` as the platform.
+- add box: `vagrant box add win10 "c:\Downloads\MSEdge - Win10_preview.box"`
+- list local installed vagrant boxes: `vagrant box list`
+- bring a vagrant file locally: `git clone https://github.com/jnyryan/vagrant-windows10 windows`
+- start a vagrant box: `cd windows;vagrant up`
+- notes:
+  - vagrant folder (the one where you cloned) is automatically shared with the windows. That is the perfect place to put kits.
+  - Go to: `Oracle VM VirtualBox>Devices>Install Guest Additions` - and install the cd (to have better integration with guest system).
+  - You might want to change the password from `Passw0rd!` to other one.
 
 # Options
 - Virtual machines:
