@@ -1,3 +1,14 @@
+# Start a image
+- add box
+    `vagrant box add win10 "c:\Downloads\MSEdge - Win10_preview.box"`
+- list local installed vagrant boxes
+    `vagrant box list`
+- bring a vagrant file locally
+    `git clone https://github.com/jnyryan/vagrant-windows10 windows`
+- start a vagrant box
+    `cd windows;vagrant up`
+
+# Options
 - Virtual machines:
   - VirtualBox
   - Vagrant
