@@ -7,7 +7,7 @@
 - bring a vagrant file locally: `git clone https://github.com/jnyryan/vagrant-windows10 windows`
 - start a vagrant box: `cd windows;vagrant up`
 - notes:
-  - vagrant folder (the one where you cloned) is automatically shared with the windows. That is the perfect place to put kits.
+  - vagrant folder (the one where you cloned) is automatically shared with the windows at `\\VBOXSVR\vagrant\`. That is the perfect place to put kits.
   - Go to: `Oracle VM VirtualBox>Devices>Install Guest Additions` - and install the cd (to have better integration with guest system).
   - You might want to change the password from `Passw0rd!` to other one.
   - Install chocolatey: `win>cmd>right click on Command Prompt>Run as Administrator` then execute 
