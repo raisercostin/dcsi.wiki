@@ -33,7 +33,7 @@ Installed:
 ```
 
 # Options
-- Virtual machines:
+- Virtual machines (https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software)
   - VirtualBox
   - Vagrant
   - HyperV (Windows)
@@ -56,3 +56,6 @@ You can create your own images. VirtualBox can create them with the free version
 Some tutorials here:
 - https://www.extremetech.com/computing/198427-how-to-install-windows-10-in-a-virtual-machine
 - https://superuser.com/questions/961322/find-a-windows-10-iso-to-install-it-in-a-virtual-machine
+
+# Resources
+- https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software
