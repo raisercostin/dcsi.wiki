@@ -138,4 +138,7 @@ Flow Practices - http://nvie.com/posts/a-successful-git-branching-model/
 ## OSX
 `brew install git`
 
-# How 
+# QA
+1. What kind of commits exists? 
+  
+   [[Git-Changes]]
