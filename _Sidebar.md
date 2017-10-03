@@ -57,7 +57,7 @@
       * [[Semantic Versioning]]
       * [[Take It Offline]]
       * [[Flow]]
-    * Smells
+    * [[Smells]]
       * [[Global State]]
   * [[Intros]]
     * [[Intro to Agile]]
