@@ -1,3 +1,5 @@
 Refactoring is a controlled technique for improving the design of an existing code base. Its essence is applying a series of small behavior-preserving transformations, each of which "too small to be worth doing". However the cumulative effect of each of these transformations is quite significant. By doing them in small steps you reduce the risk of introducing errors. You also avoid having the system broken while you are carrying out the restructuring - which allows you to gradually refactor a system over an extended period of time.
 
-https://en.wikipedia.org/wiki/Code_refactoring
+# Resources
+- https://en.wikipedia.org/wiki/Code_refactoring
+- https://refactoring.com/
