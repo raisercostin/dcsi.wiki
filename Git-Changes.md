@@ -5,3 +5,4 @@ Code transformations different than refactoring are:
 * bugfix - Changes on code/test that make some tests pass.
 * feature - Changed on code/tests made through adding new code: see [[Open Closed Principle]]
 * restructure - any code change.
+* merge
