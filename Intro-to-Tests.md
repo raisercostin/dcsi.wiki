@@ -32,5 +32,10 @@ see also [[Test Driven Development]]
 # Notes
 - Do not comment tests add @Ignore
 
+# QA
+1. What about testing the tests?
+
+   https://softwareengineering.stackexchange.com/questions/11485/how-to-test-the-tests/11510#11510
+
 # Small Guide to JUnit
 * https://drive.google.com/open?id=0B94RYjKLv-avSGMwTFVyR0JHekk
