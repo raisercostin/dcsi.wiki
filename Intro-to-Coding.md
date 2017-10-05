@@ -21,7 +21,7 @@
    - see [[Checked Exceptions vs Unchecked Exceptions]]
 4. Do not use
    - static fields
-   - null (use java.util.Optional) - http://www.yegor256.com/2014/05/13/why-null-is-bad.html
+   - null (use java.util.Optional) - [[Null Object]]
      - Do not have references to null objects.
      - If you could return null better to return Optional.empty()
 5. Try to use
