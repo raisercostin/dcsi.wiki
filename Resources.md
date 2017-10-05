@@ -3,7 +3,13 @@
 - Bob Martin
 
 ## Books
-- 
+- Pragmatic Programmer - general
+- Clean Code - general
+- Effective java - java focused, idioms
+- TDD - test driven dev
+- BDD - design, business oriented
+- eXtreme Programming - Ron Jeffry
+- https://www.goodreads.com/review/list/5612143-costin-grigore?shelf=best-software
 
 ## Wikis
 - [canonical wiki - c2.com](http://c2.com/cgi/wiki)
