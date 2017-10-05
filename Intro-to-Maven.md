@@ -59,6 +59,7 @@
 1. Where to find libraries?
    - Use **mvnrepository** to find libraries and versions - https://mvnrepository.com/artifact/junit/junit/4.12
    - See lib.jar, lib-sources.jar and lib.pom http://central.maven.org/maven2/junit/junit/4.12/
+   - Search libraries by classes inside them: http://grepcode.com/file/repo1.maven.org/maven2/com.google.guava/guava/r09/com/google/common/base/Preconditions.java
 2. No compiler on `mvn compile`
    - Check if maven can access your java compiler: `javac -version`
    - See [[Config Java Tools]]
