@@ -35,7 +35,6 @@
     * [[Asking for Help]]
     * Aspects
       * [[Security]]
-      * [[Server]]
     * [[Principles]]
       * [[principle~PLS]]
       * [[principle~KISS]]
