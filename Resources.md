@@ -3,13 +3,23 @@
 - Bob Martin
 
 ## Books
-- Pragmatic Programmer - general
-- Clean Code - general
+- this wiki
+- https://www.goodreads.com/review/list/5612143-costin-grigore?shelf=best-software
+
+### Development in general
+  - Pragmatic Programmer - general
+  - Clean Code - general
+
+### Java
+- nice intro, gradually going to very advanced topics: Thinking in Java (4th edition) - Bruce Eckel - https://sophia.javeriana.edu.co/~cbustaca/docencia/POO-2016-01/documentos/Thinking_in_Java_4th_edition.pdf
 - Effective java - java focused, idioms
+- Java Performance Tunning - Jack Shirazi
+- Java Puzzlers: Traps, Pitfalls, and Corner Cases - Joshua Bloch
+
+### Techniques
 - TDD - test driven dev
 - BDD - design, business oriented
 - eXtreme Programming - Ron Jeffry
-- https://www.goodreads.com/review/list/5612143-costin-grigore?shelf=best-software
 
 ## Wikis
 - [canonical wiki - c2.com](http://c2.com/cgi/wiki)
