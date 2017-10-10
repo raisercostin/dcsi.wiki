@@ -1,7 +1,11 @@
 # Internship Java for Enterprise Security
+## Status
+[![Travis Build Status](https://api.travis-ci.org/raisercostin/dcsi.svg?branch=team/ship4)](https://travis-ci.org/raisercostin/dcsi/team/ship4)
+[![Code Climate](https://img.shields.io/codeclimate/github/raisercostin/dcsi.svg)](https://codeclimate.com/github/raisercostin/dcsi)
 
-Starting **Practice Session 4** ...
-Luni de la ora 17 la 20.
+See [more tools at github.com marketplace](https://github.com/marketplace) and [more badges at shields.io](https://shields.io/)
+
+This is the 4th practice session from September 2017
 
 ## Resources
 - private chat on slack - https://dcsi-team.slack.com
