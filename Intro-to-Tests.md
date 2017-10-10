@@ -1,4 +1,5 @@
-# Good Tests
+# Unit Tests
+## Good Tests
   * Should
     * be self contained: 
       * in order to pass shouldn't be preceded by manual/automatic execution of other tests/main/tools.
@@ -10,8 +11,13 @@
       * no flow control instructions
         * `if` - see [junit's Theories](https://github.com/junit-team/junit4/wiki/theories)
         * no `try`/`catch`
+## Integration Tests
+* Should not
+  * delete existing data from repositories (databases, servers)
+  * execute code that is never executed in production
 
-# Causes of Failed Tests
+# General
+## Causes of Failed Tests
 We investigate a failed test from the most probable cause to least probable
 * most probable
   * bug in new test input
