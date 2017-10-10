@@ -4,7 +4,14 @@
 
 * [[idiom:Throw Early Catch Late]] - (thanks [[About Lucian]])
 * [[principle~Fail Fast]]
-* Don't use [[Checked Exceptions]] as they are breaking encapsulation. A lot of calling points will know about the Checked Exception.
+* Don't use [[Checked Exceptions]] as they are breaking encapsulation. A lot of calling points will know about the Checked Exception. Replace with
+```
+}catch(CheckedException e){
+  throw new RuntimeException("optional additional details",e);
+  //throw new RuntimeException(e);
+  //Never use: throw new RuntimeException("message"); as this swallows the original exception.
+}
+```
 
 ## Resources
 - https://stackoverflow.com/questions/729379/why-not-use-exceptions-as-regular-flow-of-control
