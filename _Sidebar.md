@@ -71,6 +71,7 @@
     * [[Intro to Functional]]
     * [[Intro to Software Design]]
     * [[Intro to OFM]]
+    * [[Intro to Databases]]
     * Language Environments
       * [[Intro to Java]]
       * [[Intro to JVM Landscape]]
