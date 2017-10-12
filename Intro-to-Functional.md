@@ -14,6 +14,6 @@ Functional programming teaches some very important development sessions. In top:
 - C++ -> Java (automatic memory management & no pointer arithmetic & OS independence)
 - Java -> Spring Framework (adding Dependency Injection)
 - Java -> Scala (get rid of loops and exceptions)
-  - functional immutable collections (www.vavr.io, old javaslang.io)
+  - functional immutable collections (www.vavr.io, old javaslang.io)/ Streams from java8 standard libraries
   - lambda expressions (Java8)
   - types for: exceptions, options(java's Optional)
