@@ -68,6 +68,7 @@
     * [[Intro to Wiki]]
     * [[Intro to Coding]]
     * [[Intro to Tests]]
+    * [[Intro to Functional]]
     * [[Intro to Software Design]]
     * [[Intro to OFM]]
     * Language Environments
