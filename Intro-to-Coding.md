@@ -10,7 +10,7 @@
      - have getters/setters
 2. The absolute needed libraries are:
    - junit - testing api
-   - slf4j - logging api
+   - slf4j - logging api - [[Intro to Logging]]
    - logback - simple logging implementation
    - guava - google utilities
 3. Careful on exception idioms
