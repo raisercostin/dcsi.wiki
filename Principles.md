@@ -8,3 +8,4 @@
 - [[LSP]] - Liskov Substitution Principle
   - http://www.oodesign.com/liskov-s-substitution-principle.html and 
   - https://dzone.com/articles/the-liskov-substitution-principle-with-examples
+- DIP - Dependency Inversion Principle
