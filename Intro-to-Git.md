@@ -1,6 +1,10 @@
 For install go to Install section.
+# Patterns
 
-# Authorization Patterns
+## Rebasing
+- https://dev.to/maxwell_dev/the-git-rebase-introduction-i-wish-id-had
+
+## Authorization Patterns
 
 In git a user can have read or read/write access. Usually there are no permission control over parts of the folders from git. There is a form of permission control on branches.
 The patterns are:
@@ -9,13 +13,13 @@ The patterns are:
 2. Read/Write
 3. Pull Request
 
-## Read Only
+### Read Only
 By default in Github/Gitlab the owner is the only one that has write rights. All other users have read rights so they can clone and fork. Forking in github will give you access to a writable entire repository.
 
-## Read/Write
+### Read/Write
 Your own projects or projects where you where added as a collaborator.
 
-## Pull Requests
+### Pull Requests
 Pull requests are a way that allows a forker to contribute back to the original repository. After you make some changes in a place you are allowed to write (repository or branch) you may ask for an accept of a merge: that is the pull request. The owner is informed and can make a decision to accept or reject your pull request. The name clarifies this: you cannot make a push so you ask the owner to pull from your branch/repository.
 See more about it:
 - git - https://git-scm.com/docs/git-request-pull
