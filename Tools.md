@@ -185,6 +185,11 @@ Analyze Space
       - http://app.mindmapmaker.org
 - diagrams, flowcharts
   - yED - http://www.yworks.com/downloads#yEd
+- recording screen
+  - https://obsproject.com/
+- create logos/business cards (export vectorial image to eps)
+  - adobe illustrator (native .ai file)
+  - adobe photoshop (native .psd file)
 
 # JSON
 - JSON viewer - http://jsonviewer.stack.hu/
