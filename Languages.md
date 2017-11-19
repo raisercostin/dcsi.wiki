@@ -1,0 +1,3 @@
+- Static vs dynamic languages
+  - https://medium.com/javascript-scene/the-shocking-secret-about-static-types-514d39bf30a3
+  - https://medium.com/@danwang74/the-economics-between-testing-and-types-4a3f8c8a86eb
