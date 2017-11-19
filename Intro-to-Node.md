@@ -6,6 +6,9 @@
 ## Tools
 - node
 - npm
+  - project defined in `package.json`
+  - build with `npm install`
+  - delegate to other scripts `npm run`
 - grunt
 - bower - A package manager for the web
   - install `npm install -g bower`
