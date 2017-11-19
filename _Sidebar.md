@@ -58,6 +58,7 @@
       * [[Semantic Versioning]]
       * [[Take It Offline]]
       * [[Flow]]
+      * [[Languages]]
     * [[Smells]]
       * [[Global State]]
   * [[Intros]]
