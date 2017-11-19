@@ -7,7 +7,9 @@
 - node
 - npm
 - grunt
-- bower
+- bower - A package manager for the web
+  - install `npm install -g bower`
+  - script defined in `bower.json`
 
 # Install
 - check installation
