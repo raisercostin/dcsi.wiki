@@ -17,3 +17,4 @@ Performance is a catch all term for a lot of things among:
 - https://www.ej-technologies.com/products/jprofiler/ide-eclipse.html
 - https://www.ej-technologies.com/download/jprofiler/files
 - https://en.wikipedia.org/wiki/Profiling_(computer_programming)
+- http://www.baeldung.com/java-profilers
