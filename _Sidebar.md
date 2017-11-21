@@ -67,8 +67,11 @@
     * [[Intro to Git]]
     * [[Intro to Maven]]
     * [[Intro to Wiki]]
-    * [[Intro to Coding]]
-    * [[Intro to Tests]]
+    * Phases
+      * [[Intro to Coding]]
+      * [[Intro to Tests]]
+      * [[Intro to Debugging]]
+      * [[Intro to Profiling]]
     * [[Intro to Functional]]
     * [[Intro to Software Design]]
     * [[Intro to OFM]]
