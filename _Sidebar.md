@@ -62,6 +62,7 @@
     * [[Smells]]
       * [[Global State]]
   * [[Intros]]
+    * [[Intro to DevMachine]]
     * [[Intro to Agile]]
     * [[Intro to Shell]]
     * [[Intro to Git]]
