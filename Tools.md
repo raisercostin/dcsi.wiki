@@ -16,8 +16,6 @@ Analyze Space
 - htop - monitor processors - http://hisham.hm/htop/
 - bmon - monitor network
 - sensors
-- editor: https://github.com/zyedidia/micro - https://micro-editor.github.io/ install with `(curl https://getmic.ro | bash );sudo cp micro /usr/sbin/`
-  - alternatives: vi, emacs, mcedit, naon, pico, joe
 
 # File
 # Source
@@ -69,9 +67,16 @@ Analyze Space
   - windows
     - notepad++ https://notepad-plus-plus.org/download/
   - linux
-    - vi
-    - nano
-    - mcedit
+    - micro
+      - https://github.com/zyedidia/micro (sources project)
+      - https://micro-editor.github.io/
+      - install with ```
+    curl https://getmic.ro | bash
+    sudo mv micro /usr/bin/
+    sudo update-alternatives --install /usr/bin/editor editor /usr/bin/micro 10
+    sudo update-alternatives --config editor
+```
+    - alternatives: vi, emacs, mcedit, nano, pico, joe
 
 # Shell
   - windows 
