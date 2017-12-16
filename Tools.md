@@ -70,12 +70,13 @@ Analyze Space
     - micro
       - https://github.com/zyedidia/micro (sources project)
       - https://micro-editor.github.io/
-      - install with ```
-    curl https://getmic.ro | bash
-    sudo mv micro /usr/bin/
-    sudo update-alternatives --install /usr/bin/editor editor /usr/bin/micro 10
-    sudo update-alternatives --config editor
-```
+      - install with
+        ```
+        curl https://getmic.ro | bash
+        sudo mv micro /usr/bin/
+        sudo update-alternatives --install /usr/bin/editor editor /usr/bin/micro 10
+        sudo update-alternatives --config editor
+        ```
     - alternatives: vi, emacs, mcedit, nano, pico, joe
 
 # Shell
