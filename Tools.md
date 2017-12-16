@@ -16,7 +16,7 @@ Analyze Space
 - htop - monitor processors - http://hisham.hm/htop/
 - bmon - monitor network
 - sensors
-- editor: https://github.com/zyedidia/micro - https://micro-editor.github.io/ install with `curl https://getmic.ro | bash`
+- editor: https://github.com/zyedidia/micro - https://micro-editor.github.io/ install with `(curl https://getmic.ro | bash );sudo cp micro /usr/sbin/`
   - alternatives: vi, emacs, mcedit, naon, pico, joe
 
 # File
