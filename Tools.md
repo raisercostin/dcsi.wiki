@@ -87,7 +87,11 @@ Analyze Space
   - osx 
     - bash 
 
-# Remote shell 
+# Remote
+## Remote Desktop
+- https://wiki.x2go.org/doku.php/doc:newtox2go
+  - download: https://code.x2go.org/releases/binary-win32/x2goclient/releases/4.1.0.0-2017.03.11/x2goclient-4.1.0.0-2017.03.11-setup.exe
+## Shell 
   - windows 
     - mobaxterm - http://mobaxterm.mobatek.net/
       - ssh 
