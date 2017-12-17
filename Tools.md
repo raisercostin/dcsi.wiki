@@ -1,6 +1,16 @@
 See also http://raisercostin.org/bliki/MyDevelopmentTools
 - https://web.archive.org/
 # Physical
+- keyboard
+- mouse
+- dual monitor
+- chair - https://lifehacker.com/5941523/five-best-office-chairs
+  - IKEA Markus
+  - Henry Miller
+- fast computer
+  - memory: 24G
+  - SSD
+  - procesor: i7 (not i3 or i5 - they lack proper virtualization)
 # Environment
 ## Windows Administration
 Cleanup
