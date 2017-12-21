@@ -4,7 +4,12 @@ Scala uses the same environment as java (jvm) but adds additional tools on top, 
 # Learning
 
 ## Beginner
-- https://twitter.github.io/effectivescala/
+- https://twitter.github.io/scala_school/index.html
+- Effective Scala from twitter - https://twitter.github.io/effectivescala/
+- Scala Tour - https://docs.scala-lang.org/tour/tour-of-scala.html
+- Scala Overviews - https://docs.scala-lang.org/overviews/index.html
+  - https://docs.scala-lang.org/overviews/core/architecture-of-scala-collections.html
+
 
 ## Advanced & Expert
 - The Neophyte's Guide to Scala - http://danielwestheide.com/scala/neophytes.html
