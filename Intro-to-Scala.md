@@ -1,7 +1,12 @@
 # Environment
 Scala uses the same environment as java (jvm) but adds additional tools on top, sbt among them.
 
-# Best initial resources
+# Learning
+
+## Beginner
+- https://twitter.github.io/effectivescala/
+
+## Advanced & Expert
 - The Neophyte's Guide to Scala - http://danielwestheide.com/scala/neophytes.html
   - Part 1: Extractors
   - Part 2: Extracting Sequences
