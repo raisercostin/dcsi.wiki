@@ -46,6 +46,11 @@ Analyze Space
        - UML diagrams (class, sequence) - http://www.objectaid.com/
        - checkstyle - http://eclipse-cs.sourceforge.net/#!/custom-config
          - config https://github.com/google/styleguide
+       - Enhanced Class Decompiler (can use: JD, Jad, FernFlower, CFR, Procyon)
+         - https://marketplace.eclipse.org/content/enhanced-class-decompiler
+         - https://ecd-plugin.github.io/ecd/
+         - old: https://www.eclipse.org/community/eclipse_newsletter/2017/february/article8.php
+            - why was removed (contained a backdoor): https://0x10f8.wordpress.com/2017/08/07/reverse-engineering-an-eclipse-plugin
     - docs
       - https://www.eclipse.org/eclipse/news/4.6/
       - Tips And Tricks
@@ -151,6 +156,11 @@ Analyze Space
   - java 
     - jdk8u131 - Java SE Development Kit
       - [~ oracle.com &gt; Technetwork &gt; Java &gt; Javase &gt; Downloads &gt; Jdk8-downloads-2133151 ](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+    - decompilers (JD, Jad, FernFlower, CFR, Procyon)
+      - http://jd.benow.ca/
+    - profilers
+      - jprofile - preffered for hot spots detection
+      - yourkit
 
 # Working with API:
   - curl
@@ -170,6 +180,8 @@ Analyze Space
   - built in
 
 # Infrastructure
+- network
+  - https://portswigger.net/burp/
 - servers
   - build
     - github tools- https://github.com/marketplace/
