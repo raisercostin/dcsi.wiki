@@ -1,4 +1,5 @@
 - about http and web technologies:
+  - https://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177
   - https://developers.google.com/web/fundamentals/
   - https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol
 
