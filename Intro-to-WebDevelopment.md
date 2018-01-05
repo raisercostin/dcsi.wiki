@@ -1,9 +1,15 @@
-- about http and web technologies:
-  - http - https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
-  - https://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177
-  - https://developers.google.com/web/fundamentals/
-  - https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol
-
+# Web technologies:
+  - tcp/ip
+    - https://en.wikipedia.org/wiki/Internet_protocol_suite
+    - https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers
+    - https://eu.udacity.com/course/networking-for-web-developers--ud256
+    - http://microchipdeveloper.com/tcpip:tcp-ip-five-layer-model
+  - http
+    - https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol
+    - http - https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
+    - https://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177
+  - html & browsers
+    - https://developers.google.com/web/fundamentals/
 
 # Technology selection
 - styling
