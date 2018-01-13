@@ -1,3 +1,8 @@
+- configure environment
+  - asdf
+     - https://github.com/asdf-vm/asdf
+     - https://danielstrunk.me/blog/2016/11/25/asdf-version-manager/
+
 - http://mywiki.wooledge.org/BashPitfalls
 - see [[Config Java Tools]]
 
