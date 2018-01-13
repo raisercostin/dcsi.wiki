@@ -1,5 +1,9 @@
+# Intro
+- https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html
 - https://www.infoq.com/articles/architecture-five-things
 - https://leanpub.com/software-architecture-for-developers/read#c4
+
+# Types
 - c4 architecture
   - top down 4 stages
     - context
