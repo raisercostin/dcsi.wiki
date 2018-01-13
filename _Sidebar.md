@@ -62,6 +62,8 @@
     * [[Smells]]
       * [[Global State]]
   * [[Intros]]
+    * [[Intro to Software Architecture]]
+    * [[Intro to Software Design]]
     * [[Intro to DevMachine]]
     * [[Intro to Agile]]
     * [[Intro to Shell]]
@@ -74,7 +76,6 @@
       * [[Intro to Debugging]]
       * [[Intro to Profiling]]
     * [[Intro to Functional]]
-    * [[Intro to Software Design]]
     * [[Intro to OFM]]
     * [[Intro to Databases]]
     * Language Environments
