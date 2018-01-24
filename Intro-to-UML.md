@@ -1,4 +1,5 @@
 # Resources
+- UML cheatsheet - http://loufranco.com/wp-content/uploads/2012/11/cheatsheet.pdf
 - read first [UML Distilled](https://martinfowler.com/books/uml.html) - http://ce.sharif.edu/courses/96-97/1/ce418-1/resources/root/Books/UMLDistilled.pdf
 
 
