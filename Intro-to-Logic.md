@@ -2,4 +2,4 @@
 - https://www.xonitek.com/effective-arguing-beware-of-logical-red-herrings/
 - http://en.arguman.org/ - discussion platform in a form with: because, but, however.
 - https://en.wikipedia.org/wiki/List_of_cognitive_biases
-  - ![](https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Cognitive_Bias_Codex_-_180%2B_biases%2C_designed_by_John_Manoogian_III_%28jm3%29.png)
+  ![](https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Cognitive_Bias_Codex_-_180%2B_biases%2C_designed_by_John_Manoogian_III_%28jm3%29.png)
