@@ -1,3 +1,5 @@
+see https://github.com/raisercostin/raisercostin.github.io/wiki/Intro-to-Logic
+
 # Resources
 - https://www.xonitek.com/effective-arguing-beware-of-logical-red-herrings/
 - http://en.arguman.org/ - discussion platform in a form with: because, but, however.
