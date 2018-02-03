@@ -226,6 +226,11 @@ Analyze Space
   - adobe illustrator (native .ai file)
   - adobe photoshop (native .psd file)
 
-# JSON
+# Specialized
+## JSON
 - JSON viewer - http://jsonviewer.stack.hu/
 - JSON cheatsheet - https://www.cheatography.com/mackan90096/cheat-sheets/json/
+
+## Oracle XML Object types to XSD
+- https://it.toolbox.com/blogs/lewiscunningham/generate-xml-schemas-for-your-data-061306
+  - `select DBMS_XMLSCHEMA.GENERATESCHEMA( 'HR', 'EMP_DATA' ) from dual` - (!) schema and object are case sensitive
