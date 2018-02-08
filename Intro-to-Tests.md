@@ -1,3 +1,14 @@
+# Libraries
+- junit - the stable testing library
+  - testng - a more dynamic library
+- mockito - to mock objects
+- catch-exception to intercept exceptions
+  - https://github.com/Codearte/catch-exception
+  - https://github.com/Codearte/catch-exception/wiki/Installation
+  - https://stackoverflow.com/questions/17772939/mockito-better-expected-exception-test-using-spy
+- hamcrest - good matchers
+- property based testing with generators and invariants - https://www.sitepoint.com/property-based-testing-with-vavr/
+
 # Unit Tests
 ## Good Tests
   * Should
