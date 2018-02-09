@@ -170,7 +170,7 @@ Analyze Space
   - SoapUI - https://www.soapui.org/downloads/soapui.html
 
 # Security
-- keystore explorer - http://keystore-explorer.org/
+- keystore explorer, truststore, keystore, certificates, pki, sign, cacerts - http://keystore-explorer.org/
 - openssl
 
 # Launcher
