@@ -1,1 +1,7 @@
 - google: 101 computer science mooc
+- https://cs.pub.ro/index.php/education/courses/58-under/an1unger
+- http://mooc.org/
+  - udx
+  - udemy
+  - coursera
+  - https://online.stanford.edu/courses/allcourses
