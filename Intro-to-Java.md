@@ -6,3 +6,6 @@
 - Oracle Certified Professional, Java Programmer II (OCPJP)
 The above two certifications would give you good understanding the Java programming fundamentals and get you a Job. Note that OCAJP is the entry level and mandatory for writing any of the Java certifications.
 
+# Learning
+- https://www.udemy.com/java-tutorial/
+- discutii despre cursuri - https://www.quora.com/What-are-the-best-online-Java-programming-courses-for-beginners
