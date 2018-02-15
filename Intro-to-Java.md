@@ -9,5 +9,6 @@ The above two certifications would give you good understanding the Java programm
 # Learning
 - https://www.udemy.com/java-tutorial/
 - discutii despre cursuri - https://www.quora.com/What-are-the-best-online-Java-programming-courses-for-beginners
-- Books - Thinking in Java 4th Edition - https://sophia.javeriana.edu.co/~cbustaca/docencia/POO-2016-01/documentos/Thinking_in_Java_4th_edition.pdf
-        - Head First Java 2nd Edition - https://zimslifeintcs.files.wordpress.com/2011/12/head-first-java-2nd-edition.pdf
+* Books 
+ * Thinking in Java 4th Edition - https://sophia.javeriana.edu.co/~cbustaca/docencia/POO-2016-01/documentos/Thinking_in_Java_4th_edition.pdf
+ * Head First Java 2nd Edition - https://zimslifeintcs.files.wordpress.com/2011/12/head-first-java-2nd-edition.pdf
