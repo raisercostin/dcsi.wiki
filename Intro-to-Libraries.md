@@ -1,3 +1,8 @@
+# Commons
+- apache - https://commons.apache.org
+  - commons-io
+  - commons-lang
+
 # Configuration files
 - http://javaeeconfig.blogspot.ro/2014/08/overview-of-existing-configuration.html
 
@@ -9,3 +14,11 @@
 
 # Testing Libraries
 - [[Intro to Tests]]
+
+# Others
+- logging
+- Dependency Injection: spring/guice
+- guava
+- java8 streams
+- varv.io - java immutable collections
+- client app: command line interpretor
