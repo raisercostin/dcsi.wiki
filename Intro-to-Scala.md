@@ -12,6 +12,9 @@ Scala uses the same environment as java (jvm) but adds additional tools on top, 
 
 
 ## Advanced & Expert
+- types
+  - http://ktoso.github.io/scala-types-of-types/
+  - https://medium.com/@sinisalouc/overcoming-type-erasure-in-scala-8f2422070d20
 - The Neophyte's Guide to Scala - http://danielwestheide.com/scala/neophytes.html
   - Part 1: Extractors
   - Part 2: Extracting Sequences
