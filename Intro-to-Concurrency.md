@@ -8,3 +8,4 @@ These problems are the worst kind: are hard to debug, understood and solve. To a
 
 ## Java
 - https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/package-summary.html
+- https://www.javaworld.com/article/2076747/core-java/design-for-thread-safety.html
