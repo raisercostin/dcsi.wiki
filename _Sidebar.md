@@ -62,6 +62,7 @@
     * [[Smells]]
       * [[Global State]]
   * [[Intros]]
+    * [[Intro to Paradigms]]
     * [[Intro to Logic]]
     * [[Intro to Software Architecture]]
     * [[Intro to Software Design]]
