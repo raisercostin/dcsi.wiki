@@ -2,7 +2,7 @@ Programming paradigms are a way to classify programming languages based on the f
 The main stream paradigm changed as we learned new ways of doing old stuff.
 - Imperative
 - Procedural
-- Object Oriented - see more about [[Intro to Design]]
+- Object Oriented - see more about [[Intro to Software Design]]
   - Elegant Objects - http://www.elegantobjects.org/
 - Functional
 
