@@ -96,6 +96,7 @@
     * Admin section
       * [[Intro to Wiki Over Git]]
     * [[Intro to Libraries]]
+    * [[Intro to Concurrency]]
   * [[Resources]]
   * Ships
     * [[Ship 1]] - 2017-May
