@@ -1,7 +1,10 @@
-These problems are the worst kind: are hard to debug, understood and solve. To attack them you should understand some concepts like: multi-threading, parallelism, threads, race conditions, deadlocks, live-locks, thread safety, concurrency,  locks, latches, monitors, critical sections, rendezvous, actors, atomic operations, exclusion zone, immutability, mutual exclusion, re-entrancy, pessimistic lock, optimistic lock, transactions, isolation level, ACID, deterministic and non-deterministic algorithms.
+These problems are the worst kind: are hard to debug, understood and solve. To attack them you should understand some concepts like: multi-threading, parallelism, threads, thread locals, race conditions, locks, deadlocks, live-locks, thread safety, concurrency,  mutex, test-and-set, semaphores, barrier, locks, latches, monitors, critical sections, rendezvous, actors, atomic operations, exclusion zone, immutability, mutual exclusion, re-entrancy, pessimistic lock, optimistic lock, transactions, isolation level, ACID, deterministic and non-deterministic algorithms, synchronous/asynchronous operations, sync/async blocks, handlers, callbacks, Futures, Promises, Streams, ReactiveStreams.
 
 # Resources
 - https://en.wikipedia.org/wiki/Thread_safety
 - What every systems programmer should know about concurrency - https://assets.bitbashing.io/papers/concurrency-primer.pdf
 - https://en.wikipedia.org/wiki/Concurrency_control
 - https://en.wikipedia.org/wiki/Deterministic_algorithm
+
+## Java
+- https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/package-summary.html
