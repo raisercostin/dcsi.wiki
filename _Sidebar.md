@@ -98,6 +98,7 @@
       * [[Intro to Wiki Over Git]]
     * [[Intro to Libraries]]
     * [[Intro to Concurrency]]
+    * [[Intro to Types]]
   * [[Resources]]
   * Ships
     * [[Ship 1]] - 2017-May
