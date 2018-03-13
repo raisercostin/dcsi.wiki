@@ -7,11 +7,21 @@ This layers pertains to how the external world interacts with your software.
 ## Frontend types
 There are several types of frontend applications that depend on how they are consumed: from mobile devices, desktop and laptop computers, other applications:
 - Mobile
+  - ios - the iphone and ipad os
+  - android - the other smartphones
+  - windows mobile - in 2018 discontinued
+- Mobile Hybrid - web applications written to be consumed from mobile devices. Usually they need to be [[responsive]].
 - Web
   - OnePage Application
   - Page Based Application - traditional http approach
   - Component Based Application - usually the server side manages the users' session.
+  - Web Rich Applications - usually run in desktop systems not mobiles
+    - FlashApps - in 2016-2018 discontinued
+    - Silverlight - Microsoft specific, with compatibility problems
+    - Applets - old java technology. installs browsers plugins. due to slow updates perceived as a security threat.
+    - JavaWebStrat - newer java technology. capture browser links.
 - Desktop - Application
+  - RCP - Rich Client Application
 - Hybrid - Frontend created for both mobile&web or other combinations.
 - API - How you connect the frontend to the backend layers
 
