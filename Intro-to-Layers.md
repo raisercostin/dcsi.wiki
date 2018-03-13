@@ -5,7 +5,7 @@ Trditional layers are: frontent, backend.
 This layers pertains to how the external world interacts with your software.
 
 ## Frontend types
-You should know about:
+There are several types of frontend applications that depend on how they are consumed: from mobile devices, desktop and laptop computers, other applications:
 - Mobile
 - Web
   - OnePage Application
