@@ -99,6 +99,7 @@
     * [[Intro to Libraries]]
     * [[Intro to Concurrency]]
     * [[Intro to Types]]
+    * [[Intro to Layers]] - frontend,ui,ux
   * [[Resources]]
   * Ships
     * [[Ship 1]] - 2017-May
