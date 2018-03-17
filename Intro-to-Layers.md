@@ -30,7 +30,9 @@ There are several types of frontend applications that depend on how they are con
   - low level quircks - the browsers have different ways of handling html, css and javascript. Is hard to take into consideration all these aspects when you write cross browser code (and you should want that). Normally you shouldn't care about these details and *the good browser agnostic libraries* will help. Here is a list of quircks that must be addressed.
     - downloading responsive images - https://timkadlec.com/2012/04/media-query-asset-downloading-results/
     - reboot - used by bootstrap - https://getbootstrap.com/docs/4.0/content/reboot/
-    - normalize - A modern alternative to CSS resets - http://necolas.github.io/normalize.css/ https://github.com/necolas/normalize.css
+    - normalize - A modern alternative to CSS resets - makes browsers render all elements more consistently and in line with modern standards. It precisely targets only the styles that need normalizing.
+      - http://necolas.github.io/normalize.css/
+      - https://github.com/necolas/normalize.css
   - low level - implemented by browsers and used by your apps
     - html5
     - css2, css3, css4
