@@ -38,6 +38,9 @@ There are several types of frontend applications that depend on how they are con
   - low level - implemented by browsers and used by your apps
     - html5
     - css2, css3, css4
+      - flexbox
+        - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Basic_Concepts_of_Flexbox
+        - https://bootstrapcreative.com/resources/flexbox-cheat-sheet/
     - javascript
   - good browser agnostic libraries
     - jquery - manages browser quircks smoothly
