@@ -37,7 +37,8 @@ There are several types of frontend applications that depend on how they are con
       - downloading responsive images - https://timkadlec.com/2012/04/media-query-asset-downloading-results/
   - low level - implemented by browsers and used by your apps
     - html5
-    - css2, css3, css4
+    - css: css1, css2, css3, Level1-Level4
+      - https://www.w3.org/Style/CSS/current-work
       - flexbox
         - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Basic_Concepts_of_Flexbox
         - https://bootstrapcreative.com/resources/flexbox-cheat-sheet/
