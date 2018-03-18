@@ -27,6 +27,21 @@ There are several types of frontend applications that depend on how they are con
 
 # Frontend Technologies
 - Web
+  - phases
+    1. strategy
+       - brand strategy
+       - design strategy
+    2. prototype
+       - Wireframing tools: [Balsamiq](https://balsamiq.com/), [Moqups](https://moqups.com/), [Powermockup](https://www.powermockup.com/), [Inkscape](https://inkscape.org/en/), and [Google Slides](https://docs.google.com/presentation/u/0/).
+       - Site architecture tools: [Coggle](https://coggle.it/) and [MindNode](https://mindnode.com/).
+       - site copy
+       - clickable prototype
+    3. design
+       - clickable design of homepage
+       - development site
+    4. delivery
+       - final signoff
+       - analytics report 
   - low level quircks - the browsers have different ways of handling html, css and javascript. Is hard to take into consideration all these aspects when you write cross browser code (and you should want that). Normally you shouldn't care about these details and *the good browser agnostic libraries* will help. Here is a list of quircks that must be addressed.
     - reboot - used by bootstrap - https://getbootstrap.com/docs/4.0/content/reboot/
     - normalize - A modern alternative to CSS resets - makes browsers render all elements more consistently and in line with modern standards. It precisely targets only the styles that need normalizing.
@@ -56,5 +71,4 @@ There are several types of frontend applications that depend on how they are con
     - react.js
 
 ## References
-
 # Backend
