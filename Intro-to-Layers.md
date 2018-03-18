@@ -46,13 +46,15 @@ There are several types of frontend applications that depend on how they are con
   - good browser agnostic libraries
     - jquery - manages browser quircks smoothly
     - bootstrap - manages css implementation of high level design concepts: navigation bars, menus, layouts, grids, panels, semantic conent
+      - bootstrap4
+        - quick presentation - https://bootstrapcreative.com/wp-bc/wp-content/uploads/2017/01/Sample-Bootstrap-4-Quick-Start.pdf?e1a0e3&e1a0e3
+        - https://bootstrapcreative.com/resources/bootstrap-4-css-classes-index/
+      - bootstrap3
+        - layout system - http://www.helloerik.com/the-subtle-magic-behind-why-the-bootstrap-3-grid-works
   - higher level
     - angular.js
     - react.js
 
 ## References
-- bootstrap
-  - quick presentation - https://bootstrapcreative.com/wp-bc/wp-content/uploads/2017/01/Sample-Bootstrap-4-Quick-Start.pdf?e1a0e3&e1a0e3
-  - grid system - 
 
 # Backend
