@@ -37,6 +37,8 @@ There are several types of frontend applications that depend on how they are con
        - site copy
        - clickable prototype
     3. design
+       - design - These apps will help you work out aesthetics, colors, typography, spacing, and graphics before writing any code.  The UI of Bootstrap should not influence your design. 
+         - [Photoshop](https://www.adobe.com/creativecloud/photography.html), [Adobe XD](https://www.adobe.com/products/xd.html?red=av), or [Sketch](https://www.sketchapp.com/).
        - clickable design of homepage
        - development site
     4. delivery
