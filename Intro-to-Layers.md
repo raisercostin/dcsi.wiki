@@ -33,7 +33,7 @@ There are several types of frontend applications that depend on how they are con
        - design strategy
     2. prototype
        - Wireframing tools: [Balsamiq](https://balsamiq.com/), [Moqups](https://moqups.com/), [Powermockup](https://www.powermockup.com/), [Inkscape](https://inkscape.org/en/), and [Google Slides](https://docs.google.com/presentation/u/0/).
-       - Site architecture tools: [Coggle](https://coggle.it/) and [MindNode](https://mindnode.com/).
+       - Site architecture tools: [freemind](http://freemind.sourceforge.net/wiki/index.php/Download), [Coggle](https://coggle.it/) and [MindNode](https://mindnode.com/).
        - site copy
        - clickable prototype
     3. design
