@@ -9,7 +9,11 @@
     - https://github.com/Codearte/catch-exception/wiki/Installation
     - https://stackoverflow.com/questions/17772939/mockito-better-expected-exception-test-using-spy
 - hamcrest - good matchers
-- property based testing with generators and invariants - https://www.sitepoint.com/property-based-testing-with-vavr/
+- property based testing with generators and invariants
+  - https://www.sitepoint.com/property-based-testing-with-vavr/
+  - http://www.nurkiewicz.com/2014/09/property-based-testing-with-scalacheck.html
+- mutation testing
+  - http://pitest.org/ - Faults (or mutations) are automatically seeded into your code, then your tests are run. If your tests fail then the mutation is killed, if your tests pass then the mutation lived. To put it another way - PIT runs your unit tests against automatically modified versions of your application code.
 
 # Unit Tests
 ## Good Tests
