@@ -1,6 +1,14 @@
 # Libraries
 - junit - the stable testing library
   - testng - a more dynamic library
+  - junit3
+    - the classical library
+  - junit4
+    - requires java5 (annotations)
+    - https://stackoverflow.com/questions/6685730/the-differences-between-junit-3-and-junit-4
+  - junit5
+    - requires java8
+    - https://junit.org/junit5/docs/current/user-guide/#overview-what-is-junit-5
 - mockito - to mock objects
 - exception
   - java8 - http://blog.codeleak.pl/2015/04/junit-testing-exceptions-with-java-8.html
