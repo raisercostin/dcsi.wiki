@@ -12,3 +12,4 @@ These problems are the worst kind: are hard to debug, understood and solve. To a
 - how to properly stop a thread (by not using the deprecated stop method)
   - https://docs.oracle.com/javase/1.5.0/docs/guide/misc/threadPrimitiveDeprecation.html
   - https://www.javaspecialists.eu/archive/Issue056.html
+  - https://stackoverflow.com/questions/23317332/alternate-to-thread-stop-in-java-8
