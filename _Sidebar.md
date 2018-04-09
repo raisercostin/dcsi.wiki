@@ -97,7 +97,7 @@
     * Admin section
       * [[Intro to Wiki Over Git]]
     * [[Intro to Libraries]]
-    * [[Intro to Concurrency]]
+    * [[Intro to Concurrency]] - thread, parallelism
     * [[Intro to Types]]
     * [[Intro to Layers]] - frontend,ui,ux
   * [[Resources]]
