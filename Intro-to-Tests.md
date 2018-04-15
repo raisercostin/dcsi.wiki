@@ -4,6 +4,7 @@ Type of tests
   - web
      - selenium IDE - Has drivers to connect to various browsers. You can trigger commands: go to url, read/enter fields, wait for some conditions.
        - working with java & selenium ide - https://www.youtube.com/watch?v=Re3Y6_3aVOE
+       - https://medium.com/@katalon_studio/top-3-selenium-ide-alternatives-for-firefox-chrome-a3c4dd22d86b
 
 # Libraries
 - junit - the stable testing library
