@@ -1,3 +1,10 @@
+# Tests
+Type of tests
+- UI - difficult due to lack of semantic inteface, you work with ui widgets, clicks, values
+  - web
+     - selenium IDE - Has drivers to connect to various browsers. You can trigger commands: go to url, read/enter fields, wait for some conditions.
+       - working with java & selenium ide - https://www.youtube.com/watch?v=Re3Y6_3aVOE
+
 # Libraries
 - junit - the stable testing library
   - testng - a more dynamic library
