@@ -13,7 +13,7 @@ Architecture concepts:
     - containers
     - components
     - classes
-  - short intro - https://www.voxxed.com/2014/10/simple-sketches-for-diagramming-your-software-architecture/
+  - short intro - https://dzone.com/articles/simple-sketches-diagramming
   - https://c4model.com/
   - tool - https://www.structurizr.com/
 - hexagonal architecture
