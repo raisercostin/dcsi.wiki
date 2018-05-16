@@ -3,10 +3,11 @@
 - https://www.infoq.com/articles/architecture-five-things
 - https://leanpub.com/software-architecture-for-developers/read#c4
 - https://www.nginx.com/blog/introduction-to-microservices/
+Architecture concepts:
 
 # Types
 - microservices architecture
-- c4 architecture
+- c4 architecture - https://c4model.com/
   - top down 4 stages
     - context
     - containers
@@ -18,6 +19,8 @@
 - hexagonal architecture
   - https://dzone.com/articles/hexagonal-architecture-is-powerful
 - SEDA - https://en.wikipedia.org/wiki/Staged_event-driven_architecture
+- evolutionary architecture
+  - https://www.safaribooksonline.com/library/view/building-evolutionary-architectures/9781491986356/ch01.html
 
 # Deprecated Architectures
 - monolith
