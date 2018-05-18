@@ -1,3 +1,10 @@
+# Document Architecture
+- ADR - Architecture Decision Record
+  - http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions
+  - https://en.wikipedia.org/wiki/Architectural_decision
+  - https://www.utdallas.edu/~chung/SA/zz-Impreso-architecture_decisions-tyree-05.pdf
+  - tool: https://github.com/npryce/adr-tools
+
 # Intro
 - https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html
 - https://www.infoq.com/articles/architecture-five-things
