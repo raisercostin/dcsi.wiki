@@ -101,6 +101,7 @@
     * [[Intro to Concurrency]] - thread, parallelism
     * [[Intro to Types]]
     * [[Intro to Layers]] - frontend,ui,ux
+    * [[Intro to Culture]] - teams, psychology, principles, behaviour
   * [[Resources]]
   * Ships
     * [[Ship 1]] - 2017-May
