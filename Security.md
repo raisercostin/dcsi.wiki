@@ -5,6 +5,9 @@ Tokens are a temporary proof that you are authorized to do an action. Usually is
 to a more complicated authentication process. There are several types of tokens: Bearer Token, Refresh Token, API Token depending on how they are generated, used.
 - https://stackoverflow.com/questions/25838183/what-is-the-oauth-2-0-bearer-token-exactly
 - https://developers.google.com/identity/protocols/OAuth2
+- https://blog.korelogic.com/blog/2016/05/19/linkedin_passwords_2016
+- [Your Password Complexity Requirements are Worthless - OWASP AppSecUSA 2014](https://www.youtube.com/watch?v=zUM7i8fsf0g&ab_channel=OWASP)
+- [Cracking Corporate Passwords: Why Your Password Policy Sucks](https://www.youtube.com/watch?v=5i_Im6JntPQ&ab_channel=PerThorsheim)
 
 # Patterns
 
