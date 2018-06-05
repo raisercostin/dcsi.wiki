@@ -20,6 +20,13 @@ Cleanup
 Analyze Space
 - WinDirStat
 
+AntiMalware
+- Windows XP, 7, Vista, 8
+  - ComboFix - https://www.bleepingcomputer.com/download/combofix/
+- Windows 10
+  - Plumbytes - recby combofix - https://combofix.org/plumbytes-anti-malware-download
+  - ADWCleaner - recby combofix - https://combofix.org/adwcleaner-download.php
+
 ## Shell
 - tmux - start persistent shell sessions. you can reconnect to them tmux (https://gist.github.com/MohamedAlaa/2961058)
   - screen - the old alternative
