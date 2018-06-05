@@ -20,7 +20,7 @@ Cleanup
 Analyze Space
 - WinDirStat
 
-AntiMalware
+PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
 - Windows XP, 7, Vista, 8
   - ComboFix - https://www.bleepingcomputer.com/download/combofix/
 - Windows 10
