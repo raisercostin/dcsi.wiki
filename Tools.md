@@ -13,6 +13,9 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - procesor: i7 (not i3 or i5 - they lack proper virtualization)
 # Environment
 ## Windows Administration
+Performance Debug
+- [shellexview](http://www.nirsoft.net/utils/shexview.html) - disable/enable contextual menu items
+
 Cleanup
 - CCLeaner
 - [DiskCleanup](https://www.computerhope.com/jargon/d/diskclea.htm)
