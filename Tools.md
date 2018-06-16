@@ -60,7 +60,9 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
     - docs
       - https://www.eclipse.org/eclipse/news/4.6/
       - Tips And Tricks
-
+  - intellij
+    - plugins
+      - learn shortcuts of mouse events - https://github.com/halirutan/IntelliJ-Key-Promoter-X - helps becoming productive by using only keyboard
 # Build 
   - [[Intro to Maven]] - maven-3.5.0
   - plugins
