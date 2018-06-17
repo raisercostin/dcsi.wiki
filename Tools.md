@@ -55,6 +55,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
 # IDE 
   - eclipse jee neon 4.6
     - plugins
+       - MouseFeed - (keypromoter for eclipse) - suggest keys to learn for mouse actions
        - csveditor - https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/
        - UML diagrams (class, sequence) - http://www.objectaid.com/
        - checkstyle - http://eclipse-cs.sourceforge.net/#!/custom-config
@@ -69,7 +70,8 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
       - Tips And Tricks
   - intellij
     - plugins
-      - learn shortcuts of mouse events - https://github.com/halirutan/IntelliJ-Key-Promoter-X - helps becoming productive by using only keyboard
+       - KeyPromoterX - (MouseFeed for intelij) - suggest keys to learn for mouse actions (helps becoming productive by using only keyboard) - https://github.com/halirutan/IntelliJ-Key-Promoter-X
+      
 # Build 
   - [[Intro to Maven]] - maven-3.5.0
   - plugins
