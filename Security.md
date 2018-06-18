@@ -12,6 +12,9 @@ to a more complicated authentication process. There are several types of tokens:
   - https://blog.korelogic.com/blog/2016/05/19/linkedin_passwords_2016
   - [torrent](magnet:?xt=urn:btih:07e8619ccd43aba5208ab8f66204ebf6c4c58838&dn=LinkedIn.rar​)
 
+# PINs
+- 4 digit PIN analysis - http://www.datagenetics.com/blog/september32012/
+
 # Patterns
 
 ## Password Rules
