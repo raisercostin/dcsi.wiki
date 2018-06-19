@@ -19,6 +19,9 @@
 - logging
 - Dependency Injection: spring/guice
 - guava
-- java8 streams
+- java8
+  - streams, collections
+  - io (File, ..)
+  - nio (Path, ..)
 - varv.io - java immutable collections
 - client app: command line interpretor
