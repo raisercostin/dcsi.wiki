@@ -6,3 +6,7 @@
 - why migrate?
   - intellij faster scala compile time: in 2008.june eclipse still has strange errors/bugs when using scala: bad hierarchy(F4), indexing scala libraries takes forever(doesn't stop not too much time)
     learning ~~new~~ same ways of doing things in intellij takes time but worth the effort of having a faster development time
+
+## Good things
+- paste code with proper imports (imports taken from source file/context)
+- search in window/project only (rarely you want to search types across different projects like in whole workspace in eclipse)
