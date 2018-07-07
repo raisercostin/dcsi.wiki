@@ -1,6 +1,16 @@
 For install go to Install section.
 # Patterns
 
+## Configuring
+Is best to have the following configuration
+```
+# Don't autocorrect EndOfLines between windows/linux/osx
+git config --global core.autocrlf false
+
+# Use iso date format YYYY-MM-DD HH:mm:ss +Z: like in 2006-07-03 17:18:43 +0200
+git config --global log.date iso8601    
+```
+
 ## Rebasing
 - https://dev.to/maxwell_dev/the-git-rebase-introduction-i-wish-id-had
 
@@ -105,7 +115,8 @@ Flow Practices - http://nvie.com/posts/a-successful-git-branching-model/
   mvn eclipse:eclipse
   mvn eclipse:eclipse -DdownloadSources
   mvn test
-  git config core.autocrlf false
+  git config --global core.autocrlf false
+  git config --global log.date iso8601
   ```
 
 
