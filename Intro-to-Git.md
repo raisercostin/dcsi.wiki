@@ -11,6 +11,8 @@ git config --global core.autocrlf false
 git config --global log.date iso8601    
 ```
 
+- For iso date see https://stackoverflow.com/questions/19742345/what-is-the-format-for-date-parameter-of-git-commit/19742762#comment82502879_19742762
+
 ## Rebasing
 - https://dev.to/maxwell_dev/the-git-rebase-introduction-i-wish-id-had
 
