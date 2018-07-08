@@ -13,6 +13,10 @@ git config --global log.date iso8601
 
 - For iso date see https://stackoverflow.com/questions/19742345/what-is-the-format-for-date-parameter-of-git-commit/19742762#comment82502879_19742762
 
+## Filtering Branch
+- used: When you need to run a command between all commits (all branches) to change something in the history like delete, rename, format, change authors, dates, folders, etc. The filter branch will create a parallel history that you can use.
+- https://manishearth.github.io/blog/2017/03/05/understanding-git-filter-branch/
+
 ## Rebasing
 - https://dev.to/maxwell_dev/the-git-rebase-introduction-i-wish-id-had
 
