@@ -8,6 +8,7 @@
     - https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol
     - http - https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
     - https://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177
+    - http rfc - https://www.w3.org/Protocols/rfc2616/rfc2616.html
   - html & browsers
     - https://developers.google.com/web/fundamentals/
 
