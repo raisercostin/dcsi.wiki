@@ -91,7 +91,7 @@
       * [[Intro to Python]]
       * [[Intro to Node]]
     * [[Intro to Docker]]
-    * [[Intro to WebDevelopment]]
+    * [[Intro to WebDevelopment]] - tcp, http
     * [[Data Structures]]
       * [[Intro to XML]]
     * [[Intro to Virtualization]]
