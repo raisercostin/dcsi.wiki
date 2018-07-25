@@ -32,6 +32,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
   - ComboFix - https://www.bleepingcomputer.com/download/combofix/
 - Windows 10
   - ADWCleaner - recby combofix - https://combofix.org/adwcleaner-download.php
+  - https://www.pcmag.com/article/351494/how-to-fix-the-most-annoying-things-in-windows-10
 
 ## Shell
 - tmux - start persistent shell sessions. you can reconnect to them tmux (https://gist.github.com/MohamedAlaa/2961058)
