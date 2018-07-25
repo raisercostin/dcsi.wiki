@@ -1,3 +1,9 @@
+# Concepts
+- Element - tags `<body>` `<invoice>`
+- Attribute: `<... "attribute1"="value1" ...>`
+- Entity: `&amp;` `&lt;` `&gt;`
+- Namespaces - https://www.ibm.com/developerworks/library/x-namcar/index.html
+
 # XML bindings
 
 ## Java
