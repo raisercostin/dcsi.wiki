@@ -76,6 +76,36 @@ Unzip
 
 ## Configure
 
+Configuration files are in
+  - `<maven-install-folder>/config/settings.xml`
+  - `~/.m2/settings.xml`
+
+To configure credentials for servers (revomatico-repo, revomatico-repo-snapshots, revomatico-repo-site for example) you can add them to any of the `settings.xml`:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
+  <servers>
+    <server>
+      <id>revomatico-repo</id>
+      <username>raisercostin</username>
+      <password>********</password>
+    </server>
+    <server>
+      <id>revomatico-repo-snapshots</id>
+      <username>raisercostin</username>
+      <password>********</password>
+    </server>
+    <server>
+      <id>revomatico-repo-site</id>
+      <username>raisercostin</username>
+      <password>********</password>
+    </server>
+  </servers>
+</settings>
+```
+
 ### Windows
 - don't forget to add `..\apache-maven\bin` to your PATH environment variable.
 
