@@ -80,7 +80,7 @@ Configuration files are in
   - `<maven-install-folder>/config/settings.xml`
   - `~/.m2/settings.xml`
 
-To configure credentials for servers (revomatico-repo, revomatico-repo-snapshots, revomatico-repo-site for example) you can add them to any of the `settings.xml`. Read more to store them encrypted at https://maven.apache.org/guides/mini/guide-encryption.html 
+To configure credentials for servers (revomatico-repo, revomatico-repo-snapshots, revomatico-repo-site for example) you can add them to any of the `settings.xml`. [See how to store them encrypted](https://maven.apache.org/guides/mini/guide-encryption.html)
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
