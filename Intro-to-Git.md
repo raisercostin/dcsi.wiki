@@ -57,7 +57,7 @@ Flow Practices - http://nvie.com/posts/a-successful-git-branching-model/
     * as collaborators
 * some useful commands
   * store password in shell session
-    * linux: `git config credential.helper store`
+    * linux:   `git config --global credential.helper store`
     * windows: `git config --global credential.helper wincred`
   * fetching everything including deletion on remote repository: `git fetch --prune`
   * pushing stuff (including deleting from remote) - https://stackoverflow.com/questions/5480258/how-to-delete-a-git-remote-tag. By omitting the source ref (the part before the colon), you push 'nothing' to the destination, deleting the ref on the remote end.
