@@ -8,8 +8,10 @@ You can transfer a image via a file `<myapp>-<version>.tar`. After you import th
 docker export --output="<myapp>-<version>.tar" <container>
 docker import <myapp>-<version>.tar <local/myapp>:<version>
 ```
+
 ### DoNot
 - install your registry: a heavy process for just one image export/import
+
 ### Resources
 - save containers
   - https://docs.docker.com/engine/reference/commandline/import
@@ -22,6 +24,13 @@ docker import <myapp>-<version>.tar <local/myapp>:<version>
 ## How to cleanup
 
 - https://gist.github.com/bastman/5b57ddb3c11942094f8d0a97d461b430
+
+## How to investigate a failed to start container
+
+```
+docker commit <myContainerId> myContainerSnapshot
+docker run -it myContainerSnapshot /bin/bash
+```
 
 # Resouces
 - http://blog.thoward37.me/articles/where-are-docker-images-stored/
