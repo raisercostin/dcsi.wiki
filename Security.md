@@ -28,6 +28,7 @@ to a more complicated authentication process. There are several types of tokens:
 
 # Same Origin Policy
 The same-origin policy generally prevents one origin from reading arbitrary network resources from another origin
+- https://en.wikipedia.org/wiki/Same_origin_policy
 
 ## CORS - Cross-Origin Resource Sharing
 - https://www.html5rocks.com/en/tutorials/cors/
