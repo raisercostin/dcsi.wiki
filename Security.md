@@ -32,6 +32,7 @@ The same-origin policy generally prevents one origin from reading arbitrary netw
 
 ## CORS - Cross-Origin Resource Sharing
 - https://www.html5rocks.com/en/tutorials/cors/
+- https://techannotation.wordpress.com/2013/09/30/5-minutes-with-cross-origin-resource-sharing-cors/
 
 ## CORB - Cross-Origin Read Blocking
 - https://chromium.googlesource.com/chromium/src/+/master/services/network/cross_origin_read_blocking_explainer.md
