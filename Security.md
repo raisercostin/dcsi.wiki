@@ -25,3 +25,12 @@ to a more complicated authentication process. There are several types of tokens:
 
 ## Biometrics
 - https://medium.freecodecamp.org/why-you-should-never-unlock-your-phone-with-your-face-79c07772a28
+
+# Same Origin Policy
+The same-origin policy generally prevents one origin from reading arbitrary network resources from another origin
+
+## CORS - Cross-Origin Resource Sharing
+- https://www.html5rocks.com/en/tutorials/cors/
+
+## CORB - Cross-Origin Read Blocking
+- https://chromium.googlesource.com/chromium/src/+/master/services/network/cross_origin_read_blocking_explainer.md
