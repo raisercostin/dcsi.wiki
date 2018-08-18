@@ -66,6 +66,7 @@
     * [[Intro to Logic]]
     * [[Intro to Software Architecture]]
     * [[Intro to Software Design]]
+    * [[Intro to Graphical Design]]
     * [[Intro to Performance]]
     * [[Intro to DevMachine]]
     * [[Intro to Agile]]
