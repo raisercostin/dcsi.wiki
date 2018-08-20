@@ -7,3 +7,4 @@ Additional labels for pre-release and build metadata are available as extensions
 ## Resources
   - The reference concept is explained here: http://semver.org
   - https://en.wikipedia.org/wiki/Software_versioning
+  - https://www.lucidchart.com/techblog/2017/03/15/package-management-stop-using-version-ranges/
