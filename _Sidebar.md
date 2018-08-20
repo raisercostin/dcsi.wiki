@@ -42,6 +42,7 @@
       * [[principle~DRY]]
       * [[principle~Fail Fast]]
       * [[principle~Open Closed]]
+    * [[Patterns]] - idioms, best practices, code smells
     * [[Java Idioms]]
       * [[Exception Handling]]
       * [[Java Try With Resources]]
