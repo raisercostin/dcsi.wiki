@@ -1,4 +1,15 @@
 # Resources
+- design apps
+  - sketch app
+    - on mac -  https://www.sketchapp.com/
+    - alternatives
+      - windows desktop
+          - Icons8 Lunacy
+             - opens `.sketch` files
+             - https://icons8.com/lunacy
+      - https://www.slant.co/topics/7023/~alternatives-to-sketch-for-windows
+      - https://www.quora.com/How-do-I-open-sketch-in-windows
+      - https://icons8.com/articles/how-to-open-sketch-file-on-windows/
 - fonts
   - google free fonts - https://fonts.google.com/
   - font manager - https://skyfonts.com/ (use google fonts and fonts.com)
