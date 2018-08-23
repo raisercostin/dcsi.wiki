@@ -15,3 +15,6 @@
 # Technology selection
 - styling
   - http://csspre.com/compare/
+
+# Http Headers - Content-Type
+- https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type#Content-Type_in_HTML_forms
