@@ -15,12 +15,15 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 
 ## OS
 - windows
-- linux - see https://lifehacker.com/5889950/how-to-find-the-perfect-linux-distribution-for-you
+- linux
   - ubuntu - usable (unity GUI)
   - mint (ubuntu) - usable (simple wiundows like GUI) + commercial apps
   - debian - stability
   - fedora - cutting edge
   - arch - from scratch
+  - resources
+    - summary - https://lifehacker.com/5889950/how-to-find-the-perfect-linux-distribution-for-you
+    - https://distrowatch.com/
 - osx
 
 ## Windows Administration
