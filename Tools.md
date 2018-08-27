@@ -12,6 +12,17 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - SSD
   - procesor: i7 (not i3 or i5 - they lack proper virtualization)
 # Environment
+
+## OS
+- windows
+- linux - see https://lifehacker.com/5889950/how-to-find-the-perfect-linux-distribution-for-you
+  - ubuntu - usable (unity GUI)
+  - mint (ubuntu) - usable (simple wiundows like GUI) + commercial apps
+  - debian - stability
+  - fedora - cutting edge
+  - arch - from scratch
+- osx
+
 ## Windows Administration
 Various/toolsets
 - [nirsoft](http://www.nirsoft.net/utils)
