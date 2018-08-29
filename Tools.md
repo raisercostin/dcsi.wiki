@@ -22,6 +22,8 @@ Best is to use UEFI (Unified Extensible Firmware Interface). BIOS is old.
 - The bootable disk
   - File system must be FAT32
   - UEFI disk has a GPT - (GUID Partition table)
+     - rufus - to properly format & make bootable flash drive - http://rufus.akeo.ie/
+     - how to use rufus - https://www.itprotoday.com/management-mobility/easily-create-uefi-windows-10-usb-bootable-sticks
 - UEFI/BIOS must be configured before a OS is installed
 - Booting in UEFI doesn't work (at least in my case) for SDCARD slots so you must use a card reader plugged via USB port
 
