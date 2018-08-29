@@ -13,6 +13,18 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - procesor: i7 (not i3 or i5 - they lack proper virtualization)
 # Environment
 
+## BIOS & UEFI
+Best is to use UEFI (Unified Extensible Firmware Interface). BIOS is old.
+(!) Advices:
+- Prepare BIOS/UEFI
+  - enable UEFI
+  - You'll need to disable secure boot
+- The bootable disk
+  - File system must be FAT32
+  - UEFI disk has a GPT - (GUID Partition table)
+- UEFI/BIOS must be configured before a OS is installed
+- Booting in UEFI doesn't work (at least in my case) for SDCARD slots so you must use a card reader plugged via USB port
+
 ## OS
 - windows
 - linux
