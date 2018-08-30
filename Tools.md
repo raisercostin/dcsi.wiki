@@ -14,6 +14,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 # Environment
 
 ## Firmware: BIOS & UEFI
+Use BIOS (or BIOS legacy mode for UEFI firmware) not UEFI.
 ~~Best is to use UEFI~~ (Unified Extensible Firmware Interface) but is still having quircks. BIOS is old __but stable__.
 More about it and recommendations at the end at https://www.happyassassin.net/2014/01/25/uefi-boot-how-does-that-actually-work-then/
 (!) Advices:
