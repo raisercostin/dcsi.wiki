@@ -15,9 +15,10 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
 
 ## BIOS & UEFI
 Best is to use UEFI (Unified Extensible Firmware Interface). BIOS is old.
+More about it at https://www.happyassassin.net/2014/01/25/uefi-boot-how-does-that-actually-work-then/
 (!) Advices:
-- Prepare BIOS/UEFI
-  - enable UEFI
+- Prepare firmware
+  - enable UEFI (disable legacy BIOS)
   - You'll need to disable secure boot
 - The bootable disk
   - File system must be FAT32
