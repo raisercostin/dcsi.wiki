@@ -13,21 +13,26 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - procesor: i7 (not i3 or i5 - they lack proper virtualization)
 # Environment
 
-## BIOS & UEFI
-Best is to use UEFI (Unified Extensible Firmware Interface). BIOS is old.
-More about it at https://www.happyassassin.net/2014/01/25/uefi-boot-how-does-that-actually-work-then/
+## Firmware: BIOS & UEFI
+~~Best is to use UEFI~~ (Unified Extensible Firmware Interface) but is still having quircks. BIOS is old __but stable__.
+More about it and recommendations at the end at https://www.happyassassin.net/2014/01/25/uefi-boot-how-does-that-actually-work-then/
 (!) Advices:
 - Prepare firmware
-  - enable UEFI (disable legacy BIOS)
-  - You'll need to disable secure boot
+  - enable legacy BIOS (disable UEFI)
+    - You'll need to disable secure boot
+- UEFI/BIOS must be configured before a OS is installed
+- Booting from SDCARD slots doesn't work so you must use a card reader plugged via USB port if you want to use sdcards.
+
+### BIOS Booting
+- Use yumi
+
+### UEFI Booting
 - The bootable disk
   - File system must be FAT32
   - UEFI disk has a GPT - (GUID Partition table)
      - rufus - to properly format & make bootable flash drive - http://rufus.akeo.ie/
      - how to use rufus - https://www.itprotoday.com/management-mobility/easily-create-uefi-windows-10-usb-bootable-sticks
      - how to make it GPT(UEFI) bootable - manually - https://www.itprotoday.com/windows-8/q-how-do-i-create-bootable-usb-stick-can-install-uefi-system
-- UEFI/BIOS must be configured before a OS is installed
-- Booting in UEFI doesn't work (at least in my case) for SDCARD slots so you must use a card reader plugged via USB port
 
 ## OS
 - windows
