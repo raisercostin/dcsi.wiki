@@ -4,7 +4,7 @@
 Use some of these:
 - rufus
   - reliable with lots of features: MBR/GPT, NTFS/FAT32, Bios/UEFI
-  - http://rufus.akeo.ie/
+  - http://rufus.ie/
 - windows media creator
   - https://www.microsoft.com/en-gb/software-download/windows10
   - create iso and then write it with rufus - for more control on how is written
