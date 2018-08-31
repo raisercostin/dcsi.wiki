@@ -44,6 +44,7 @@ More about it and recommendations at the end at https://www.happyassassin.net/20
      - how to use rufus - https://www.itprotoday.com/management-mobility/easily-create-uefi-windows-10-usb-bootable-sticks
      - how to make it GPT(UEFI) bootable - manually - https://www.itprotoday.com/windows-8/q-how-do-i-create-bootable-usb-stick-can-install-uefi-system
   - The UEFI disks should be presented in UEFI firmware prefixed with "UEFI: ..." otherwise they probably are detected the usual legacy BIOS way.
+- https://askubuntu.com/questions/737779/how-to-create-a-dual-boot-mode-pen-drive-which-can-support-both-uefi-mode-and-le
 
 ## OS
 - windows
