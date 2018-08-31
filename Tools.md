@@ -13,6 +13,16 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - procesor: i7 (not i3 or i5 - they lack proper virtualization)
 # Environment
 
+## Installing OS
+
+Use some of these:
+- rufus - http://rufus.akeo.ie/
+- windows media creator - https://www.microsoft.com/en-gb/software-download/windows10
+- etcher - https://github.com/resin-io/etcher
+- macrium
+- easy2boot - www.easy2boot.com/
+- YUMI & UUI - www.pendrivelinux.com
+
 ## Firmware: BIOS & UEFI
 Use BIOS (or BIOS legacy mode for UEFI firmware) not UEFI.
 ~~Best is to use UEFI~~ (Unified Extensible Firmware Interface) but is still having quircks. BIOS is old __but stable__.
