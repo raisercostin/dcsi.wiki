@@ -33,9 +33,12 @@ More about it and recommendations at the end at https://www.happyassassin.net/20
 ### UEFI Booting
 - The bootable disk
   - Type USB: USB Stick or SDCARD+CARD READER
-    - a partition style: master boot record (MBR), not GUID partition table (GPT)
+    - a partition style
+      - [ ] master boot record (MBR)
+      - [ ] not GUID partition table (GPT)
+      - [x] MBR Partition scheme for BIOS and UEFI
     - File system must be FAT32 (that means FAT32 LBA - 0x0C)
-    - Rufus created MBR + ESP partition type (0xEF) with no free space available.
+    - Rufus created MBR + ESP partition type (0xEF) with no free space available. (
   - UEFI disk has a GPT - (GUID Partition table)
      - rufus - to properly format & make bootable flash drive - http://rufus.akeo.ie/
      - how to use rufus - https://www.itprotoday.com/management-mobility/easily-create-uefi-windows-10-usb-bootable-sticks
