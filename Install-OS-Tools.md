@@ -3,7 +3,8 @@
 ## From Windows
 Use some of these:
 - rufus
-  - reliable with lots of features: MBR/GPT, NTFS/FAT32, Bios/UEFI
+  - reliable with lots of features: MBR/GPT, FAT32/NTFS, Bios/UEFI
+    - UEFI & NTFS - see https://github.com/pbatard/uefi-ntfs
   - http://rufus.ie/
 - windows media creator
   - https://www.microsoft.com/en-gb/software-download/windows10
