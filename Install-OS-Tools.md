@@ -1,17 +1,19 @@
 # Installing OS
 - Conclusions from rufus boot management - https://github.com/pbatard/rufus/wiki/FAQ
   - Don't multiboot
+  - Selected is the optimal configuration
   - Think about **Target System** (firmware). Recommended BIOS or UEFI for maximum compatibility. With Alt+E in rufus you can enable it.
     - [ ] BIOS - old systems
     - [ ] UEFI-CSM - new systems that behave like having BIOS (UEFI Compatibility Support Module)
-    - [ ] UEFI (non CSM) - new systems incompatible with BIOS
+    - [X] UEFI (non CSM) - new systems incompatible with BIOS
     - [ ] BIOS or UEFI - both of them supported
   - Partition Structure comes from **Target System**:
     - [ ] MBR - Master Boot Record - old, BIOS way of partitioning file system. Needed for BIOS, UEFI-CSM, BIOS or UEFI
-    - [ ] GPT - Needed for UEFI
+    - [X] GPT - Needed for UEFI
   - File System
-    - [ ] FAT32
+    - [X] FAT32
     - [ ] NTFS - Needed for windows and made compatible by rufus with UEFI & GPT.
+  - Plug the usb stick with the UEFI in a 2.0 USB port if you get an error like "A media driver your computer needs is missing. This could be a DVD, USB, or Hard disk driver. If you have a CD, DVD, or USB flash drive with the driver on it, please insert it now." - https://www.drivereasy.com/knowledge/a-media-driver-your-computer-needs-is-missing-fixed/
 
 ## From Windows
 Use some of these:
