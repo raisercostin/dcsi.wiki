@@ -75,6 +75,7 @@
     * [[Intro to Git]]
     * [[Intro to Maven]]
     * [[Intro to Wiki]]
+    * [[Intro to Hosting]] Deploy
     * Phases
       * [[Intro to Coding]]
       * [[Intro to Tests]]
