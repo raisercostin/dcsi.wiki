@@ -1,10 +1,23 @@
 # Topics
 ## Tabs vs. Spaces
-## End Of Lines
+## End Of Lines - EOL
+### Usual end of line
+- windows (CR+LF)
 - linux (LF)
-- windows (CRLF)
 - old mac (CR)
-## End Of Files
+
+### Parts
+- CR - [Carriage Return - `0x0D` or `CHAR(13)`](https://en.wikipedia.org/wiki/Carriage_return)
+- LF - [Line Feed - `0x0A` or `CHAR(10)`](https://en.wikipedia.org/wiki/Carriage_return)
+
+### Advices
+- Configure git with `crlf = false`: [[Intro to Git]]
+
+### Resources
+- https://www.hanselman.com/blog/DeathToCarriageReturnsAndLinefeeds.aspx
+- https://en.wikipedia.org/wiki/Newline
+
+## End Of Files - EOF
 
 ## Encoding
 See https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/
