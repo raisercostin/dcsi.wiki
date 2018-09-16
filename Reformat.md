@@ -1,17 +1,28 @@
 # Topics
 ## Tabs vs. Spaces
+### Advices
+- Always use spaces in original files. The formatting is kept this way. In html/javascript this might generate an increase in the filesize but don't optimize for that.
+- Use the convention to always convert `tabs` to `2 spaces` that will allow a lot of levels of imbrication.
+
 ## End Of Lines - EOL
-### Usual end of line
+
+### Conventions
+Depending on the Operating System the end of line (EOL) is encoded with different characters.
 - windows (CR+LF)
 - linux (LF)
 - old mac (CR)
 
-### Parts
-- CR - [Carriage Return - `0x0D` or `CHAR(13)`](https://en.wikipedia.org/wiki/Carriage_return)
-- LF - [Line Feed - `0x0A` or `CHAR(10)`](https://en.wikipedia.org/wiki/Carriage_return)
+### Parts - Characters
+- CR - [Carriage Return - `\r` or `0x0D` or `CHAR(13)`](https://en.wikipedia.org/wiki/Carriage_return)
+- LF - [Line Feed - `\n` or `0x0A` or `CHAR(10)`](https://en.wikipedia.org/wiki/Line_feed)
+
+### Symbols
+- `\n` might refer to `\r\n` in some cases - end of line for windows
+- `\n` refers to just LF on linux
 
 ### Advices
-- Configure git with `crlf = false`: [[Intro to Git]]
+- Make a convention to use across your projects one specific type like the windows or linux convention
+- Configure git with `autocrlf = false`: [[Intro to Git]] to disable automatic correction at commit/checkout time
 
 ### Resources
 - https://www.hanselman.com/blog/DeathToCarriageReturnsAndLinefeeds.aspx
