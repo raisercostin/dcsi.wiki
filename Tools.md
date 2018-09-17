@@ -121,10 +121,10 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
       - https://micro-editor.github.io/
       - install with
         ```
-        curl https://getmic.ro | bash
-        sudo mv micro /usr/bin/
-        sudo update-alternatives --install /usr/bin/editor editor /usr/bin/micro 10
-        sudo update-alternatives --config editor
+        snap install micro --classic
+
+        #sudo update-alternatives --install /usr/bin/editor editor /usr/bin/micro 10
+        #sudo update-alternatives --config editor
         ```
     - alternatives: vi, emacs, mcedit, nano, pico, joe
 
@@ -170,7 +170,8 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
   - osx 
     - brew+cask 
   - ubuntu 
-    - apt-get
+    - apt
+    - snap
   - centos, redhat, oracle
     - yum
 
