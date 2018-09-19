@@ -3,6 +3,10 @@
 - nio2 (starting with jdk7) - https://docs.oracle.com/javase/tutorial/essential/io/fileio.html
 - exceptions - https://docs.oracle.com/javase/tutorial/essential/exceptions
 - concurrency - https://docs.oracle.com/javase/tutorial/essential/concurrency
+- collections - https://docs.oracle.com/javase/tutorial/collections/interfaces
+- lambda expressions (jdk8) - https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html
+- java OO - https://docs.oracle.com/javase/tutorial/java/javaOO
+- java language - https://docs.oracle.com/javase/tutorial/java
 
 # Commons
 - apache - https://commons.apache.org
