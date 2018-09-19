@@ -1,3 +1,9 @@
+# Standard Java
+- nio - https://docs.oracle.com/javase/tutorial/essential/io
+- nio2 (starting with jdk7) - https://docs.oracle.com/javase/tutorial/essential/io/fileio.html
+- exceptions - https://docs.oracle.com/javase/tutorial/essential/exceptions
+- concurrency - https://docs.oracle.com/javase/tutorial/essential/concurrency
+
 # Commons
 - apache - https://commons.apache.org
   - commons-io
@@ -7,6 +13,7 @@
 - guava - a utilities library used by google in android too
   - last - com.google.guava:guava:26.0-jre
   - https://github.com/google/guava/wiki
+
 # Logging
 - best:
   - logback-classic - uses slf4j - https://logback.qos.ch/manual/index.html
@@ -33,10 +40,11 @@
 # Others
 - logging
 - Dependency Injection: spring/guice
-- guava
 - java8
   - streams, collections
   - io (File, ..)
   - nio (Path, ..)
 - varv.io - java immutable collections
 - client app: command line interpretor
+- suggested by guava - https://github.com/google/guava/wiki/FriendsOfGuava
+- stadard java - https://docs.oracle.com/javase/tutorial/
