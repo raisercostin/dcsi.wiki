@@ -1,8 +1,12 @@
 # Commons
 - apache - https://commons.apache.org
-  - commons-io - https://commons.apache.org/proper/commons-io/bestpractices.html
+  - commons-io
+    - last: commons-io:commons-io:2.6 - Apache Commons IO 2.6 (requires JDK 1.7+)
+    - https://commons.apache.org/proper/commons-io/bestpractices.html
   - commons-lang - https://commons.apache.org/proper/commons-lang/javadocs/api-release/index.html
-
+- guava - a utilities library used by google in android too
+  - last - com.google.guava:guava:26.0-jre
+  - https://github.com/google/guava/wiki
 # Logging
 - best:
   - logback-classic - uses slf4j - https://logback.qos.ch/manual/index.html
