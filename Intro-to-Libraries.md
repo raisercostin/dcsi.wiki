@@ -1,9 +1,20 @@
 # Commons
 - apache - https://commons.apache.org
-  - commons-io
-  - commons-lang
+  - commons-io - https://commons.apache.org/proper/commons-io/bestpractices.html
+  - commons-lang - https://commons.apache.org/proper/commons-lang/javadocs/api-release/index.html
+
+# Logging
+- best:
+  - logback-classic - uses slf4j - https://logback.qos.ch/manual/index.html
+  - slf4j - generic API implemented by logback - https://www.slf4j.org/manual.html
+- second best
+  - log4j - deprecated by slf4j & logback - see https://www.slf4j.org/legacy.html
+- not recommended
+  - jul - java util logging - see https://www.slf4j.org/legacy.html
+  - jcl - Jakarta Commons Logging - see https://www.slf4j.org/legacy.html
 
 # Configuration files
+- use `hocon` - https://github.com/lightbend/config
 - http://javaeeconfig.blogspot.ro/2014/08/overview-of-existing-configuration.html
 
 # Working with time
