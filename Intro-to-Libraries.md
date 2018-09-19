@@ -1,9 +1,10 @@
 # Standard Java
-- nio - https://docs.oracle.com/javase/tutorial/essential/io
+- io (File) - 
+- nio (Path) - https://docs.oracle.com/javase/tutorial/essential/io
 - nio2 (starting with jdk7) - https://docs.oracle.com/javase/tutorial/essential/io/fileio.html
 - exceptions - https://docs.oracle.com/javase/tutorial/essential/exceptions
 - concurrency - https://docs.oracle.com/javase/tutorial/essential/concurrency
-- collections - https://docs.oracle.com/javase/tutorial/collections/interfaces
+- collections & streams - https://docs.oracle.com/javase/tutorial/collections/interfaces
 - lambda expressions (jdk8) - https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html
 - java OO - https://docs.oracle.com/javase/tutorial/java/javaOO
 - java language - https://docs.oracle.com/javase/tutorial/java
@@ -42,13 +43,8 @@
 - [[Intro to Tests]]
 
 # Others
-- logging
 - Dependency Injection: spring/guice
-- java8
-  - streams, collections
-  - io (File, ..)
-  - nio (Path, ..)
 - varv.io - java immutable collections
-- client app: command line interpretor
+- client app: command line interpretor - CLI
 - suggested by guava - https://github.com/google/guava/wiki/FriendsOfGuava
-- stadard java - https://docs.oracle.com/javase/tutorial/
+- standard java - https://docs.oracle.com/javase/tutorial/
