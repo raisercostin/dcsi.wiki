@@ -169,11 +169,15 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
     - chocolatey 
   - osx 
     - brew+cask 
-  - ubuntu 
-    - apt
+  - ubuntu
     - snap
+      - best, new, distro independent
+      - https://askubuntu.com/questions/618471/why-is-ubuntu-moving-to-snappy-packages
+    - apt
   - centos, redhat, oracle
     - yum
+## Deprecated
+- rpm
 
 # Virtualization
   - docker
