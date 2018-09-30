@@ -36,8 +36,9 @@
 # Working with time
 - `java3` - `java7`
   - use `joda-time` library: 
-- `>java8` => use java.time package
+- `>java8` => use java.time package (JSR310)
   - http://mattgreencroft.blogspot.ro/2014/12/java-8-time-choosing-right-object.html
+  - Joda Time author explains some design decisions in JSR-310 - https://blog.joda.org/2009/11/why-jsr-310-isn-joda-time_4941.html
 
 # Testing Libraries
 - [[Intro to Tests]]
