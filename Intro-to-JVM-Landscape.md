@@ -11,6 +11,9 @@ For a longer version go to wikipedia - https://en.wikipedia.org/wiki/Java_versio
 - `jdk10`
 - `jdk11` - Oracle asks for commercial license => you should switch to OpenJDK (not Oracle OpenJDK)
   - https://blog.joda.org/2018/09/do-not-fall-into-oracles-java-11-trap.html
+  - Oracle JDK11 - don't use it
+  - OpenJDK11 - GPL 2 with the Classpath Exception - https://jdk.java.net/11/ - can be used commercially $free
+  - others - https://blog.joda.org/2018/09/time-to-look-beyond-oracles-jdk.html
 
 
 
