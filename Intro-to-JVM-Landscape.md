@@ -28,6 +28,15 @@ For a longer version go to wikipedia - https://en.wikipedia.org/wiki/Java_versio
   - OpenJDK11 - GPL 2 with the Classpath Exception - https://jdk.java.net/11/ - can be used commercially $free
   - others - https://blog.joda.org/2018/09/time-to-look-beyond-oracles-jdk.html
 
+# Binaries
+- jre & jdk
+  - openjdk - https://jdk.java.net/ : Java SE openjdk7, openjdk8, openjdk9, openjdk10, openjdk11
+  - adoptopenjdk - https://adoptopenjdk.net/: adoptOpenJdk8, adoptOpenJdk9, adoptOpenJdk10, adoptOpenJdk11 (in progress at 2018-10-01)
+  - oracle - never download from oracle.com any jdk anymore (particularly starting with jdk11)
+- docker images
+  - openjdk - https://hub.docker.com/_/openjdk/
+  - adoptopenjdk - https://hub.docker.com/u/adoptopenjdk/
+
 # Implementations
 - cloud, containers & microservices comparison
   - http://royvanrijn.com/blog/2018/05/openj9-jvm-shootout/
