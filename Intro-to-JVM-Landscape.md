@@ -1,3 +1,16 @@
+# Advice
+- jdk1-jdk7 too old
+- xxxJdk8 - is LTS(long term support) but depends on vendor
+- OracleJdk8 - no security updates or commercial license
+- **AdoptOpenJdk8** - $free (libre and gratis) and LTS
+- xxxJdk9, xxxJdk10 - don't use it, no LTS deprecated by xxxJdk11
+- OracleJdk11 - don't use it, commercial license
+- **AdoptOpenJdk11** - $free (libre and gratis) and LTS
+- OpenJdk11 - $free (libre and gratis) and LTS
+
+## References
+- https://blog.joda.org/2018/08/java-is-still-available-at-zero-cost.html
+
 # Short Timeline
 For a longer version go to wikipedia - https://en.wikipedia.org/wiki/Java_version_history
 
