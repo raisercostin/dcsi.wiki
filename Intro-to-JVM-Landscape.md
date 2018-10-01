@@ -15,7 +15,9 @@ For a longer version go to wikipedia - https://en.wikipedia.org/wiki/Java_versio
   - OpenJDK11 - GPL 2 with the Classpath Exception - https://jdk.java.net/11/ - can be used commercially $free
   - others - https://blog.joda.org/2018/09/time-to-look-beyond-oracles-jdk.html
 
-
+# Implementations
+- cloud, containers & microservices comparison
+  - http://royvanrijn.com/blog/2018/05/openj9-jvm-shootout/
 
 # Resources
 - https://zeroturnaround.com/rebellabs/developer-productivity-report-2017-why-do-you-use-java-tools-you-use/
