@@ -40,6 +40,11 @@ For a longer version go to wikipedia - https://en.wikipedia.org/wiki/Java_versio
 # Implementations
 - cloud, containers & microservices comparison
   - http://royvanrijn.com/blog/2018/05/openj9-jvm-shootout/
+- jdk8
+  - jetbrains builds (used in intelij)
+    - https://github.com/JetBrains/jdk8u
+    - https://bintray.com/jetbrains/intellij-jdk/openjdk8-windows-x64#files/
+    - https://intellij-support.jetbrains.com/hc/en-us/community/posts/205991644-Using-JetBrains-64-bit-Runtime-as-JRE-JDK-on-Windows
 
 # Resources
 - https://zeroturnaround.com/rebellabs/developer-productivity-report-2017-why-do-you-use-java-tools-you-use/
