@@ -9,6 +9,7 @@
   - project defined in `package.json`
   - build with `npm install`
   - delegate to other scripts `npm run`
+- yarn (npm alternative better in 2016, worse in 2018 than npm) - https://iamturns.com/yarn-vs-npm-2018/
 - grunt
 - bower - A package manager for the web
   - install `npm install -g bower`
