@@ -92,7 +92,7 @@
       * [[Intro to Java Script]]
       * [[Intro to Ruby]]
       * [[Intro to Python]]
-      * [[Intro to Node]]
+      * [[Intro to Node]] javascript, npm, yarn
     * [[Intro to Docker]]
     * [[Intro to WebDevelopment]] - tcp, http
     * [[Data Structures]]
