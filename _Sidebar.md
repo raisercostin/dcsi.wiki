@@ -97,6 +97,7 @@
     * [[Intro to WebDevelopment]] - tcp, http
     * [[Data Structures]]
       * [[Intro to XML]]
+      * [[Intro to REST]]
     * [[Intro to Virtualization]]
     * Admin section
       * [[Intro to Wiki Over Git]]
