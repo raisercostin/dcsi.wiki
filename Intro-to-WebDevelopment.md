@@ -11,6 +11,11 @@
     - http rfc - https://www.w3.org/Protocols/rfc2616/rfc2616.html
   - html & browsers
     - https://developers.google.com/web/fundamentals/
+- web tools
+  - https://search.google.com
+  - https://www.google.com/webmasters/tools
+  - http://hotjar.com
+  - https://analytics.google.com/
 
 # Technology selection
 - styling
