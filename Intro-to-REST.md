@@ -7,7 +7,7 @@ See more about API and ABI here: https://stackoverflow.com/questions/2171177/wha
 - [SoapUI](www.soapui.org)
 - swagger
 - JSON path evaluator online
-  - http://jsonpath.com/?
+  - http://jsonpath.com/
 
 ## API discovery
 - [SoapUI](www.soapui.org)
