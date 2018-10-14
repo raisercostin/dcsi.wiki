@@ -111,22 +111,27 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
     - SourceTree - GUI for git, for windows too - https://www.sourcetreeapp.com/
     - GitKraken - GUI for git, for Windows and Linux too - https://www.gitkraken.com/
 
-# Text Editors 
-  - sublime text - https://www.sublimetext.com/
-  - windows
-    - notepad++ https://notepad-plus-plus.org/download/
-  - linux
-    - micro
-      - https://github.com/zyedidia/micro (sources project)
+# Text Editors
+- atom - https://atom.io/
+  - open source, cross-platform, hackable, Ctrl+Shift+P - Command Palette
+  - https://flight-manual.atom.io/getting-started/sections/atom-basics/
+  - deprecated
+    - sublime text - https://www.sublimetext.com/ , closed source, paid
+- windows
+  - notepad++ https://notepad-plus-plus.org/download/
+- linux
+  - micro
+    - install with
+      ```
+      snap install micro --classic
+      #sudo update-alternatives --install /usr/bin/editor editor /usr/bin/micro 10
+      #sudo update-alternatives --config editor
+      ```
+    - https://github.com/zyedidia/micro (sources project)
       - https://micro-editor.github.io/
-      - install with
-        ```
-        snap install micro --classic
-
-        #sudo update-alternatives --install /usr/bin/editor editor /usr/bin/micro 10
-        #sudo update-alternatives --config editor
-        ```
-    - alternatives: vi, emacs, mcedit, nano, pico, joe
+    - deprecated alternatives
+      - vi - to exit press `ESC` then `:q!` then `Enter`
+      - emacs, mcedit, nano, pico, joe
 
 # Shell
   - windows 
