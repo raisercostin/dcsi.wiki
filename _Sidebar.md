@@ -107,6 +107,7 @@
     * [[Intro to Types]]
     * [[Intro to Layers]] - frontend,ui,ux
     * [[Intro to Culture]] - teams, psychology, principles, behaviour
+    * [[Intro to 41]] - aboriginal linux, google whitepapers
   * [[Resources]]
   * Ships
     * [[Ship 1]] - 2017-May
