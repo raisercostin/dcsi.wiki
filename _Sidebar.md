@@ -72,6 +72,7 @@
     * [[Intro to DevMachine]]
     * [[Intro to Agile]]
     * [[Intro to Shell]]
+      * [[Intro to *sh]] linux, bash, ash, csh, zsh, ksh
     * [[Intro to Git]]
     * [[Intro to Maven]]
     * [[Intro to Wiki]]
