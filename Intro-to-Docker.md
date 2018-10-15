@@ -14,6 +14,14 @@ See https://medium.com/the-code-review/docker-run-vs-exec-deep-dive-into-their-d
 docker run --name test2 --rm -it <image-id> sh
 ```
 
+## Run from a temp container
+See https://medium.com/the-code-review/docker-run-vs-exec-deep-dive-into-their-differences-19a1041735a3
+```
+docker run --name test2 -it <image-id> sh
+docker start test2
+docker exec -it test2 sh
+```
+
 ### DoNot
 - install your registry: a heavy process for just one image export/import
 
