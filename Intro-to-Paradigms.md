@@ -4,6 +4,7 @@ The main stream paradigm changed as we learned new ways of doing old stuff.
 - Procedural
 - Object Oriented - see more about [[Intro to Software Design]]
   - Elegant Objects - http://www.elegantobjects.org/
+  - Cons of Object Oriented - https://medium.com/@cscalfani/goodbye-object-oriented-programming-a59cda4c0e53
 - Functional
 
 # Resources
