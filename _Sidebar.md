@@ -63,7 +63,7 @@
     * [[Smells]]
       * [[Global State]]
   * [[Intros]]
-    * [[Intro to Paradigms]]
+    * [[Intro to Paradigms]] Object Oriented, Functional, Procedural
     * [[Intro to Logic]]
     * [[Intro to Software Architecture]]
     * [[Intro to Software Design]]
