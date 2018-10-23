@@ -69,14 +69,25 @@
     * [[Intro to Software Design]]
     * [[Intro to Graphical Design]]
     * [[Intro to Performance]]
-    * [[Intro to DevMachine]]
     * [[Intro to Agile]]
     * [[Intro to Shell]]
       * [[Intro to *sh]] linux, bash, ash, csh, zsh, ksh
-    * [[Intro to Git]]
-    * [[Intro to Maven]]
     * [[Intro to Wiki]]
-    * [[Intro to Hosting]] Deploy
+    * [[Intro to Building]]
+      * [[Intro to DevMachine]]
+      * [[Intro to Git]]
+      * [[Intro to Maven]]
+      * [[Intro to Docker]]
+      * [[Intro to Hosting]] Deploy
+      * Language Environments
+        * [[Intro to Java]]
+        * [[Intro to JVM Landscape]]
+        * [[Intro to Scala]]
+        * [[Intro to Kotlin]]
+        * [[Intro to Java Script]]
+        * [[Intro to Ruby]]
+        * [[Intro to Python]]
+        * [[Intro to Node]] javascript, npm, yarn
     * Phases
       * [[Intro to Coding]]
       * [[Intro to Tests]]
@@ -85,16 +96,6 @@
     * [[Intro to Functional]]
     * [[Intro to OFM]]
     * [[Intro to Databases]]
-    * Language Environments
-      * [[Intro to Java]]
-      * [[Intro to JVM Landscape]]
-      * [[Intro to Scala]]
-      * [[Intro to Kotlin]]
-      * [[Intro to Java Script]]
-      * [[Intro to Ruby]]
-      * [[Intro to Python]]
-      * [[Intro to Node]] javascript, npm, yarn
-    * [[Intro to Docker]]
     * [[Intro to WebDevelopment]] - tcp, http
     * [[Data Structures]]
       * [[Intro to XML]]
