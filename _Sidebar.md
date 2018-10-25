@@ -12,6 +12,7 @@
     * [[Concepts as Tools|Tools#concepts]]
     * Special
       * [[fiddler]] kotlin,javascript,scala
+      * [[translator]] scala->kotlin, java->kotlin
   * Guides
     * [[Asking for Help]]
     * Aspects
