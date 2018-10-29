@@ -11,10 +11,6 @@ The patterns regarding software development projects related to building and dep
 ## Build Tool
 
 ### maven
-#### utilities
-- Tag the current version in scm(git)
-  `mvn scm:tag -Dtag=sample-v1.0`
-#### sample files
 `pom.xml`
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -60,115 +56,48 @@ resolvers += "sonatype-snapshoit" at "https://oss.sonatype.org/content/repositor
 `build.xml`
 
 ## SCM (SourceControlManager) Tool
-This tool needs to be configured to keep the history of the files.
 
 ### git
-#### `.gitignore`
-```
-target\
-```
+- `.gitignore`
+  ```
+  target\
+  ```
 
-#### maven's `pom.xml`
-```
-<project>
-...
-    <scm>
-	    <connection>scm:git:${git.url}.git</connection>
-        <developerConnection>scm:git:${git.url}.git</developerConnection>
-    	<url>${git.url}</url>
-    	<tag>${project.artifactId}-${project.version}</tag>
-    </scm>
-...
-	<properties>
-		<git.userOrGroup>revomatico/all</git.userOrGroup>
-		<git.repo>${project.artifactId}</git.repo>
-		<git.host>TBD-HOST</git.host>
-		<git.url>https://${git.host}/${git.userOrGroup}/${git.repo}</git.url>
-	</properties>
-...
-</project>
-```
+- `pom.xml`
+  ```
+    <project>
+    ...
+       <scm>
+    	    <connection>scm:git:${github.url}.git</connection>
+            <developerConnection>scm:git:${github.url}.git</developerConnection>
+        	<url>${github.url}</url>
+        	<tag>${project.artifactId}-${project.version}</tag>
+        </scm>
+    ...
+    	<properties>
+    		<createChecksum>false</createChecksum>
+    		<github.user>raisercostin</github.user>
+    		<github.repo>${project.artifactId}</github.repo>
+    		<github.url>https://github.com/${github.user}/${github.repo}</github.url>
+    	</properties>	
+    ...
+    </project>
+  ```
+  
 ### svn (deprecated)
 ### csv (deprecated)
 
 ## SCM (SourceControlManager) Provider
 
-### github - public/private
-```
-<project>
-...
-	<properties>
-		<git.userOrGroup>raisercostin</git.userOrGroup>
-		<git.host>github.com</git.host>
-	</properties>
-...
-</project>
-```
-### gitlab - public/private
-```
-<project>
-...
-	<properties>
-		<git.userOrGroup>raisercostin</git.userOrGroup>
-		<git.host>gitlab.com</git.host>
-	</properties>
-...
-</project>
-```
-### bitbucket - public/private
-```
-<project>
-...
-	<properties>
-		<git.userOrGroup>raisercostin</git.userOrGroup>
-		<git.host>bitbucket.org</git.host>
-	</properties>
-...
-</project>
-```
+### github - public
+### github - private
+### gitlab - public
+### gitlab - private
+### bitbucket - public
+### bitbucket - private
 ### local file - private
 ### local dropbox - private
-## Binary Distribution
-### bintray
-```
-<properties>
-    <dist.url>https://api.bintray.com/maven/${bintray.user}/${bintray.repo}/${bintray.package}</dist.url>
-    <dist.release.url>${dist.url}/releases/</dist.release.url>
-    <dist.snapshot.url>${dist.url}/snapshots/</dist.snapshot.url>
-    <dist.site.url>${dist.url}/sites/${project.groupId}-${project.artifactId}-${project.version}</dist.site.url>
-</properties>
-```
-### svn over webdav
-```
-<properties>
-    <dist.url>dav:http://raisercostin2.synology.me:15005/repos/maven2</dist.url>
-    <dist.release.url>${dist.url}/releases/</dist.release.url>
-    <dist.snapshot.url>${dist.url}/snapshots/</dist.snapshot.url>
-    <dist.site.url>${dist.url}/sites/${project.groupId}-${project.artifactId}-${project.version}</dist.site.url>
-</properties>
-```
-### maven & private webdav in svn
-```
-<project>
-    ...
-    <distributionManagement>
-        <repository>
-            <id>${org}-private-maven-releases</id>
-            <url>${dist.release.url}</url>
-        </repository>
-        <snapshotRepository>
-            <id>${org}-private-maven2-snapshots</id>
-            <url>${dist.snapshot.url}</url>
-            <uniqueVersion>false</uniqueVersion>
-        </snapshotRepository>
-        <site>
-            <id>${org}-private-maven2-sites</id>
-            <url>${dist.site.url}</url>
-        </site>
-    </distributionManagement>
-    ...
-</project>
-```
+
 ## CI Tool
 ### gocd
 ### jenkins
@@ -206,7 +135,3 @@ branches:
 ### hub.docker.com - private
 ### internal private registry
 ### local registry
-
-# Samples
-- maven, git, bitbucket, binary dist via webdav over svn
-  - https://bitbucket.org/raisercostin/parsing/src/master/pom.xml
