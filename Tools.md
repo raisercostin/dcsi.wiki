@@ -171,6 +171,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
 
 # Package manager 
   - windows 
+    - scoop - https://scoop.sh/
     - chocolatey 
   - osx 
     - brew+cask 
