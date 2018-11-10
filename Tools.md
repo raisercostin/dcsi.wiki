@@ -107,6 +107,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
   - windows
     - git-2.13.0 - https://github.com/git-for-windows/git/releases/download/v2.13.0.windows.1/Git-2.13.0-64-bit.exe
     - tortoisegit-2.4.0.2 - https://download.tortoisegit.org/tgit/2.4.0.0/TortoiseGit-2.4.0.2-64bit.msi
+    - sudo - https://helpdeskgeek.com/free-tools-review/5-windows-alternatives-linux-sudo-command/
   - osx
     - SourceTree - GUI for git, for windows too - https://www.sourcetreeapp.com/
     - GitKraken - GUI for git, for Windows and Linux too - https://www.gitkraken.com/
