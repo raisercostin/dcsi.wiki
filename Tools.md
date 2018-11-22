@@ -88,7 +88,8 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
   - intellij
     - plugins
        - KeyPromoterX - (MouseFeed for intelij) - suggest keys to learn for mouse actions (helps becoming productive by using only keyboard) - https://github.com/halirutan/IntelliJ-Key-Promoter-X
-      
+  - vscode
+    - KeyPromoter equivalent - not yet - https://github.com/Microsoft/vscode/issues/26729
 # Build 
   - [[Intro to Maven]] - maven-3.5.0
   - plugins
