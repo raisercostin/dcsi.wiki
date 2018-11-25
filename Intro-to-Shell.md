@@ -3,6 +3,22 @@
 - linux: (bash, zsh) + toybox
 - osx: 
 
+## Scripting languages - general os operations
+- original
+  - cmd - old DOS commands
+  - zsh - advanced and modern shell in linux
+  - bash - ubiquitous shell in linux 
+  - powershell - advanced, modern, objectual but microsoft-lockin for windows
+- general dynamic interpreted languages
+  - perl - cross platform
+  - python - cross platform
+  - ruby - cross platform
+  - grovy - cross platform, on JVM
+- new, experimental
+  - kotlin
+    - https://github.com/Kotlin/KEEP/blob/scripting/proposals/scripting-support.md
+  - scala
+
 # Console Apps
 - windows: cmder
 - linux: term
