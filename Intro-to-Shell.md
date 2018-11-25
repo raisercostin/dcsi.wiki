@@ -1,10 +1,20 @@
-- configure environment
-  - asdf
-     - https://github.com/asdf-vm/asdf
-     - https://danielstrunk.me/blog/2016/11/25/asdf-version-manager/
+# Shell Scripting
+- windows: (cmd, powershell, win10 bash) + toybox + cmder
+- linux: (bash, zsh) + toybox
+- osx: 
 
+# Console Apps
+- windows: cmder
+- linux: term
+- osx: iTerm2
+
+# Command Line Standard Executables
+- Toybox - http://www.landley.net/toybox/
+  - Toybox combines many common Linux command line utilities together into a single BSD-licensed executable. It's simple, small, fast, and reasonably standards-compliant (POSIX-2008 and LSB 4.1).
+  - https://en.wikipedia.org/wiki/Toybox
+  - like toybox but GNU - https://en.wikipedia.org/wiki/BusyBox
+- useful linux commands - https://searchdatacenter.techtarget.com/tutorial/77-Linux-commands-and-utilities-youll-actually-use
 - http://mywiki.wooledge.org/BashPitfalls
-- see [[Config Java Tools]]
 
 # Environment concepts
 
@@ -25,3 +35,10 @@ example
 	- linux/osx `export PATH=$JAVA_HOME/bin:$PATH`
 - Variables changes DO NOT propagate for running programs, so they should be restarted. This is by design.
 - [![](http://zdnet4.cbsistatic.com/hub/i/2016/06/02/d3123d7a-c428-457c-bbc3-b56701c5c990/edit-system-path.jpg)](http://www.zdnet.com/article/windows-10-tip-point-and-click-to-edit-the-system-path-variable/)
+
+# Others
+- configure environment
+  - asdf
+     - https://github.com/asdf-vm/asdf
+     - https://danielstrunk.me/blog/2016/asdf-version-manager/
+- see [[Config Java Tools]]
