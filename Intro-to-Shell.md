@@ -17,6 +17,7 @@
 - new, experimental
   - kotlin
     - https://github.com/Kotlin/KEEP/blob/scripting/proposals/scripting-support.md
+    - https://kotlinlang.org/docs/tutorials/command-line.html
   - scala
 
 # Console Apps
