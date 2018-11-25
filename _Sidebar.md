@@ -52,8 +52,7 @@
     * [[Intro to Graphical Design]]
     * [[Intro to Performance]]
     * [[Intro to Agile]]
-    * [[Intro to Shell]]
-      * [[Intro to *sh]] linux, bash, ash, csh, zsh, ksh
+    * [[Intro to Shell]] execution, environment, registry, powershell, cmd, cmder, linux, bash, ash, csh, zsh, ksh
     * [[Intro to Wiki]]
     * [[Intro to Building]]
       * [[Intro to DevMachine]]
