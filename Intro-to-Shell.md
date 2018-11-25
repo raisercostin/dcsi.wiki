@@ -7,6 +7,8 @@
 - original
   - cmd - old DOS commands
   - zsh - advanced and modern shell in linux
+    - https://www.howtogeek.com/258518/how-to-use-zsh-or-another-shell-in-windows-10/
+    - https://www.howtogeek.com/362409/what-is-zsh-and-why-should-you-use-it-instead-of-bash/
   - bash - ubiquitous shell in linux 
   - powershell - advanced, modern, objectual but microsoft-lockin for windows
 - general dynamic interpreted languages
