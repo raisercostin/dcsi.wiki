@@ -8,6 +8,10 @@
 - linux: term
 - osx: iTerm2
 
+# Useful commands & utilities
+- `pushd` and `popd` - push in a stack current directory and then change it, pop from stack current directory
+- 
+
 # Command Line Standard Executables
 - Toybox - http://www.landley.net/toybox/
   - Toybox combines many common Linux command line utilities together into a single BSD-licensed executable. It's simple, small, fast, and reasonably standards-compliant (POSIX-2008 and LSB 4.1).
