@@ -185,7 +185,10 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
     - scoop
       - https://scoop.sh/ 
       - https://github.com/lukesampson/scoop/wiki
-      - buckets - https://github.com/topics/scoop-bucket
+      - buckets
+        - https://github.com/topics/scoop-bucket
+        - https://github.com/topics/scoop-apps
+        - https://github.com/topics/scoop
       - https://spin.atomicobject.com/2017/12/20/windows-command-line-installer/
     - chocolatey 
   - osx 
