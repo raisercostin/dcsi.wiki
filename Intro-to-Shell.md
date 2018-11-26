@@ -27,6 +27,12 @@
 - linux: term
 - osx: iTerm2
 
+# Linux on Windows
+- msys2
+  - https://github.com/klane/dotfiles/blob/master/install.ps1
+  - http://www.msys2.org/
+- cygwin
+
 # Useful commands & utilities
 - `pushd` and `popd` - push in a stack current directory and then change it, pop from stack current directory
 - 
