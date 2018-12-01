@@ -160,10 +160,14 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
   - windows 
     - mobaxterm - http://mobaxterm.mobatek.net/
       - ssh 
+    - kitty - A fork of putty with session saved in files - http://www.9bis.net/kitty/
     - puttytray - https://puttytray.goeswhere.com/
-      - ssh 
+      - ssh
+      - [discontinued from 2016](https://github.com/FauxFaux/PuTTYTray/issues/278)
     - winscp
       - file transfer (covered by Total Commander as well)
+    - putty - ssh from windows
+      - drawback: saves sessions to registry
   - linux
     - ssh
 
