@@ -39,6 +39,7 @@
 # Linux on Windows
 ## summary
 - See https://stackoverflow.com/posts/53572628/revisions
+- If not sure what is your shell try: `echo $0`
 
 ## systems
 - **minGW** - MinGW (Minimalist GNU for Windows), formerly mingw32, is a free and open source software development environment to create Microsoft Windows applications. The development of the original MinGW project was halted in 2013, but an alternative called MinGW-w64 has been created by a different author to include several new APIs and provide 64-bit support.
