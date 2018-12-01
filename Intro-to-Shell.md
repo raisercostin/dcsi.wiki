@@ -37,7 +37,11 @@
 - osx: iTerm2
 
 # Linux on Windows
-- minGW - MinGW (Minimalist GNU for Windows), formerly mingw32, is a free and open source software development environment to create Microsoft Windows applications. The development of the original MinGW project was halted in 2013, but an alternative called MinGW-w64 has been created by a different author to include several new APIs and provide 64-bit support.
+## summary
+
+
+## systems
+- **minGW** - MinGW (Minimalist GNU for Windows), formerly mingw32, is a free and open source software development environment to create Microsoft Windows applications. The development of the original MinGW project was halted in 2013, but an alternative called MinGW-w64 has been created by a different author to include several new APIs and provide 64-bit support.
   - https://en.wikipedia.org/wiki/MinGW
   - install: `scoop install cmder`
     - comes with `cmder` -> `vendor/git-for-windows` -> `bash`
@@ -45,7 +49,7 @@
     - can run `sdkman` - https://sdkman.io/install
     - can run bash scripts
     - no package manager?
-- msys - MSYS is a collection of GNU utilities such as bash, make, gawk and grep to allow building of applications and programs which depend on traditionally UNIX tools to be present. It is intended to supplement MinGW and the deficiencies of the cmd shell. A common misunderstanding is MSYS is "UNIX on Windows", MSYS by itself does not contain a compiler or a C library, therefore does not give the ability to magically port UNIX programs over to Windows nor does it provide any UNIX specific functionality like case-sensitive filenames. Users looking for such functionality should look to Cygwin or Microsoft's Interix instead.
+- **msys** - MSYS is a collection of GNU utilities such as bash, make, gawk and grep to allow building of applications and programs which depend on traditionally UNIX tools to be present. It is intended to supplement MinGW and the deficiencies of the cmd shell. A common misunderstanding is MSYS is "UNIX on Windows", MSYS by itself does not contain a compiler or a C library, therefore does not give the ability to magically port UNIX programs over to Windows nor does it provide any UNIX specific functionality like case-sensitive filenames. Users looking for such functionality should look to Cygwin or Microsoft's Interix instead.
   - http://www.mingw.org/wiki/MSYS
 - msys2
   - install: `scoop install msys2`
@@ -54,16 +58,19 @@
   - based on minGW and modern cygwin
   - uses `pacman` as package manager
     - `pacman -S mc`
-- gow - Gow (Gnu On Windows) is the lightweight alternative to Cygwin. It uses a convenient Windows installer that installs about 130 extremely useful open source UNIX applications compiled as native win32 binaries. It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.
+- **gow** - Gow (Gnu On Windows) is the lightweight alternative to Cygwin. It uses a convenient Windows installer that installs about 130 extremely useful open source UNIX applications compiled as native win32 binaries. It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.
   - install: `scoop install gow`
   - https://github.com/bmatzelle/gow
   - executables list - https://github.com/bmatzelle/gow/wiki/executables_list
-- msysgit
-- git-for-windows - Git for Windows focuses on offering a lightweight, native set of tools that bring the full feature set of the Git SCM to Windows while providing appropriate user interfaces for experienced Git users and novices alike. Git for Windows provides a BASH emulation used to run Git from the command line. *NIX users should feel right at home, as the BASH emulation behaves just like the "git" command in LINUX and UNIX environments.
+- **msysgit**
+- **git-for-windows** - Git for Windows focuses on offering a lightweight, native set of tools that bring the full feature set of the Git SCM to Windows while providing appropriate user interfaces for experienced Git users and novices alike. Git for Windows provides a BASH emulation used to run Git from the command line. *NIX users should feel right at home, as the BASH emulation behaves just like the "git" command in LINUX and UNIX environments.
   - official: https://github.com/git-for-windows/git/
-- cygwin
-- compare
+- **cygwin**
+
+## compare
   - https://stackoverflow.com/questions/25019057/how-are-msys-msys2-and-msysgit-related-to-each-other
+  - https://stackoverflow.com/questions/40262434/what-are-the-differences-between-msys-git-and-git-for-windows-mingw-w64-x86-64-g
+  - https://github.com/msys2/msys2/wiki/How-does-MSYS2-differ-from-Cygwin
 # Useful commands & utilities
 - `pushd` and `popd` - push in a stack current directory and then change it, pop from stack current directory
 - list: http://www.pixelbeat.org/cmdline.html
