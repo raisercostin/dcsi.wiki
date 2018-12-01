@@ -37,7 +37,7 @@
 - osx: iTerm2
 
 # Linux on Windows
-- minGW
+- minGW - MinGW (Minimalist GNU for Windows), formerly mingw32, is a free and open source software development environment to create Microsoft Windows applications. The development of the original MinGW project was halted in 2013, but an alternative called MinGW-w64 has been created by a different author to include several new APIs and provide 64-bit support.
   - https://en.wikipedia.org/wiki/MinGW
   - install: `scoop install cmder`
     - comes with `cmder` -> `vendor/git-for-windows` -> `bash`
@@ -58,8 +58,12 @@
   - install: `scoop install gow`
   - https://github.com/bmatzelle/gow
   - executables list - https://github.com/bmatzelle/gow/wiki/executables_list
+- msysgit
+- git-for-windows - Git for Windows focuses on offering a lightweight, native set of tools that bring the full feature set of the Git SCM to Windows while providing appropriate user interfaces for experienced Git users and novices alike. Git for Windows provides a BASH emulation used to run Git from the command line. *NIX users should feel right at home, as the BASH emulation behaves just like the "git" command in LINUX and UNIX environments.
+  - official: https://github.com/git-for-windows/git/
 - cygwin
-
+- compare
+  - https://stackoverflow.com/questions/25019057/how-are-msys-msys2-and-msysgit-related-to-each-other
 # Useful commands & utilities
 - `pushd` and `popd` - push in a stack current directory and then change it, pop from stack current directory
 - list: http://www.pixelbeat.org/cmdline.html
