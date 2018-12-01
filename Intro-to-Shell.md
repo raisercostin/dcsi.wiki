@@ -18,7 +18,9 @@
   - grovy - cross platform, on JVM
 - new, experimental
   - kotlin
-    - https://github.com/Kotlin/KEEP/blob/scripting/proposals/scripting-support.md
+    - `kscript` - best for now 2018-12-01 - https://github.com/holgerbrandl/kscript
+    - https://discuss.kotlinlang.org/t/executing-kotlin-scripts-in-command-shell/1926/3
+    - `Kotlin version 1.3.10-release-253 (JRE 1.8.0_192-b12)` still not supporting - https://github.com/Kotlin/KEEP/blob/scripting/proposals/scripting-support.md
     - https://kotlinlang.org/docs/tutorials/command-line.html
   - scala
 
