@@ -45,6 +45,8 @@
     - can run `sdkman` - https://sdkman.io/install
     - can run bash scripts
     - no package manager?
+- msys - MSYS is a collection of GNU utilities such as bash, make, gawk and grep to allow building of applications and programs which depend on traditionally UNIX tools to be present. It is intended to supplement MinGW and the deficiencies of the cmd shell. A common misunderstanding is MSYS is "UNIX on Windows", MSYS by itself does not contain a compiler or a C library, therefore does not give the ability to magically port UNIX programs over to Windows nor does it provide any UNIX specific functionality like case-sensitive filenames. Users looking for such functionality should look to Cygwin or Microsoft's Interix instead.
+  - http://www.mingw.org/wiki/MSYS
 - msys2
   - install: `scoop install msys2`
   - https://github.com/klane/dotfiles/blob/master/install.ps1
