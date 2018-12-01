@@ -20,6 +20,13 @@
   - kotlin
     - `kscript` - best for now 2018-12-01 - https://github.com/holgerbrandl/kscript
     - https://discuss.kotlinlang.org/t/executing-kotlin-scripts-in-command-shell/1926/3
+      `sample.kts` to be executed with `kotlinc -script sample.kts ..`
+      ```
+      #!/usr/bin/env kotlinc -script
+      import java.io.File
+      val folders: Array<out File> = File(args[0]).listFiles { file -> file.isDirectory }!!
+      folders.forEach { folder -> println(folder) }
+      ```
     - `Kotlin version 1.3.10-release-253 (JRE 1.8.0_192-b12)` still not supporting - https://github.com/Kotlin/KEEP/blob/scripting/proposals/scripting-support.md
     - https://kotlinlang.org/docs/tutorials/command-line.html
   - scala
