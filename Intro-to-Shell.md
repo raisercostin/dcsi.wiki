@@ -37,9 +37,21 @@
 - osx: iTerm2
 
 # Linux on Windows
+- minGW
+  - https://en.wikipedia.org/wiki/MinGW
+  - install: `scoop install cmder`
+    - comes with `cmder` -> `vendor/git-for-windows` -> `bash`
+  - much better and shorter than cygwin
+    - can run `sdkman` - https://sdkman.io/install
+    - can run bash scripts
+    - no package manager?
 - msys2
+  - install: `scoop install msys2`
   - https://github.com/klane/dotfiles/blob/master/install.ps1
   - http://www.msys2.org/
+  - based on minGW and modern cygwin
+  - uses `pacman` as package manager
+    - `pacman -S mc`
 - cygwin
 
 # Useful commands & utilities
