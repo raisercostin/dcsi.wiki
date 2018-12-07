@@ -1,5 +1,19 @@
 # Summary
 
+Docker is a software that combines tools, standards and conventions to be able to
+- contain software
+- use container in different environments: cloud, bare metal server, vms
+
+The software is abstracted as:
+- executable
+- ports
+- storage
+- environment variables
+![](https://container.training/images/shipping-matrix-solved.png)
+
+It's the same as the Intermodal shipping containers
+![](https://container.training/images/shipping-industry-solution.png)
+
 # Docker Usage Patterns
 
 ## Import/Export Container
