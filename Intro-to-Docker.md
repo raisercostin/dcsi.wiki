@@ -1,5 +1,11 @@
 # Summary
+## The Deployment Problem
+![](https://container.training/images/shipping-software-problem.png)
 
+## The solution for Shipping Containers
+![](https://container.training/images/shipping-industry-solution.png)
+
+## The solution for Software Deployment
 Docker is a software that combines tools, standards and conventions to be able to
 - contain software
 - use container in different environments: cloud, bare metal server, vms
@@ -9,10 +15,8 @@ The software is abstracted as:
 - ports
 - storage
 - environment variables
-![](https://container.training/images/shipping-matrix-solved.png)
 
-It's the same as the Intermodal shipping containers
-![](https://container.training/images/shipping-industry-solution.png)
+![](https://container.training/images/shipping-matrix-solved.png)
 
 # Docker Usage Patterns
 
