@@ -1,0 +1,2 @@
+- Notions: binary search, `git bisect`
+- The process is described tangentially here: http://raisercostin.org/2014/03/11/health-debugging-engineer-style
