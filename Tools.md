@@ -88,7 +88,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
       - https://www.eclipse.org/eclipse/news/4.6/
       - Tips And Tricks
 - intellij
-  - Command Palette - `Ctrl+Shift+P`
+  - Command Palette - `Ctrl+Shift+A` or `2 x Shift`
   - plugins
      - KeyPromoterX - (MouseFeed for intelij) - suggest keys to learn for mouse actions (helps becoming productive by using only keyboard) - https://github.com/halirutan/IntelliJ-Key-Promoter-X
 - vscode
