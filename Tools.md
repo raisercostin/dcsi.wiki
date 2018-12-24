@@ -84,9 +84,11 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
          - https://ecd-plugin.github.io/ecd/
          - old: https://www.eclipse.org/community/eclipse_newsletter/2017/february/article8.php
             - why was removed (contained a backdoor): https://0x10f8.wordpress.com/2017/08/07/reverse-engineering-an-eclipse-plugin
+         - https://github.com/dakaraphi/eclipse-plugin-commander
     - docs
       - https://www.eclipse.org/eclipse/news/4.6/
       - Tips And Tricks
+  - Command Palette -  (after install eclipse-plugin-commander and [configure](https://github.com/dakaraphi/eclipse-plugin-commander#recommended-setup) recommended as `Shift+Enter`)
 - intellij
   - Command Palette - `Ctrl+Shift+A` or `2 x Shift`
   - plugins
