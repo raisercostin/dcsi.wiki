@@ -70,7 +70,9 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
 
 ---
 # IDE 
-  - eclipse jee neon 4.6
+- important notions
+  - Command Palette - The command palette is an interactive list whose purpose is to execute commands. The command palette is fed entries by means of .sublime-commands files.
+- eclipse jee neon 4.6
     - plugins
        - MouseFeed - (keypromoter for eclipse) - suggest keys to learn for mouse actions
        - csveditor - https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/
@@ -85,11 +87,16 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
     - docs
       - https://www.eclipse.org/eclipse/news/4.6/
       - Tips And Tricks
-  - intellij
-    - plugins
-       - KeyPromoterX - (MouseFeed for intelij) - suggest keys to learn for mouse actions (helps becoming productive by using only keyboard) - https://github.com/halirutan/IntelliJ-Key-Promoter-X
-  - vscode
-    - KeyPromoter equivalent - not yet - https://github.com/Microsoft/vscode/issues/26729
+- intellij
+  - Command Palette - `Ctrl+Shift+P`
+  - plugins
+     - KeyPromoterX - (MouseFeed for intelij) - suggest keys to learn for mouse actions (helps becoming productive by using only keyboard) - https://github.com/halirutan/IntelliJ-Key-Promoter-X
+- vscode
+  - KeyPromoter equivalent - not yet - https://github.com/Microsoft/vscode/issues/26729
+  - Command Palette - `Ctrl+Shift+P`
+  - basics - https://code.visualstudio.com/docs/getstarted/userinterface
+- atom.io
+  - Command Palette - `Ctrl+Shift+P`
 # Build 
   - [[Intro to Maven]] - maven-3.5.0
   - plugins
