@@ -1,3 +1,5 @@
+- Use private final fields injected via constructor - https://www.petrikainulainen.net/software-development/design/why-i-changed-my-mind-about-field-injection/
+
 # Tools
 - see [[UML tools|Intro to UML#UML tools]]
 
