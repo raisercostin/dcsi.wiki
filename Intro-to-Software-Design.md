@@ -14,6 +14,13 @@
 - all fields by default private and final
 - no circular dependencies
 - attention to Runnable that can throw exceptions
+- springframework5
+  - annotations
+    - classes `@Component` or derived
+    - constructor `@Autowired`
+    - primitive constructor arguments: `@Value("${restfs.fs.gitfs.path}") `
+    - constructor optional: `@ConstructorProperties({"beanForParameter1","beanForParameter2"})`
+  - fields: `private final`
 
 # Tools
 - see [[UML tools|Intro to UML#UML tools]]
