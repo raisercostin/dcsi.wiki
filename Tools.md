@@ -203,6 +203,11 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
         - https://github.com/topics/scoop-apps
         - https://github.com/topics/scoop
       - https://spin.atomicobject.com/2017/12/20/windows-command-line-installer/
+      - install
+        - windows 7
+          - prereq
+            - Windows Management Framework 5.1 - https://www.microsoft.com/en-us/download/details.aspx?id=54616
+            - 
     - chocolatey 
   - osx 
     - brew+cask 
