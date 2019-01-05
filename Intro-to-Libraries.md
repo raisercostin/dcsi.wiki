@@ -1,4 +1,6 @@
-# Standard Java
+# Intro to Libraries
+
+## Standard Java
 - io (File) - 
 - nio (Path) - https://docs.oracle.com/javase/tutorial/essential/io
 - nio2 (starting with jdk7) - https://docs.oracle.com/javase/tutorial/essential/io/fileio.html
@@ -8,8 +10,19 @@
 - lambda expressions (jdk8) - https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html
 - java OO - https://docs.oracle.com/javase/tutorial/java/javaOO
 - java language - https://docs.oracle.com/javase/tutorial/java
+- springframework
 
-# Commons
+## Reactive Streams
+There are multiple reactive-stream implementations
+- reactor https://projectreactor.io/ - best if jdk8, supported by springframework/pivotal, support in kotlin too
+ - short intro - https://www.baeldung.com/reactor-core
+ - nice intro - http://alexsderkach.io/comparing-java-8-rxjava-reactor/
+ - advanced comparison of reactive streams versions - http://akarnokd.blogspot.com/2016/03/operator-fusion-part-1.html
+ - https://projectreactor.io/docs/core/release/reference/
+ - https://www.reddit.com/r/java/comments/6acxe3/spring_reactor_vs_rxjava/
+ - reactive streams manifesto - http://www.reactive-streams.org/ (edited) 
+
+## Commons
 - apache - https://commons.apache.org
   - commons-io
     - last: commons-io:commons-io:2.6 - Apache Commons IO 2.6 (requires JDK 1.7+)
@@ -19,7 +32,7 @@
   - last - com.google.guava:guava:26.0-jre
   - https://github.com/google/guava/wiki
 
-# Logging
+## Logging
 - best:
   - logback-classic - uses slf4j - https://logback.qos.ch/manual/index.html
   - slf4j - generic API implemented by logback - https://www.slf4j.org/manual.html
@@ -29,23 +42,26 @@
   - jul - java util logging - see https://www.slf4j.org/legacy.html
   - jcl - Jakarta Commons Logging - see https://www.slf4j.org/legacy.html
 
-# Configuration files
+## Configuration files
 - use `hocon` - https://github.com/lightbend/config
 - http://javaeeconfig.blogspot.ro/2014/08/overview-of-existing-configuration.html
 
-# Working with time
+## Working with time
 - `java3` - `java7`
   - use `joda-time` library: 
 - `>java8` => use java.time package (JSR310)
   - http://mattgreencroft.blogspot.ro/2014/12/java-8-time-choosing-right-object.html
   - Joda Time author explains some design decisions in JSR-310 - https://blog.joda.org/2009/11/why-jsr-310-isn-joda-time_4941.html
 
-# Testing Libraries
+## Testing Libraries
+- junit4 (soon junit5)
 - [[Intro to Tests]]
 
-# Others
+## Others
 - Dependency Injection: spring/guice
 - varv.io - java immutable collections
+  - http://www.vavr.io/vavr-docs/
+- mapstruct - http://mapstruct.org/
 - client app: command line interpretor - CLI
 - suggested by guava - https://github.com/google/guava/wiki/FriendsOfGuava
 - standard java - https://docs.oracle.com/javase/tutorial/
