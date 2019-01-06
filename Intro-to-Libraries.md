@@ -54,7 +54,10 @@ There are multiple reactive-stream implementations
   - Joda Time author explains some design decisions in JSR-310 - https://blog.joda.org/2009/11/why-jsr-310-isn-joda-time_4941.html
 
 ## Testing Libraries
-- junit4 (soon junit5)
+- junit4
+- junit5
+  - https://junit.org/junit5/
+  - nice intro - https://www.eclipse.org/community/eclipse_newsletter/2017/october/article5.php
 - [[Intro to Tests]]
 
 ## Others
