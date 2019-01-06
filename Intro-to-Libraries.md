@@ -58,6 +58,7 @@ There are multiple reactive-stream implementations
 - junit5
   - https://junit.org/junit5/
   - nice intro - https://www.eclipse.org/community/eclipse_newsletter/2017/october/article5.php
+  - parametrized tests - https://www.petrikainulainen.net/programming/testing/junit-5-tutorial-writing-parameterized-tests/
 - [[Intro to Tests]]
 
 ## Others
