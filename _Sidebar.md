@@ -74,6 +74,7 @@
       * [[Intro to Tests]]
       * [[Intro to Debugging]]
       * [[Intro to Profiling]]
+      * [[Intro to Code Review]]
     * [[Intro to Functional]]
     * [[Intro to OFM]]
     * [[Intro to Databases]]
