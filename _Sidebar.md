@@ -93,6 +93,7 @@
     * [[Intro to 41]] - aboriginal linux, google whitepapers
     * [[Intro to Security]] - ssl, handshake, tsl, https, basic auth
   * [[Resources]]
+  * [[Project Templates]]
   * Ships
     * [[Ship 1]] - 2017-May
       * [[Team 1]]
