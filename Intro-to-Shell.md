@@ -9,7 +9,8 @@
   - zsh - advanced and modern shell in linux
     - https://www.howtogeek.com/258518/how-to-use-zsh-or-another-shell-in-windows-10/
     - https://www.howtogeek.com/362409/what-is-zsh-and-why-should-you-use-it-instead-of-bash/
-  - bash - ubiquitous shell in linux 
+  - bash - ubiquitous shell in linux
+    - https://dev.to/awwsmm/101-bash-commands-and-tips-for-beginners-to-experts-30je
   - powershell - advanced, modern, objectual but microsoft-lockin for windows
 - general dynamic interpreted languages
   - perl - cross platform
