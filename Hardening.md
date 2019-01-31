@@ -14,6 +14,7 @@ Things to do to take control back:
 - Use Constructor Injection
   - Natural manually wiring
   - detects circular dependencies (good design) - https://www.yegor256.com/elegant-objects.html
+- Programming to Interfaces/Abstractions
 
 Things that help in general
 - format all code according to some agreed conventions/guidelines
