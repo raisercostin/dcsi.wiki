@@ -11,6 +11,9 @@ Things to do to take control back:
     - [[Handling Exceptions]]
   - [[Fail Fast]]
 - [[Test-Driven-Development]]
+- Use Constructor Injection
+  - Natural manually wiring
+  - detects circular dependencies (good design) - https://www.yegor256.com/elegant-objects.html
 
 Things that help in general
 - format all code according to some agreed conventions/guidelines
