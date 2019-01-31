@@ -10,7 +10,7 @@ Things to do to take control back:
   - any stacktrace is a result of a bug, a special situation that was not handled at the business level
     - [[Handling Exceptions]]
   - [[Fail Fast]]
-
+- [[Testing Mantra]]
 
 Things that help in general
 - format all code according to some agreed conventions/guidelines
