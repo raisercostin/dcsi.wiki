@@ -11,6 +11,8 @@
 - java OO - https://docs.oracle.com/javase/tutorial/java/javaOO
 - java language - https://docs.oracle.com/javase/tutorial/java
 - springframework
+  - see properties - https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html
+  - spring boot
 
 ## Reactive Streams
 There are multiple reactive-stream implementations
