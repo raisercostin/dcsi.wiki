@@ -47,7 +47,8 @@ There are multiple reactive-stream implementations
 ## Configuration files
 - use `hocon` - https://github.com/lightbend/config
 - http://javaeeconfig.blogspot.ro/2014/08/overview-of-existing-configuration.html
-
+- compare & samples
+  - https://medium.com/@hussachai/configurations-are-you-doing-it-wrong-e4ea2672a4a9
 ## Working with time
 - `java3` - `java7`
   - use `joda-time` library: 
