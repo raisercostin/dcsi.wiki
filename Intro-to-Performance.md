@@ -6,3 +6,9 @@ To improve performance you can
   - cpu & memmory - https://blogs.oracle.com/java-platform-group/java-se-support-for-docker-cpu-and-memory-limits
 - microbenchmarking
   - https://www.slideshare.net/ConstantineNosovsky/nosovsky-java-microbenchmarking
+
+
+# Technologies
+## Javascript
+- https://medium.com/outsystems-experts/beyond-memory-leaks-in-javascript-d27fd48ae67e
+- https://www.smashingmagazine.com/2012/11/writing-fast-memory-efficient-javascript/#timers
