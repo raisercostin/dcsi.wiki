@@ -12,3 +12,4 @@ To improve performance you can
 ## Javascript
 - https://medium.com/outsystems-experts/beyond-memory-leaks-in-javascript-d27fd48ae67e
 - https://www.smashingmagazine.com/2012/11/writing-fast-memory-efficient-javascript/#timers
+- https://developers.google.com/web/tools/chrome-devtools/evaluate-performance/reference#record
