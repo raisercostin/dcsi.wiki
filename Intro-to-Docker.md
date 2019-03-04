@@ -63,6 +63,9 @@ docker commit <myContainerId> myContainerSnapshot
 docker run -it myContainerSnapshot /bin/bash
 ```
 
+## Check content of an image
+```docker run -rm -it <image Id|Tag> /bin/sh```
+
 # Resouces
 - http://blog.thoward37.me/articles/where-are-docker-images-stored/
 - https://container.training/intro-fullday.yml.html#7
