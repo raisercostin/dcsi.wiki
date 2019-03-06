@@ -154,6 +154,9 @@ Flow Practices - http://nvie.com/posts/a-successful-git-branching-model/
                 ' \
         -- --all -- $your $files $here
    ```
+4. print last commit number: `git log --oneline | wc -l`  Ref: [https://stackoverflow.com/a/21607276/9337419](https://stackoverflow.com/a/21607276/9337419)
+5. print last commit short SHA: `git rev-parse --short HEAD`  Ref: [https://stackoverflow.com/a/5694416/9337419](https://stackoverflow.com/a/5694416/9337419)
+6. print last commit date and time: `git log -1 --date=format:%Y_%m_%d-%H_%M_%S --pretty=format:%cd`  Ref: [here](https://git-scm.com/docs/git-log) and [here](https://git-scm.com/docs/pretty-formats)
 
 # Install
 ## OSX
