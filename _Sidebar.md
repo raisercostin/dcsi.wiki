@@ -67,7 +67,7 @@
         * [[Intro to JVM Landscape]]
         * [[Intro to Scala]]
         * [[Intro to Kotlin]]
-        * [[Intro to Java Script]]
+        * [[Intro to Javascript]]
         * [[Intro to Ruby]]
         * [[Intro to Python]]
         * [[Intro to Node]] javascript, npm, yarn
