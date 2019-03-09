@@ -17,6 +17,7 @@ Type of tests
   - junit5
     - requires java8
     - https://junit.org/junit5/docs/current/user-guide/#overview-what-is-junit-5
+    - architecture - https://developer.ibm.com/tutorials/j-introducing-junit5-part1-jupiter-api/
 - mockito - to mock objects
 - exception
   - java8 - http://blog.codeleak.pl/2015/04/junit-testing-exceptions-with-java-8.html
