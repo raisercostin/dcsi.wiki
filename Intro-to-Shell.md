@@ -32,7 +32,8 @@
     - https://kotlinlang.org/docs/tutorials/command-line.html
   - scala
 
-# Console Apps
+# Terminal
+- https://lucasfcosta.com/2019/02/10/terminal-guide-2019.html
 - windows: cmder
 - linux: term
 - osx: iTerm2
