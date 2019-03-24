@@ -63,6 +63,11 @@ docker commit <myContainerId> myContainerSnapshot
 docker run -it myContainerSnapshot /bin/bash
 ```
 
+# run as root
+```
+docker exec -it -u root <myContainerId> bash
+```
+
 ## Check content of an image
 ```docker run -rm -it <image Id|Tag> /bin/sh```
 
