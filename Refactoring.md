@@ -8,3 +8,4 @@ See [[other type of changes | Git Changes]].
 - https://en.wikipedia.org/wiki/Code_refactoring
 - https://refactoring.com/
 - https://www.amazon.com/Refactoring-Improving-Design-Existing-Code/dp/0201485672
+- https://www.goodreads.com/book/show/44919.Working_Effectively_with_Legacy_Code
