@@ -69,8 +69,9 @@ There are multiple reactive-stream implementations
 
 ## Others
 - Dependency Injection: spring/guice
-- varv.io - java immutable collections
+- varv.io - java immutable collections - [[Intro to Functional]]
   - http://www.vavr.io/vavr-docs/
+  - https://www.baeldung.com/vavr
 - mapstruct - http://mapstruct.org/
 - client app: command line interpretor - CLI
 - suggested by guava - https://github.com/google/guava/wiki/FriendsOfGuava
