@@ -1,4 +1,10 @@
 For install go to Install section.
+
+# Anti-Patterns
+
+## Feature Branches vs Trunk Branch
+- https://support.thoughtworks.com/hc/en-us/community/posts/213268026-Support-for-feature-branches#view-post-21612654
+
 # Patterns
 
 ## Configuring
