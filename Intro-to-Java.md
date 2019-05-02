@@ -2,13 +2,15 @@
 - https://www.javatpoint.com/core-java-quiz
 
 # Official docs
-- java8 - https://docs.oracle.com/javase/8/docs/
-- java11 - https://docs.oracle.com/en/java/javase/11/
-- java12 - https://docs.oracle.com/en/java/javase/12/
-- java all versions - https://docs.oracle.com/en/java/javase/index.html
 - https://docs.oracle.com/javase/tutorial/
+- by versions
+  - java8 - https://docs.oracle.com/javase/8/docs/
+  - java11 - https://docs.oracle.com/en/java/javase/11/
+  - java12 - https://docs.oracle.com/en/java/javase/12/
+  - java all versions - https://docs.oracle.com/en/java/javase/index.html
 
 # Certifications
+- https://education.oracle.com/java/java-se/product_267?certPage=true
 - Oracle Certified Associate, Java Programmer I (OCAJP)
 - Oracle Certified Professional, Java Programmer II (OCPJP)
 The above two certifications would give you good understanding the Java programming fundamentals and get you a Job. Note that OCAJP is the entry level and mandatory for writing any of the Java certifications.
