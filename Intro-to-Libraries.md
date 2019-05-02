@@ -12,7 +12,8 @@
 - java language - https://docs.oracle.com/javase/tutorial/java
 - springframework
   - see properties - https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html
-  - spring boot
+  - spring boot - https://start.spring.io/
+  - good resource - https://www.baeldung.com/rest-with-spring-series
 
 ## Reactive Streams
 There are multiple reactive-stream implementations
