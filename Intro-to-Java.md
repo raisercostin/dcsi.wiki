@@ -1,5 +1,12 @@
 # Quiz
-- https://learning.whizlabs.com/mod/quiz/attempt.php?attempt=907088&page=2
+- https://www.javatpoint.com/core-java-quiz
+
+# Official docs
+- java8 - https://docs.oracle.com/javase/8/docs/
+- java11 - https://docs.oracle.com/en/java/javase/11/
+- java12 - https://docs.oracle.com/en/java/javase/12/
+- java all versions - https://docs.oracle.com/en/java/javase/index.html
+- https://docs.oracle.com/javase/tutorial/
 
 # Certifications
 - Oracle Certified Associate, Java Programmer I (OCAJP)
