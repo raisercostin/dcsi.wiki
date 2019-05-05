@@ -17,6 +17,7 @@
 
 ## Reactive Streams
 There are multiple reactive-stream implementations
+- slides - https://www.slideshare.net/Pivotal/project-reactor-now-and-tomorrow
 - reactor https://projectreactor.io/ - best if jdk8, supported by springframework/pivotal, support in kotlin too
  - nice reference - https://projectreactor.io/docs/core/release/reference/
  - short intro - https://www.baeldung.com/reactor-core
