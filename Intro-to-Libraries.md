@@ -17,10 +17,10 @@
 
 ## Reactive Streams
 There are multiple reactive-stream implementations
+- short intro - https://www.baeldung.com/reactor-core
 - slides - https://www.slideshare.net/Pivotal/project-reactor-now-and-tomorrow
 - reactor https://projectreactor.io/ - best if jdk8, supported by springframework/pivotal, support in kotlin too
  - nice reference - https://projectreactor.io/docs/core/release/reference/
- - short intro - https://www.baeldung.com/reactor-core
  - nice intro - http://alexsderkach.io/comparing-java-8-rxjava-reactor/
  - advanced comparison of reactive streams versions - http://akarnokd.blogspot.com/2016/03/operator-fusion-part-1.html
  - https://projectreactor.io/docs/core/release/reference/
