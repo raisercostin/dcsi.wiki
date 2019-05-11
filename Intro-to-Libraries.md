@@ -28,6 +28,7 @@ There are multiple reactive-stream implementations
  - https://projectreactor.io/docs/core/release/reference/
  - https://www.reddit.com/r/java/comments/6acxe3/spring_reactor_vs_rxjava/
  - reactive streams manifesto - http://www.reactive-streams.org/ (edited) 
+- performance analysis - https://kamilszymanski.github.io/resources-utilization-in-reactive-services/
 
 ## Commons
 - apache - https://commons.apache.org
