@@ -17,6 +17,8 @@
 
 ## Reactive Streams
 There are multiple reactive-stream implementations
+- anti-reactive - https://nurkiewicz.github.io/talks/2018/reactive-lessons
+  - too hard to read
 - short intro - https://www.baeldung.com/reactor-core
 - slides - https://www.slideshare.net/Pivotal/project-reactor-now-and-tomorrow
 - reactor https://projectreactor.io/ - best if jdk8, supported by springframework/pivotal, support in kotlin too
@@ -26,6 +28,7 @@ There are multiple reactive-stream implementations
  - https://projectreactor.io/docs/core/release/reference/
  - https://www.reddit.com/r/java/comments/6acxe3/spring_reactor_vs_rxjava/
  - reactive streams manifesto - http://www.reactive-streams.org/ (edited) 
+
 ## Commons
 - apache - https://commons.apache.org
   - commons-io
