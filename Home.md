@@ -20,5 +20,14 @@ This is the 4th practice session from September 2017
   - test - https://www.roweb.ro/internship.html
 - [[Tools]]
 
+## Books
+- Topics
+  - data - https://www.nurkiewicz.com/2019/02/designing-data-intensive-applications.html
+  - OS - A. Tanenbaum: Modern Operating Systems - https://www.goodreads.com/book/show/166195.Modern_Operating_Systems
+  - network & protocols - Computer Networks
+by Andrew S. Tanenbaum,  David Wetherall - https://www.goodreads.com/book/show/8515228-computer-networks
+  - algorithms - Introduction to Algorithms
+Book by Thomas H. Cormen - https://www.goodreads.com/book/show/108986.Introduction_to_Algorithms
+
 ## Table of content
 [[_TOC_]]
