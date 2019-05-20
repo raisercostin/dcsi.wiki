@@ -66,6 +66,7 @@ There are multiple reactive-stream implementations
 - junit4
 - junit5
   - https://junit.org/junit5/
+  - https://junit.org/junit5/docs/current/user-guide/
   - nice intro - https://www.eclipse.org/community/eclipse_newsletter/2017/october/article5.php
   - parametrized tests - https://www.petrikainulainen.net/programming/testing/junit-5-tutorial-writing-parameterized-tests/
 - junit5 + hamcrest - https://www.petrikainulainen.net/programming/testing/junit-5-tutorial-writing-assertions-with-hamcrest/
