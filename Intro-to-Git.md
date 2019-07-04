@@ -10,8 +10,8 @@ For install go to Install section.
 ## Configuring
 Is best to have the following configuration
 ```
-git config --global user.email raisercostin@gmail.com
-git config --global user.name raisercostin
+git config --global user.email someuser@somehost.some
+git config --global user.name someGitHubUsername
 git config --global credential.helper wincred
 
 # Don't autocorrect EndOfLines between windows/linux/osx
