@@ -239,8 +239,12 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
         scoop install maven
         scoop install totalcommander
         scoop install irfanview
-        scoop install irfanviewplugins
-        scoop install irfanviewplugins
+        scoop install keepass
+        scoop install greenshot
+        scoop install wox
+        scoop install patchcleaner
+        scoop install wiztree
+        scoop install sysinternals
         ```
     - chocolatey 
   - osx 
