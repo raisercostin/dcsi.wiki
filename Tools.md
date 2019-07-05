@@ -40,6 +40,12 @@ Cleanup
 - CCLeaner
 - patchcleaner (`scoop install patchcleaner`)
 - [DiskCleanup](https://www.computerhope.com/jargon/d/diskclea.htm)
+- space cleanup - These basically will clean your windows installation by removing service pack uninstallers and other updates that have been superseded.
+  ```
+  dism /online /Cleanup-Image /StartComponentCleanup
+  dism /online /Cleanup-Image /StartComponentCleanup /ResetBase
+  dism /online /Cleanup-Image /SPSuperseded
+  ```
 
 Analyze Space
 - Wiztree (`scoop install Wiztree`)
