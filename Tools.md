@@ -215,6 +215,24 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
         [environment]::setEnvironmentVariable('SCOOP','d:\home\raiser-apps','User')
         iex (new-object net.webclient).downloadstring('https://get.scoop.sh')
         ```
+      - install cmder-full
+        ```
+        scoop install cmder-full
+        ```
+      - install useful stuff in cmder
+        ```
+        cmder /register
+        scoop bucket add extras
+        scoop bucket add java
+        scoop bucket add ...
+        scoop install notepadplusplus
+        scoop install adopt8-hotspot
+        scoop install maven
+        scoop install totalcommander
+        scoop install irfanview
+        scoop install irfanviewplugins
+        scoop install irfanviewplugins
+        ```
     - chocolatey 
   - osx 
     - brew+cask 
