@@ -38,10 +38,13 @@ Performance Debug
 
 Cleanup
 - CCLeaner
+- patchcleaner (`scoop install patchcleaner`)
 - [DiskCleanup](https://www.computerhope.com/jargon/d/diskclea.htm)
 
 Analyze Space
-- WinDirStat
+- Wiztree (`scoop install Wiztree`)
+- deprecated
+  - WinDirStat - wiztree is faster
 
 PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
 - Windows XP, 7, Vista, 8
