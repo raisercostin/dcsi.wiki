@@ -209,6 +209,12 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
           - prereq
             - Windows Management Framework 5.1 - https://www.microsoft.com/en-us/download/details.aspx?id=54616
             - 
+      - install using powershell:
+        ```
+        Set-ExecutionPolicy RemoteSigned -scope CurrentUser
+        [environment]::setEnvironmentVariable('SCOOP','d:\home\raiser-apps','User')
+        iex (new-object net.webclient).downloadstring('https://get.scoop.sh')
+        ```
     - chocolatey 
   - osx 
     - brew+cask 
