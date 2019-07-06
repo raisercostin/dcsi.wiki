@@ -97,7 +97,9 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
         - pmd - https://pmd.github.io/
         - checkstyle - http://eclipse-cs.sourceforge.net/#!/custom-config
           - config https://github.com/google/styleguide
-        - findbugs - https://marketplace.eclipse.org/content/findbugs-eclipse-plugin
+        - spotbugs - https://spotbugs.github.io/
+          - deprecates
+            - findbugs - https://marketplace.eclipse.org/content/findbugs-eclipse-plugin
     - docs
       - https://www.eclipse.org/eclipse/news/4.6/
       - Tips And Tricks
