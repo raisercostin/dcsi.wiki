@@ -100,7 +100,9 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
         - pmd - https://pmd.github.io/
         - checkstyle - http://eclipse-cs.sourceforge.net/#!/custom-config
           - config https://github.com/google/styleguide
-        - jdeodorant - https://marketplace.eclipse.org/content/jdeodorant#group-screenshots
+        - jdeodorant
+          - how to use - https://github.com/tsantalis/JDeodorant
+          - install - https://marketplace.eclipse.org/content/jdeodorant#group-screenshots
         - others
           - https://github.com/griml017/CraftBukkit/wiki/Assessing-initial-smells
         - deprecated but good and impossible to find
