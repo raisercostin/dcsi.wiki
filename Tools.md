@@ -84,17 +84,20 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
   - Command Palette - The command palette is an interactive list whose purpose is to execute commands. The command palette is fed entries by means of .sublime-commands files.
 - eclipse jee neon 4.6
     - plugins
-       - MouseFeed - (keypromoter for eclipse) - suggest keys to learn for mouse actions
-       - csveditor - https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/
-       - UML diagrams (class, sequence) - http://www.objectaid.com/
-       - checkstyle - http://eclipse-cs.sourceforge.net/#!/custom-config
-         - config https://github.com/google/styleguide
-       - Enhanced Class Decompiler (can use: JD, Jad, FernFlower, CFR, Procyon)
-         - https://marketplace.eclipse.org/content/enhanced-class-decompiler
-         - https://ecd-plugin.github.io/ecd/
-         - old: https://www.eclipse.org/community/eclipse_newsletter/2017/february/article8.php
-            - why was removed (contained a backdoor): https://0x10f8.wordpress.com/2017/08/07/reverse-engineering-an-eclipse-plugin
+      - MouseFeed - (keypromoter for eclipse) - suggest keys to learn for mouse actions
+      - csveditor - https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/
+      - UML diagrams (class, sequence) - http://www.objectaid.com/
+      - Enhanced Class Decompiler (can use: JD, Jad, FernFlower, CFR, Procyon)
+        - https://marketplace.eclipse.org/content/enhanced-class-decompiler
+        - https://ecd-plugin.github.io/ecd/
+        - old: https://www.eclipse.org/community/eclipse_newsletter/2017/february/article8.php
+           - why was removed (contained a backdoor): https://0x10f8.wordpress.com/2017/08/07/reverse-engineering-an-eclipse-plugin
          - https://github.com/dakaraphi/eclipse-plugin-commander
+      - quality
+        - eclipse-pmd - https://marketplace.eclipse.org/content/eclipse-pmd
+        - checkstyle - http://eclipse-cs.sourceforge.net/#!/custom-config
+          - config https://github.com/google/styleguide
+        - findbugs - https://marketplace.eclipse.org/content/findbugs-eclipse-plugin
     - docs
       - https://www.eclipse.org/eclipse/news/4.6/
       - Tips And Tricks
