@@ -94,7 +94,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
            - why was removed (contained a backdoor): https://0x10f8.wordpress.com/2017/08/07/reverse-engineering-an-eclipse-plugin
          - https://github.com/dakaraphi/eclipse-plugin-commander
       - quality
-        - eclipse-pmd - https://marketplace.eclipse.org/content/eclipse-pmd
+        - pmd - https://pmd.github.io/
         - checkstyle - http://eclipse-cs.sourceforge.net/#!/custom-config
           - config https://github.com/google/styleguide
         - findbugs - https://marketplace.eclipse.org/content/findbugs-eclipse-plugin
