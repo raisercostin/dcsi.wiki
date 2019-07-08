@@ -1,5 +1,3 @@
-See also http://raisercostin.org/bliki/MyDevelopmentTools
-- https://web.archive.org/
 # Physical
 - keyboard
 - mouse
@@ -11,8 +9,8 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
   - memory: 24G
   - SSD
   - procesor: i7 (not i3 or i5 - they lack proper virtualization)
-# Environment
 
+# Environment
 - [[How to install OS|Install-OS-Tools]]
 
 ## OS
@@ -28,7 +26,7 @@ See also http://raisercostin.org/bliki/MyDevelopmentTools
     - https://distrowatch.com/
 - osx
 
-## Windows Administration
+### Windows Administration
 Various/toolsets
 - [nirsoft](http://www.nirsoft.net/utils)
 - [Windows Sysinternals](https://docs.microsoft.com/en-us/sysinternals/)
@@ -59,27 +57,40 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
   - ADWCleaner - recby combofix - https://combofix.org/adwcleaner-download.php
   - https://www.pcmag.com/article/351494/how-to-fix-the-most-annoying-things-in-windows-10
 
-## Shell
+# Shell
+  - windows 
+    - cmder - http://cmder.net/
+    - gow & busybox & cygwin & 
+      - https://github.com/bmatzelle/gow - Gow (Gnu On Windows) is the lightweight alternative to Cygwin. It uses a convenient Windows installer that installs about 130 extremely useful open source UNIX applications compiled as native win32 binaries. It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.
+    - (https://news.ycombinator.com/item?id=10026476) Between MSYS, MINGW, Cygwin, Cmder, Clink, Babun, etc. I am just wildly confused in general. I've used linux, I've used windows. Admittedly I am blessed enough to stick with Python but I know that even Anaconda does some msys magic behind the scenes on windows as well.
+      - MinGW is a compatibility library for compiling Unix programs to Windows. MSYS is a collection of tools on top of MinGW. Cygwin as a whole is comparable to MSYS. Has its own compatibility library, a broader collection of ported programs, and a way to choose which programs are installed. Babun is an extension of Cygwin.
+        - The use case for them is "I want a Windows shell that works exactly like Unix" or "I want to port a Unix program to Windows with minimal effort."
+      - Cmder and ConEmu address a bunch of deficiencies in the Windows Console Host (conhost.exe) that provides the UI for all console programs on Windows. They add features like resizable and tabbed windows but behind the scenes they're running conhost in a hidden window and redirecting i/o. 
+        - The primary use case for Cmder and ConEmu is "I think the Windows Console Host sucks and want something better."
+      - GoW is a collection of GNU programs compiled for Windows with no dependencies on Cygwin or MinGW.
+        - The use case is "I want a Windows port of some common Unix command-line programs without any extra baggage."
+  - linux 
+    - bash 
+  - osx 
+    - bash 
+
+### Linux Shell
 - tmux - start persistent shell sessions. you can reconnect to them tmux (https://gist.github.com/MohamedAlaa/2961058)
   - screen - the old alternative
 - htop - monitor processors - http://hisham.hm/htop/
 - glances - https://nicolargo.github.io/glances/
 - bmon - monitor network
 - sensors
+## Launcher
+- windows
+  - wox - http://getwox.com
+  - deprecated: launchy
+- osx
+  - built in
 
 # File
 # Source
-# Information
-## Diagrams
-- https://www.yworks.com/products/yed - yEd is a powerful desktop application that can be used to quickly and effectively generate high-quality diagrams. yEd is freely available and runs on all major platforms: Windows, Unix/Linux, Mac OS X and [online](https://www.yworks.com/yed-live/).
-
-# Collaboration
-# Infrastructure
-# Language
-# Concepts as Tools
-
----
-# IDE 
+## IDE
 - important notions
   - Command Palette - The command palette is an interactive list whose purpose is to execute commands. The command palette is fed entries by means of .sublime-commands files.
 - eclipse jee neon 4.6
@@ -121,19 +132,19 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
   - basics - https://code.visualstudio.com/docs/getstarted/userinterface
 - atom.io
   - Command Palette - `Ctrl+Shift+P`
-# Build 
+## Build 
   - [[Intro to Maven]] - maven-3.5.0
   - plugins
     - checkstyle - http://maven.apache.org/plugins/maven-checkstyle-plugin/plugin-info.html
 
-# Code Review Tools
+## Code Review Tools
   - [google style configs](https://github.com/google/styleguide/)
   - checkstyle
     - http://checkstyle.sourceforge.net/
     - google checkstyle config - https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml
     - maven checkstyle
 
-# SCM 
+## SCM 
   - linux
     - sudo apt-get install git
   - windows
@@ -144,7 +155,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
     - SourceTree - GUI for git, for windows too - https://www.sourcetreeapp.com/
     - GitKraken - GUI for git, for Windows and Linux too - https://www.gitkraken.com/
 
-# Text Editors
+## Text Editors
 - atom - https://atom.io/
   - open source, cross-platform, hackable, Ctrl+Shift+P - Command Palette
   - https://flight-manual.atom.io/getting-started/sections/atom-basics/
@@ -166,22 +177,15 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
       - vi - to exit press `ESC` then `:q!` then `Enter`
       - emacs, mcedit, nano, pico, joe
 
-# Shell
-  - windows 
-    - cmder - http://cmder.net/
-    - gow & busybox & cygwin & 
-      - https://github.com/bmatzelle/gow - Gow (Gnu On Windows) is the lightweight alternative to Cygwin. It uses a convenient Windows installer that installs about 130 extremely useful open source UNIX applications compiled as native win32 binaries. It is designed to be as small as possible, about 10 MB, as opposed to Cygwin which can run well over 100 MB depending upon options.
-    - (https://news.ycombinator.com/item?id=10026476) Between MSYS, MINGW, Cygwin, Cmder, Clink, Babun, etc. I am just wildly confused in general. I've used linux, I've used windows. Admittedly I am blessed enough to stick with Python but I know that even Anaconda does some msys magic behind the scenes on windows as well.
-      - MinGW is a compatibility library for compiling Unix programs to Windows. MSYS is a collection of tools on top of MinGW. Cygwin as a whole is comparable to MSYS. Has its own compatibility library, a broader collection of ported programs, and a way to choose which programs are installed. Babun is an extension of Cygwin.
-        - The use case for them is "I want a Windows shell that works exactly like Unix" or "I want to port a Unix program to Windows with minimal effort."
-      - Cmder and ConEmu address a bunch of deficiencies in the Windows Console Host (conhost.exe) that provides the UI for all console programs on Windows. They add features like resizable and tabbed windows but behind the scenes they're running conhost in a hidden window and redirecting i/o. 
-        - The primary use case for Cmder and ConEmu is "I think the Windows Console Host sucks and want something better."
-      - GoW is a collection of GNU programs compiled for Windows with no dependencies on Cygwin or MinGW.
-        - The use case is "I want a Windows port of some common Unix command-line programs without any extra baggage."
-  - linux 
-    - bash 
-  - osx 
-    - bash 
+# Information
+## Diagrams
+- https://www.yworks.com/products/yed - yEd is a powerful desktop application that can be used to quickly and effectively generate high-quality diagrams. yEd is freely available and runs on all major platforms: Windows, Unix/Linux, Mac OS X and [online](https://www.yworks.com/yed-live/).
+# Collaboration
+# Infrastructure
+# Language
+# Concepts as Tools
+
+-----
 
 # Remote
 ## Remote Desktop
@@ -202,7 +206,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
   - linux
     - ssh
 
-# OFM - orthodox file manager 
+## OFM - orthodox file manager 
   - windows 
     - totalcmd - https://www.ghisler.com/download.htm
     - FAR - http://farmanager.com/download.php?l=en
@@ -215,7 +219,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
     - [Commander One](https://itunes.apple.com/us/app/commander-one-dual-pane-file-manager/id1035236694?mt=12)
     - mc (Midnight Commander port for osx) - http://louise.hu/poet/tag/mc/
 
-# Package manager 
+## Package manager 
   - windows 
     - scoop
       - https://scoop.sh/ 
@@ -258,7 +262,8 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
         scoop install wiztree
         scoop install sysinternals
         ```
-    - chocolatey 
+    - deprecated
+      - chocolatey - paying for custom install folder and still using installers quircks
   - osx 
     - brew+cask 
   - ubuntu
@@ -266,10 +271,10 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
       - best, new, distro independent
       - https://askubuntu.com/questions/618471/why-is-ubuntu-moving-to-snappy-packages
     - apt
+    - deprecated
+      - rpm
   - centos, redhat, oracle
     - yum
-## Deprecated
-- rpm
 
 # Virtualization
   - docker
@@ -304,11 +309,6 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
 - keystore explorer, truststore, keystore, certificates, pki, sign, cacerts - http://keystore-explorer.org/
 - openssl
 
-# Launcher
-- windows
-  - wox - http://getwox.com
-- osx
-  - built in
 
 # Infrastructure
 - network
@@ -365,3 +365,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
 ## Oracle XML Object types to XSD
 - https://it.toolbox.com/blogs/lewiscunningham/generate-xml-schemas-for-your-data-061306
   - `select DBMS_XMLSCHEMA.GENERATESCHEMA( 'HR', 'EMP_DATA' ) from dual` - (!) schema and object are case sensitive
+
+# Resources
+- http://raisercostin.org/bliki/MyDevelopmentTools
+- https://web.archive.org/
