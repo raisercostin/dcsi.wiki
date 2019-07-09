@@ -41,3 +41,4 @@ A part should be Open for extension, Closed for modification
 - all
   - http://principles-wiki.net/principles:open-closed_principle?s[]=open&s[]=closed
   - http://www.oodesign.com/liskov-s-substitution-principle.html
+  - http://wiki.c2.com/?PrinciplesOfObjectOrientedDesign
