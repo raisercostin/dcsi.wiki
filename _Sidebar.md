@@ -19,11 +19,18 @@
       * [[Security]]
       * [[Server & Networking]]
     * [[Principles]]
-      * [[principle~PLS]]
-      * [[principle~KISS]]
-      * [[principle~DRY]]
-      * [[principle~Fail Fast]]
-      * [[principle~Open Closed]]
+      * PLS - Principle of Least Surprise
+      * SRP - Single Responsibility Principle
+      * KISS - Keep It Simple
+      * YAGNI - You aint gona need it
+      * DRY - Dont Repeat Yourself
+      * Fail Fast
+      * OCP - Open Closed
+      * POE - Premature Optimization is Evil
+      * LSP - Liskov Substitution Principle
+      * DIP - Dependency Inversion Principle / Inversion of Control
+      * Hollywood Principle - Don't call us We call you
+      * Tell Don't Ask
     * [[Patterns]] - idioms, best practices, code smells
     * [[Java Idioms]]
       * [[Exception Handling]]
