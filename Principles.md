@@ -8,11 +8,23 @@
 - DIP - Dependency Inversion Principle
 - Tell Don't Ask - https://martinfowler.com/bliki/TellDontAsk.html
 - YAGNI - https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it
-- KISS - Keep It Simple
-- DRY - Dont Repeat Yourself
 - Dumb Code Smart Structures
 - Null is not an Object
 - Array is not an Object
+
+## PLS - Principle of Least Surprise
+- http://principles-wiki.net/principles:principle_of_least_surprise
+- https://en.wikipedia.org/wiki/Principle_of_least_astonishment
+
+## KISS - Keep It Simple
+- http://principles-wiki.net/principles:keep_it_simple_stupid
+- Connected concepts: Over Design
+
+## DRY - Dont Repeat Yourself
+- http://principles-wiki.net/principles:don_t_repeat_yourself
+
+## Fail Fast
+- http://principles-wiki.net/principles:fail_fast
 
 # Compare
 - YAGNI vs KISS
