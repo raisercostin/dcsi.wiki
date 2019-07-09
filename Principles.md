@@ -1,11 +1,9 @@
 # Intro
 - Addagio: Premature optimization is the root of all evil. Optimization is done after a bug is filled with proof that the new code is improving the situation. Use a [[profiler]]
-- DIP - Dependency Inversion Principle
 - Dumb Code Smart Structures
 - Null is not an Object
 - Array is not an Object
 - POE - Premature Optimization is Evil
-- DIP - Dependency Inversion Principle / Inversion of Control
 
 ## SRP - Single Responsibility Principle
 - enables composable features
@@ -42,6 +40,9 @@ A part should be Open for extension, Closed for modification
 ## LSP - Liskov Substitution Principle
 - http://www.oodesign.com/liskov-s-substitution-principle.html and 
 - https://dzone.com/articles/the-liskov-substitution-principle-with-examples
+
+## DIP - Dependency Inversion Principle / Inversion of Control
+- https://martinfowler.com/bliki/InversionOfControl.html
 
 # Compare
 - YAGNI vs KISS
