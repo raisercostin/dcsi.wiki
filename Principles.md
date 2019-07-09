@@ -43,7 +43,7 @@ A part should be Open for extension, Closed for modification
 - http://www.oodesign.com/liskov-s-substitution-principle.html and 
 - https://dzone.com/articles/the-liskov-substitution-principle-with-examples
 
-## Compare
+# Compare
 - YAGNI vs KISS
   - https://stackoverflow.com/questions/25999724/whats-the-difference-between-principles-yagni-and-kiss
   - https://enterprisecraftsmanship.com/2015/06/15/kiss-revisited/
