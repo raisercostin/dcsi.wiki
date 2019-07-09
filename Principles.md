@@ -12,6 +12,12 @@
 - Null is not an Object
 - Array is not an Object
 
+## OCP - Open Closed Principle
+A part should be Open for extension, Closed for modification
+- https://en.wikipedia.org/wiki/Open/closed_principle
+- http://principles-wiki.net/principles:open-closed_principle?s[]=open&s[]=closed
+- original paper by Uncle Bob - https://www.cs.duke.edu/courses/fall07/cps108/papers/ocp.pdf
+
 ## PLS - Principle of Least Surprise
 - http://principles-wiki.net/principles:principle_of_least_surprise
 - https://en.wikipedia.org/wiki/Principle_of_least_astonishment
