@@ -63,7 +63,8 @@ There are multiple reactive-stream implementations
   - Joda Time author explains some design decisions in JSR-310 - https://blog.joda.org/2009/11/why-jsr-310-isn-joda-time_4941.html
 
 ## Testing Libraries
-- junit4
+- assertj
+  - https://joel-costigliola.github.io/assertj/
 - junit5
   - https://junit.org/junit5/
   - https://junit.org/junit5/docs/current/user-guide/
@@ -73,6 +74,8 @@ There are multiple reactive-stream implementations
 - mockito - https://site.mockito.org/
 - mutation testing - http://pitest.org/
 - [[Intro to Tests]]
+- deprecated
+  - junit4 - junit5 much more features, extensibility etc
 
 ## Others
 - Dependency Injection: spring/guice
