@@ -51,6 +51,8 @@ There are multiple reactive-stream implementations
   - jcl - Jakarta Commons Logging - see https://www.slf4j.org/legacy.html
 
 ## Configuration files
+- https://12factor.net/config
+- https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html
 - use `hocon` - https://github.com/lightbend/config
 - http://javaeeconfig.blogspot.ro/2014/08/overview-of-existing-configuration.html
 - compare & samples
