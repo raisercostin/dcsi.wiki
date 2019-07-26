@@ -101,6 +101,8 @@
     * [[Intro to Culture]] - teams, psychology, principles, behaviour
     * [[Intro to 41]] - aboriginal linux, google whitepapers
     * [[Intro to Security]] - ssl, handshake, tsl, https, basic auth
+  * Advanced
+    * [[Advanced Java]]
   * [[Resources]]
   * [[Project Templates]]
   * Ships
