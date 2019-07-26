@@ -1,0 +1,1 @@
+- https://blog.jooq.org/2014/11/03/10-things-you-didnt-know-about-java/
