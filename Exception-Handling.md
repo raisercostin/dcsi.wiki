@@ -7,7 +7,7 @@
 * Don't use [[Checked Exceptions]] as they are breaking encapsulation. A lot of calling points will know about the Checked Exception.
 
 # Solutions
-## Wrap In RuntimeException
+## 1. Wrap In RuntimeException
 ```
 }catch(CheckedException e){
   throw new RuntimeException("optional additional details",e);
@@ -16,7 +16,7 @@
 }
 ```
 
-## Wrap in your WrapperRuntimeException
+## 2. Wrap in your WrapperRuntimeException
 ```
 public class WrappedException extends RuntimeException {
   private static final long serialVersionUID = 8487387896248920515L;
@@ -37,7 +37,7 @@ public class WrappedException extends RuntimeException {
   }
 }
 ```
-## Nowrap using apache commons
+## 3. Nowrap using apache commons
 
 > Throw a checked exception without adding the exception to the throws clause of the calling method. This method prevents throws clause pollution and reduces the clutter of "Caused by" exceptions in the stacktrace.
 > 
@@ -56,7 +56,7 @@ try {
 }
 ```
 
-## Nowrap but pretend that is RuntimeException
+## 4. Nowrap but pretend that is RuntimeException
 ```
 //Copied from apache-commons ExceptionUtils
 public class ExceptionUtils2 {
