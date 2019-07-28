@@ -19,3 +19,4 @@ Study more here
 - https://medium.com/@johnmcclean/when-functional-try-outperforms-try-catch-c44e83ec7939
 - Checked exceptions are bad: http://www.yegor256.com/2015/07/28/checked-vs-unchecked-exceptions.html
 - https://github.com/google/guava/wiki/Why-we-deprecated-Throwables.propagate
+- https://blog.jooq.org/2012/09/14/throw-checked-exceptions-like-runtime-exceptions-in-java/
