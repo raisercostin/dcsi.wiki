@@ -103,7 +103,7 @@
     * [[Intro to Security]] - ssl, handshake, tsl, https, basic auth
   * Advanced
     * [[Advanced Java]]
-    * [[Circuit Breaker]]
+    * [[Circuit Breaker]], retry, bulkhead, RateLimit
     * [[Immutable]], purity, pure functions, functional style
   * [[Resources]]
   * [[Project Templates]]
