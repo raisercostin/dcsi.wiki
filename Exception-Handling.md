@@ -39,14 +39,15 @@ try {
 
 ## Nowrap but pretend that is RuntimeException
 ```
-public class CheckedExceptions {
-  public static RuntimeException wrap(Throwable e) {
-    return CheckedExceptions.<RuntimeException>doThrow0(e);
+//Copied from apache-commons ExceptionUtils
+public class ExceptionUtils2 {
+  public static <R> R rethrow(final Throwable throwable) {
+    // claim that the typeErasure invocation throws a RuntimeException
+    return ExceptionUtils2.<R, RuntimeException>typeErasure(throwable);
   }
-
   @SuppressWarnings("unchecked")
-  private static <E extends Exception> RuntimeException doThrow0(Throwable e) throws E {
-    throw (E) e;
+  private static <R, T extends Throwable> R typeErasure(final Throwable throwable) throws T {
+    throw (T) throwable;
   }
 }
 ```
