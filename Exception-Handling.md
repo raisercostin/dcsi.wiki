@@ -17,7 +17,26 @@
 ```
 
 ## Wrap in your WrapperRuntimeException
-
+```
+public class WrappedException extends RuntimeException {
+  private static final long serialVersionUID = 8487387896248920515L;
+  public WrappedException() {
+    super();
+  }
+  public WrappedException(String message, Throwable cause, boolean enableSuppression, boolean writableStackTrace) {
+    super(message, cause, enableSuppression, writableStackTrace);
+  }
+  public WrappedException(String message, Throwable cause) {
+    super(message, cause);
+  }
+  public WrappedException(String message) {
+    super(message);
+  }
+  public WrappedException(Throwable cause) {
+    super(cause);
+  }
+}
+```
 ## Nowrap using apache commons
 
 > Throw a checked exception without adding the exception to the throws clause of the calling method. This method prevents throws clause pollution and reduces the clutter of "Caused by" exceptions in the stacktrace.
