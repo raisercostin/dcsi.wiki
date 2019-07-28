@@ -105,6 +105,7 @@
     * [[Advanced Java]]
     * [[Circuit Breaker]], retry, bulkhead, RateLimit, resilience
     * [[Immutable]], purity, pure functions, functional style
+  * [[Infrastructure]] devops, docker, containers, kubernetes, k8s, private cloud, continous deployment
   * [[Resources]]
   * [[Project Templates]]
   * Ships
