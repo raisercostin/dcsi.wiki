@@ -57,6 +57,45 @@ try {
 ```
 
 ## 4. Nowrap but pretend that is RuntimeException
+### Usage
+1. Convert from Callable (that throws CheckedException) to Supplier (that doesn't declare any throws)
+   ```
+   return () -> ExceptionUtils.nowrap(()->sup2.call());
+   ```
+2. NoWrap Checked Exception
+   ```
+   try{
+     throw new IOException();
+   }catch(IOException e){
+     throw ExceptionUtils.nowrap(e);
+   }
+   ```
+3. Wrap Checked Exception in RuntimeException
+   ```
+   try{
+     throw new IOException();
+   }catch(IOException e){
+     throw ExceptionUtils.wrap(e);
+   }
+   ```
+4. NoWrap Checked Exception as result
+   ```
+   try{
+     throw new IOException();
+   }catch(IOException e){
+     return ExceptionUtils.rethrowNowrap(e);
+   }
+   ```
+5. Wrap Checked Exception as result
+   ```
+   try{
+     throw new IOException();
+   }catch(IOException e){
+     return ExceptionUtils.rethrowWrap(e);
+   }
+   ```
+
+### Utility
 ```
 package org.jedio;
 
