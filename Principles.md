@@ -24,6 +24,7 @@
 
 ## Fail Fast
 - http://principles-wiki.net/principles:fail_fast
+- https://en.wikipedia.org/wiki/Fail-fast
 
 ## Tell Don't Ask
 - https://martinfowler.com/bliki/TellDontAsk.html
