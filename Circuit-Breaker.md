@@ -3,6 +3,7 @@
 - https://martinfowler.com/bliki/CircuitBreaker.html
 - https://medium.com/netflix-techblog/fault-tolerance-in-a-high-volume-distributed-system-91ab4faae74a
 - https://developers.redhat.com/blog/2017/05/16/it-takes-more-than-a-circuit-breaker-to-create-a-resilient-application/
+- sample - https://www.baeldung.com/resilience4j
 
 # Libraries
 - resilience4j
