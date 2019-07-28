@@ -56,7 +56,7 @@ try {
 }
 ```
 
-## 4. Nowrap but pretend that is RuntimeException
+## 4. Custom made
 ### Usage
 1. Convert from Callable (that throws CheckedException) to Supplier (that doesn't declare any throws)
    ```
