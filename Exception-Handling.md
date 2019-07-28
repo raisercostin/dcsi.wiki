@@ -18,6 +18,25 @@
 
 ## Wrap in your WrapperRuntimeException
 
+## Nowrap using apache commons
+
+> Throw a checked exception without adding the exception to the throws clause of the calling method. This method prevents throws clause pollution and reduces the clutter of "Caused by" exceptions in the stacktrace.
+> 
+> The use of this technique may be controversial, but exceedingly useful to library developers.
+> 
+> This is an alternative to the more conservative approach of wrapping the checked exception in a RuntimeException.
+> 
+> One downside to using this approach is that the java compiler will not allow invoking code to specify a checked exception in a catch clause unless there is some code path within the try block that has invoked a method declared with that checked exception. If the invoking site wishes to catch the shaded checked exception, it must either invoke the shaded code through a method re-declaring the desired checked exception, or catch Exception and use the instanceof operator. Either of these techniques are required when interacting with non-java jvm code such as Jython, Scala, or Groovy, since these languages do not consider any exceptions as checked.
+
+```
+try {
+  return invocation(); // throws IOException which is a CheckedException
+} catch (Exception e) {
+  // propagates a checked exception
+  return org.apache.commons.lang3.exception.ExceptionUtils.rethrow(e);
+}
+```
+
 ## Nowrap but pretend that is RuntimeException
 ```
 public class CheckedExceptions {
