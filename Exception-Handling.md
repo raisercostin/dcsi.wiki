@@ -58,23 +58,43 @@ try {
 
 ## 4. Nowrap but pretend that is RuntimeException
 ```
+package org.jedio;
+
 //Copied from apache-commons ExceptionUtils
 public class ExceptionUtils {
   public static <R> R rethrowNowrap(final Throwable throwable) {
-    return ExceptionUtils.<R, RuntimeException>typeErasure(throwable);
+    return ExceptionUtils.<R, RuntimeException>sneakyThrow(throwable);
   }
+
   public static <R> R rethrowWrap(final Throwable throwable) {
     throw new RuntimeException(throwable);
   }
+
   public static <R extends RuntimeException> R nowrap(final Throwable throwable) {
-    return ExceptionUtils.<R, RuntimeException>typeErasure(throwable);
+    return ExceptionUtils.<R, RuntimeException>sneakyThrow(throwable);
   }
+
   public static <R extends RuntimeException> R wrap(final Throwable throwable) {
     throw new RuntimeException(throwable);
   }
+
+  @FunctionalInterface
+  public static interface MyCheckedException<R> {
+    R apply() throws Throwable;
+  }
+
+  public static <T> T nowrap(MyCheckedException<T> function) {
+    try {
+      return function.apply();
+    } catch (Throwable e) {
+      throw org.jedio.ExceptionUtils.nowrap(e);
+    }
+  }
+
   @SuppressWarnings("unchecked")
+  // DEV-NOTE: we do not plan to expose this as public API
   // claim that the typeErasure invocation throws a RuntimeException
-  private static <R, T extends Throwable> R typeErasure(final Throwable throwable) throws T {
+  private static <R, T extends Throwable> R sneakyThrow(final Throwable throwable) throws T {
     throw (T) throwable;
   }
 }
