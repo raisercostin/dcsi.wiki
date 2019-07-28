@@ -3,6 +3,7 @@
 # Resources
 - https://www.voxxed.com/2016/10/breaking-circuits-with-javaslang/
 - https://martinfowler.com/bliki/CircuitBreaker.html
+- https://medium.com/netflix-techblog/fault-tolerance-in-a-high-volume-distributed-system-91ab4faae74a
 
 # Libraries
 - resilience4j
