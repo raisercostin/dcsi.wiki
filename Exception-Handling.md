@@ -154,3 +154,4 @@ Study more here
   - docs-3.9 - http://commons.apache.org/proper/commons-lang/javadocs/api-release/org/apache/commons/lang3/exception/ExceptionUtils.html
   - src-3.9 - https://github.com/apache/commons-lang/blob/master/src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java
 - https://dzone.com/articles/fixing-7-common-java-exception-handling-mistakes
+- https://stackify.com/best-practices-exceptions-java/
