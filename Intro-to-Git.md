@@ -33,6 +33,9 @@ git config core.hooksPath .githooks\
 ## Rebasing
 - https://dev.to/maxwell_dev/the-git-rebase-introduction-i-wish-id-had
 
+## Replace master branch with another branch
+- https://git.tutorialhorizon.com/2014/10/05/replace-the-master-branch-with-another-branch-in-git/
+
 ## Authorization Patterns
 
 In git a user can have read or read/write access. Usually there are no permission control over parts of the folders from git. There is a form of permission control on branches.
