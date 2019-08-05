@@ -79,7 +79,7 @@
         * [[Intro to Python]]
         * [[Intro to Node]] javascript, npm, yarn
     * Phases
-      * [[Intro to Coding]]
+      * [[Intro to Coding]] defensive, ofensive, preconditions, postconditions
       * [[Intro to Tests]]
       * [[Intro to Debugging]]
       * [[Intro to Profiling]]
