@@ -1,18 +1,6 @@
 Check that every commit respect the following rules:
 
-# Principles
-Use principles as guide in unknown territory
-- SRP - Single Responsibility Principle
-- Open Closed Principle - components(classes, api, schemas, servers) should be open for extension, closed for modification
-- DIP - Dependency Inversion Principle
-
-# Rules - future Principles?
-- DCSS - Dumb code, smart structures
-- DRY - Do not repeat yourself => fix bugs in one place, future reuse and improvements done in one place
-- FailFast
-- PORE - Premature Optimization is the Root of all Evil
-- Elegant Objects
-- Defer Execution - do not compute what is not needed. See functional style.
+See [[principles]]
 
 # Styles
 - Offensive programming
