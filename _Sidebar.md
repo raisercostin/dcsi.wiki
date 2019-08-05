@@ -59,7 +59,7 @@
     * [[Intro to Software Architecture]]
     * [[Intro to Software Design]]
     * [[Intro to Graphical Design]]
-    * [[Intro to Performance]]
+    * [[Intro to Performance]] bigO, algorithm complexity
     * [[Intro to Agile]]
     * [[Intro to Shell]] execution, environment, registry, powershell, cmd, cmder, linux, bash, ash, csh, zsh, ksh
     * [[Intro to Wiki]]
