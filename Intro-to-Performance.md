@@ -1,3 +1,11 @@
+BigO notation is important on understanding when performance should be a concern and when not.
+
+![](https://www.geeksforgeeks.org/wp-content/uploads/mypic.png)
+
+Basically is [[premature optimization|principles#poe---premature-optimization-is-evil]] when the BigO(n) is kept the same (meaning differ by a constant).
+Is not premature optimization when the BigO is changed.
+
+
 Performance refers to several aspects that are described well at https://en.wikipedia.org/wiki/Computer_performance
 
 To improve performance you can
