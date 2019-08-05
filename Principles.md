@@ -3,7 +3,6 @@
 - Dumb Code Smart Structures
 - Null is not an Object
 - Array is not an Object
-- POE - Premature Optimization is Evil
 
 ## SRP - Single Responsibility Principle
 - enables composable features
@@ -44,6 +43,9 @@ A part should be Open for extension, Closed for modification
 
 ## DIP - Dependency Inversion Principle / Inversion of Control
 - https://martinfowler.com/bliki/InversionOfControl.html
+
+## POE - Premature Optimization is Evil
+
 
 # Compare
 - YAGNI vs KISS
