@@ -1,6 +1,6 @@
 Check that every commit respect the following rules:
 
-See [[principles]]
+Use [[principles]] as guide in unknown territory.
 
 # Styles
 - Offensive programming
