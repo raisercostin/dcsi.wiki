@@ -1,5 +1,4 @@
 # Intro
-- Addagio: Premature optimization is the root of all evil. Optimization is done after a bug is filled with proof that the new code is improving the situation. Use a [[profiler]]
 - Dumb Code Smart Structures
 - Null is not an Object
 - Array is not an Object
@@ -19,6 +18,7 @@
 - YAGNI - https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it
 
 ## DRY - Dont Repeat Yourself
+Fix bugs in one place, future reuse and improvements done in one place.
 - http://principles-wiki.net/principles:don_t_repeat_yourself
 
 ## Fail Fast
@@ -32,7 +32,7 @@
 - https://deviq.com/hollywood-principle/
 
 ## OCP - Open Closed Principle
-A part should be Open for extension, Closed for modification
+A part(component, class, api, schema, server) should be Open for extension, Closed for modification
 - https://en.wikipedia.org/wiki/Open/closed_principle
 - http://principles-wiki.net/principles:open-closed_principle?s[]=open&s[]=closed
 - original paper by Uncle Bob - https://www.cs.duke.edu/courses/fall07/cps108/papers/ocp.pdf
@@ -41,11 +41,19 @@ A part should be Open for extension, Closed for modification
 - http://www.oodesign.com/liskov-s-substitution-principle.html and 
 - https://dzone.com/articles/the-liskov-substitution-principle-with-examples
 
-## DIP - Dependency Inversion Principle / Inversion of Control
+## DIP - Dependency Inversion Principle / IoC - Inversion of Control
 - https://martinfowler.com/bliki/InversionOfControl.html
 
 ## POE - Premature Optimization is Evil
+Premature Optimization is the Root of all Evil
+Optimization is done after a bug is filled with proof that the new code is improving the situation. Use a [[profiler]]
+Connected with YAGNI.
 
+# Rules - future Principles?
+- DCSS - Dumb code, smart structures
+- FailFast
+- Elegant Objects
+- Defer Execution - do not compute what is not needed. See functional style.
 
 # Compare
 - YAGNI vs KISS
