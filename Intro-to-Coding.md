@@ -19,6 +19,7 @@ Use principles as guide in unknown territory
   - Add preconditions when interacting with external systems. Otherwise the system should crash (fail fast).
   - https://en.wikipedia.org/wiki/Defensive_programming
   - Use guava Preconditions
+  - see https://www.elegantobjects.org/
 - Functional style
   - top down, focus on input-output parameters (intention) rather than implementation details, TDD
   - non strict, imutable collections
