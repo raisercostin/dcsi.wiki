@@ -141,6 +141,7 @@ public class ExceptionUtils {
 
 ## Resources
 Study more here
+- http://wiki.c2.com/?ExceptionPatterns
 - https://www.loggly.com/blog/logging-exceptions-in-java/
 - https://stackoverflow.com/questions/729379/why-not-use-exceptions-as-regular-flow-of-control
 - https://medium.com/@johnmcclean/when-functional-try-outperforms-try-catch-c44e83ec7939
