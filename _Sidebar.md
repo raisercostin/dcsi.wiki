@@ -84,6 +84,7 @@
       * [[Intro to Debugging]]
       * [[Intro to Profiling]]
       * [[Intro to Code Review]]
+      * [[Intro to Quality]] - code quality, bugs, bug levels, metabugs
     * [[Intro to Functional]]
     * [[Intro to OFM]]
     * [[Intro to Databases]]
