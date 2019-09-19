@@ -54,6 +54,11 @@ Connected with YAGNI.
 - FailFast
 - Elegant Objects
 - Defer Execution - do not compute what is not needed. See functional style.
+- Do not destroy information
+- No Code > Good Code > Incomplete Code > Wrong Code
+  (good information > incomplete information > wrong information)
+- Conservative code (open close principle)
+  Do write code to fix your problem/test and only your problem/test. All the other cases should be "fixed" only if they suffer from that bug.
 
 # Compare
 - YAGNI vs KISS
