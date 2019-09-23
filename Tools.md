@@ -46,9 +46,8 @@ Cleanup
   ```
 
 Analyze Space
-- Wiztree (`scoop install Wiztree`)
-- deprecated
-  - WinDirStat - wiztree is faster
+- Wiztree (`scoop install Wiztree`) - doesn't work on windows mapped drives, but is faster than WinDirStat
+- WinDirStat (works also on windows mapped drives)
 
 PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
 - Windows XP, 7, Vista, 8
