@@ -13,6 +13,7 @@ Performance is a catch all term for a lot of things among:
 - YourKit
 
 # Resources
+- https://stackify.com/java-profilers-3-types/
 - http://zvikico.typepad.com/problog/2008/07/jprofiler-your-java-code-could-be-running-faster-in-under-two-hours.html
 - https://www.ej-technologies.com/products/jprofiler/ide-eclipse.html
 - https://www.ej-technologies.com/download/jprofiler/files
