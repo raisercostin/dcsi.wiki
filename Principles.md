@@ -1,4 +1,4 @@
-There are principles, philosophizes, paradigms, rules of thumb, addagios etc. Some of them applies to the way things are (items and the relationship between them), some of them talk about a process or thinking process (how to move from one state to other)
+There are principles, philosophizes, paradigms, rules of thumb, addagios etc. Some of them applies to the way things are (items and the relationship between them), some of them talk about a process or thinking process (how to move from one state to other). The first are called design principles, the later process principles.
 
 # Intro
 - Dumb Code Smart Structures
