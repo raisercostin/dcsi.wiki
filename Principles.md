@@ -1,3 +1,5 @@
+There are principles, philosophizes, paradigms, rules of thumb, addagios etc. Some of them applies to the way things are (items and the relationship between them), some of them talk about a process or thinking process (how to move from one state to other)
+
 # Intro
 - Dumb Code Smart Structures
 - Null is not an Object
@@ -53,6 +55,7 @@ Connected with YAGNI.
 ## Let it crash
 On software systems in worst case scenario the systems should be able to crash/reboot and continue from where they left.
 - http://web.archive.org/web/20090430014122/http://nplus1.org/articles/a-crash-course-in-failure/
+- https://www.zuehlke.com/blog/en/is-it-safe-to-let-it-crash/
 
 # Rules - future Principles?
 - DCSS - Dumb code, smart structures
