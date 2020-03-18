@@ -1,6 +1,11 @@
 Functional programming teaches some very important development sessions. In top:
 - **lazy evaluation** - deffer computation till the moment is not needed anymore (see iterators, filtering collections, lazy val, functions to compute things, Provider/Supplier/Memoization like objects)
 - **immutable data**
+  - vavr pattern for changing collections (by using AtomicReference)
+    - https://stackoverflow.com/questions/56223825/vavr-set-field-should-be-volatile-atomic-or-declared-other-way
+    - https://stackoverflow.com/questions/44147719/lock-free-atomic-update-to-immutable-map
+  - no need to make protection copies to pass them around
+    - iterators on old data that work
 - **control structures** replacements
   - **try...catch** replaced with **Try** data structure
   - loops **for/while/repeat/until** with **Monads**
