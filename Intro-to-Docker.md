@@ -74,3 +74,4 @@ docker exec -it -u root <myContainerId> bash
 # Resouces
 - http://blog.thoward37.me/articles/where-are-docker-images-stored/
 - https://container.training/intro-fullday.yml.html#7
+- https://docker-curriculum.com/ (hi paul)
