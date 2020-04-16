@@ -51,6 +51,9 @@ A part(component, class, api, schema, server) should be Open for extension, Clos
 Premature Optimization is the Root of all Evil
 Optimization is done after a bug is filled with proof that the new code is improving the situation. Use a [[profiler]]
 Connected with YAGNI.
+[Michael A. Jackson](http://en.wikiquote.org/wiki/Michael_A._Jackson)
+- The First Rule of Program Optimization: Don't do it.
+- The Second Rule of Program Optimization – For experts only: Don't do it yet.
 
 ## Let it crash
 On software systems in worst case scenario the systems should be able to crash/reboot and continue from where they left.
