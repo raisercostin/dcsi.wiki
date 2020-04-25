@@ -1,3 +1,8 @@
+# Java Boundaries
+![](http://blog.vavr.io/content/images/2018/08/language-level.png)
+![](http://blog.vavr.io/content/images/2018/08/build-level.png)
+- http://blog.vavr.io/i-believe-in-java-modules/
+
 # Advice
 - jdk1-jdk7 too old
 - xxxJdk8 - is LTS(long term support) but depends on vendor
