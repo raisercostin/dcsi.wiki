@@ -1,3 +1,5 @@
-
+- data structures
+- algebric data types
+  - http://merrigrove.blogspot.com/2011/12/another-introduction-to-algebraic-data.html
 - shapeless
   - book - https://github.com/underscoreio/shapeless-guide/blob/develop/dist/shapeless-guide.pdf
