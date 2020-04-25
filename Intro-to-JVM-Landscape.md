@@ -1,6 +1,17 @@
 # Java Boundaries
-![](http://blog.vavr.io/content/images/2018/08/language-level.png)
-![](http://blog.vavr.io/content/images/2018/08/build-level.png)
+There are different context/scopes in java. Java9 adds module.
+- block
+- class
+- package
+- module
+- jar
+- war/ear/sar/...
+- classpath
+- maven scopes: compile, runtime, test, optional, provided - https://stackoverflow.com/questions/26975818/what-is-scope-under-dependency-in-pom-xml-for
+- test/app
+- jvm
+
+References
 - http://blog.vavr.io/i-believe-in-java-modules/
 
 # Advice
