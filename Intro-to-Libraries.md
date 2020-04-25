@@ -1,5 +1,28 @@
 # Intro to Libraries
 
+## Must know
+
+### VAVR
+Vavr is a functional collection library. Is inspired by scala but is idiomatic to java.
+![](http://blog.vavr.io/content/images/2019/01/io.vavr-1.0-types-1.png)
+
+- PROS
+  - all collections are monadic: map, flatMap, filter
+  - all collections have fluent interface
+- CONS
+  - none
+
+References
+- 1st Log - The Essence of Vavr One - http://blog.vavr.io/vavr-one-log-01/
+- 2nd Log - Simplifying Vavr - http://blog.vavr.io/vavr-one-log-02/
+- 3rd Log - Purifying the API Surface Area - http://blog.vavr.io/purifying-the-api-surface-area/
+
+- vavr.io - java immutable collections - [[Intro to Functional]]
+  - http://www.vavr.io/vavr-docs/
+  - https://www.baeldung.com/vavr
+
+## Others
+
 ## Standard Java
 - io (File) - 
 - nio (Path) - https://docs.oracle.com/javase/tutorial/essential/io
@@ -81,9 +104,6 @@ There are multiple reactive-stream implementations
 
 ## Others
 - Dependency Injection: spring/guice
-- varv.io - java immutable collections - [[Intro to Functional]]
-  - http://www.vavr.io/vavr-docs/
-  - https://www.baeldung.com/vavr
 - mapstruct - http://mapstruct.org/
 - client app: command line interpretor - CLI
 - suggested by guava - https://github.com/google/guava/wiki/FriendsOfGuava
