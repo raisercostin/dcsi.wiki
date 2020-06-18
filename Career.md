@@ -3,11 +3,12 @@
     - https://www.contzilla.ro/cum-poti-sa-colaborezi-cu-o-persoana-fizica-pe-firma/
     - Servicii platite
       - Employee - Angajat Carte Munca
+        - Internship platit - angajat temporar
       - SRL - Persoana Juridica
       - PFA - Persoana Fizica Autorizata
       - PF - Persoana Fizica
     - Servicii neplatite dar acumulare experienta
-      - Formal Internship
+      - Internship neplatit: Workshop
       - Formal Voluntariat
       - Informal Open Source Projects
     - Cursuri gratuite
