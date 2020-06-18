@@ -1,0 +1,9 @@
+- Colaboration forms
+  - Romania
+    - https://www.contzilla.ro/cum-poti-sa-colaborezi-cu-o-persoana-fizica-pe-firma/
+    - Employee - Angajat Carte Munca
+    - SRL - Persoana Juridica
+    - PFA - Persoana Fizica Autorizata
+    - PF - Persoana Fizica
+  - Others
+- Taxes
