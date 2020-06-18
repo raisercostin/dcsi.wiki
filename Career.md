@@ -11,13 +11,19 @@
       - Formal Voluntariat
       - Informal Open Source Projects
     - Cursuri gratuite
+      - Massive Open Online Courses (MOOCs) - https://en.wikipedia.org/wiki/Massive_open_online_course
+        - edx.org & www.mooc.org
+        - https://www.coursera.org/courses?query=java
       - Bootcamps
-    - Cursuri platite la stat
-      - Cursuri calificare/recalificare
-    - Cursuri platite de corporatii
-      - 
-    - Cursuri platite personal
-      - 
+    - Cursuri platite de calificare/recalificare (get a diploma class)
+      - https://fasttrackit.org/java-live/ - 792€ (891€ cu acreditare)
+      - https://www.jademy.ro/cursuri/java-online-trainer-class/ - 2950RON
+    - Cursuri platite
+      - Oracle
+        - https://blogs.oracle.com/certification/what-does-it-cost-to-get-oracle-certified
+          - self learner - just exams - 490$
+          - course+exam - ILT Course - 5840$
+        - https://education.oracle.com/order-management-cloud/pricing-cloud/product_769
     - Grunt Work in Startups
       - read Slicing Pie
   - Alte state
