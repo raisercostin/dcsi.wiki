@@ -16,8 +16,9 @@
         - https://www.coursera.org/courses?query=java
       - Bootcamps
     - Cursuri platite de calificare/recalificare (get a diploma class)
-      - https://fasttrackit.org/java-live/ - 792€ (891€ cu acreditare)
-      - https://www.jademy.ro/cursuri/java-online-trainer-class/ - 2950RON
+      - https://fasttrackit.org/java-live/ - 792€ (891€ cu acreditare)/72h
+      - https://www.jademy.ro/cursuri/java-online-trainer-class/ - 2950RON/72h
+      - https://www.luxoft-training.ro/cursuri-it/introducere-in-business-analysis/ - 860E/8h
     - Cursuri platite
       - Oracle
         - https://blogs.oracle.com/certification/what-does-it-cost-to-get-oracle-certified
