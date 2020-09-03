@@ -5,8 +5,12 @@ BigO notation is important on understanding when performance should be a concern
 Basically is [[premature optimization|principles#poe---premature-optimization-is-evil]] when the BigO(n) is kept the same (meaning differ by a constant).
 Is not premature optimization when the BigO is changed.
 
-Something to have in mind when [["prematurely optimizing" stuf|principles#poe---premature-optimization-is-evil]] something is the relative magnitude between operations
-![cpu latency](https://rianjs.net/ext/computing-cycles-normalize-to-seconds-latency.png) - see https://swetava.wordpress.com/2018/10/21/latency-numbers-every-programmer-should-know/
+- Something to have in mind when [["prematurely optimizing" stuf|principles#poe---premature-optimization-is-evil]] something is the relative magnitude between operations
+  ![cpu latency](https://rianjs.net/ext/computing-cycles-normalize-to-seconds-latency.png)
+  - see https://swetava.wordpress.com/2018/10/21/latency-numbers-every-programmer-should-know/
+  - https://colin-scott.github.io/personal_website/research/interactive_latency.html
+  - [![](https://i.imgur.com/8LIwV4C.jpeg)](https://imgur.com/8LIwV4C)
+
 
 Performance refers to several aspects that are described well at https://en.wikipedia.org/wiki/Computer_performance
 
