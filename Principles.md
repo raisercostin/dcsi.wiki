@@ -54,6 +54,7 @@ Connected with YAGNI.
 [Michael A. Jackson](http://en.wikiquote.org/wiki/Michael_A._Jackson)
 - The First Rule of Program Optimization: Don't do it.
 - The Second Rule of Program Optimization – For experts only: Don't do it yet.
+
 See also [[Intro-to-Performance]]
 
 ## Let it crash
