@@ -62,5 +62,19 @@ For a longer version go to wikipedia - https://en.wikipedia.org/wiki/Java_versio
     - https://bintray.com/jetbrains/intellij-jdk/openjdk8-windows-x64#files/
     - https://intellij-support.jetbrains.com/hc/en-us/community/posts/205991644-Using-JetBrains-64-bit-Runtime-as-JRE-JDK-on-Windows
 
+# Path vs classpath
+Classpath vs path/file
+
+Locatii resurse
+- path absolut - `/.....`
+  - nu controlezi mediul
+- path relativ
+  - nu controlezi packagingul final: local, multijar classpath, single jar claspath, docker, ....
+- classpath
+  - este fix, decis la compile time
+- path absolut definit de environment variables
+  - PRO - content can be dynamically changed
+  - CONS - must be provided
+
 # Resources
 - https://zeroturnaround.com/rebellabs/developer-productivity-report-2017-why-do-you-use-java-tools-you-use/
