@@ -5,7 +5,7 @@ Read first http://www.catb.org/esr/faqs/smart-questions.html
 1. Investigate for 5 min
    - This will allow you to understand the problem, the involved concepts, how a response should be and eventually will let you discover the solution by yourself.
    - Otherwise you will likely get a
-      - RTFM
+      - RTFM - RTFM is an initialism and internet slang for the expression "read the fucking manual" – typically used to reply to a question that has already been answered in the documentation, user guide, owner's manual, man page, online help, internet forum, software documentation or FAQ etc.
       - http://lmgtfy.com/?q=let+me+google+that+for+you
       - http://LetMeGoogleThatForYou.com/?q=let+me+google+that+for+you
 
