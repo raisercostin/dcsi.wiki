@@ -3,7 +3,7 @@
 
 - How debugging works
   - We have a system that doesn't work properly.
-  - **Doesn't work properly** means that under testing(specific set of steps) the expected result is different than the actual result. Notice here the parts and read more about them at [[Testing]]
+  - **Doesn't work properly** means that under testing(specific set of steps) the expected result is different than the actual result. Notice here the parts and read more about them at [[Testing]], [[Test-Driven-Development]]
     - steps
     - expected result
     - actual result
