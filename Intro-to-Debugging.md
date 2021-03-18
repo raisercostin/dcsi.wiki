@@ -12,6 +12,9 @@
   - With this context debugging means: find the bit that is wrongly created and conclude that the piece of code that created/influenced it is the buggy one. The buggy piece of code is initially the whole system and via **debugging** you're getting closer and closer to the smallest piece of code that is buggy. In the end you should find the one line of code to be blamed (an operation code that should be other operation code).
   - There are at least 3 types of going from buggy-system to buggy-line-of-code:
     - Analyze each line - Traverse entire code base in a specific way:
-      - 
     - Fast Debugging - This type of debugging is based on intuitions on what's most probable cause of the issue
-    - Methodical Debugging (thorough, complete with regard to every detail; not superficial or partial, rigorous, in-depth, exhaustive, minute, detailed, close, meticulous, scrupulous, assiduous, conscientious, painstaking, methodical, careful, sedulous, complete, comprehensive, elaborate, full, intensive, extensive, widespread, sweeping, searching, all-embracing) in romanian (aprofundat, temeinic, complet, detaliat, amănunţit, minuţios, profund, conştiincios, perfect, desăvârşit, total, scrupulos, absolut)
+    - **Methodical Debugging**
+      - terms:
+        - synonims: thorough, complete with regard to every detail; not superficial or partial, rigorous, in-depth, exhaustive, minute, detailed, close, meticulous, scrupulous, assiduous, conscientious, painstaking, methodical, careful, sedulous, complete, comprehensive, elaborate, full, intensive, extensive, widespread, sweeping, searching, all-embracing
+        - sinonime: aprofundat, temeinic, complet, detaliat, amănunţit, minuţios, profund, conştiincios, perfect, desăvârşit, total, scrupulos, absolut
+      - This method assumes knowing what binary search is. What we're doing is a binary search in the execution space (pre-order traversal of the execution tree where each node is a block of code that could execute other blocks) that is a specific tehnique based on the Divide and Conquer (Divide and Impera) general strategy.
