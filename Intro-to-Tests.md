@@ -1,3 +1,33 @@
+# General
+## Causes of Failed Tests
+We investigate a failed test from the most probable cause to least probable
+* most probable
+  * bug in new test input
+  * bug in new test code
+  * bug in new code
+* probable
+  * bug in old test input
+  * bug in old test code
+  * bug in old code
+* improbable
+  * bug in library
+  * bug in Operating System
+  * bug in firmware
+  * bug in hardware
+
+see also [[Test Driven Development]]
+
+# Notes
+- Do not comment tests add @Ignore
+
+# QA
+1. What about testing the tests?
+
+   https://softwareengineering.stackexchange.com/questions/11485/how-to-test-the-tests/11510#11510
+
+# Small Guide to JUnit
+* https://drive.google.com/open?id=0B94RYjKLv-avSGMwTFVyR0JHekk
+
 # Tests
 Type of tests
 - UI - difficult due to lack of semantic inteface, you work with ui widgets, clicks, values
@@ -53,32 +83,3 @@ Type of tests
   * delete existing data from repositories (databases, servers)
   * execute code that is never executed in production
 
-# General
-## Causes of Failed Tests
-We investigate a failed test from the most probable cause to least probable
-* most probable
-  * bug in new test input
-  * bug in new test code
-  * bug in new code
-* probable
-  * bug in old test input
-  * bug in old test code
-  * bug in old code
-* improbable
-  * bug in library
-  * bug in Operating System
-  * bug in firmware
-  * bug in hardware
-
-see also [[Test Driven Development]]
-
-# Notes
-- Do not comment tests add @Ignore
-
-# QA
-1. What about testing the tests?
-
-   https://softwareengineering.stackexchange.com/questions/11485/how-to-test-the-tests/11510#11510
-
-# Small Guide to JUnit
-* https://drive.google.com/open?id=0B94RYjKLv-avSGMwTFVyR0JHekk
