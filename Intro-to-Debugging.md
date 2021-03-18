@@ -11,10 +11,15 @@
   - In practice most probably there are multiple bits that are created wrongly but we focus on finding **any one of them** (we will try to find first in the execution flow but we can't be sure). After we fix any of the bits we can move to second and so on. This means that any system with bugs can be reduced to a system with one bug + a system with the rest of the bugs.
   - With this context debugging means: find the bit that is wrongly created and conclude that the piece of code that created/influenced it is the buggy one. The buggy piece of code is initially the whole system and via **debugging** you're getting closer and closer to the smallest piece of code that is buggy. In the end you should find the one line of code to be blamed (an operation code that should be other operation code).
   - There are at least 3 types of going from buggy-system to buggy-line-of-code:
-    - Analyze each line - Traverse entire code base in a specific way:
-    - Fast Debugging - This type of debugging is based on intuitions on what's most probable cause of the issue
+    - Code Inspection - Traverse entire code base in a specific way:
+      - Change Review - start with latest changes - see and learn to use `git bisect`
+      - Code Review - reviewing is rarely doing deep analysis. The deepest analysis is made when things are created/wrote not on read.
+      - Exhaustive Inspection Analysis
+        - Static Code Analysis - see tools for this but this is undirected bug hunting: the bugs might have a small impact
+        - Exhaustive Human Code Analysis - nobody is doing that except for rocket, aviation and nuclear industries
+    - Fast Debugging - This type of debugging is based on intuitions on what's most probable cause of the issue. See [[where is the bug]]
     - **Methodical Debugging**
       - terms:
-        - synonims: thorough, complete with regard to every detail; not superficial or partial, rigorous, in-depth, exhaustive, minute, detailed, close, meticulous, scrupulous, assiduous, conscientious, painstaking, methodical, careful, sedulous, complete, comprehensive, elaborate, full, intensive, extensive, widespread, sweeping, searching, all-embracing
+        - synonyms: thorough, complete with regard to every detail; not superficial or partial, rigorous, in-depth, exhaustive, minute, detailed, close, meticulous, scrupulous, assiduous, conscientious, painstaking, methodical, careful, sedulous, complete, comprehensive, elaborate, full, intensive, extensive, widespread, sweeping, searching, all-embracing
         - sinonime: aprofundat, temeinic, complet, detaliat, amănunţit, minuţios, profund, conştiincios, perfect, desăvârşit, total, scrupulos, absolut
-      - This method assumes knowing what binary search is. What we're doing is a binary search in the execution space (pre-order traversal of the execution tree where each node is a block of code that could execute other blocks) that is a specific tehnique based on the Divide and Conquer (Divide and Impera) general strategy.
+      - This method assumes knowing what binary search is. What we're doing is a binary search in the execution space (pre-order traversal of the execution tree where each node is a block of code that could execute other blocks) that is a specific technique based on the Divide and Conquer (Divide et Impera) general strategy.
