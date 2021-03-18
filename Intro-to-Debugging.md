@@ -17,7 +17,7 @@
       - Exhaustive Inspection Analysis
         - Static Code Analysis - see tools for this but this is undirected bug hunting: the bugs might have a small impact
         - Exhaustive Human Code Analysis - nobody is doing that except for rocket, aviation and nuclear industries
-    - Fast Debugging - This type of debugging is based on intuitions on what's most probable cause of the issue. See [[Intro-to-Tests|where is the bug]]
+    - Fast Debugging - This type of debugging is based on intuitions on what's most probable cause of the issue. See [[where is the bug?|Intro-to-Tests]]
     - **Methodical Debugging**
       - terms:
         - synonyms: thorough, complete with regard to every detail; not superficial or partial, rigorous, in-depth, exhaustive, minute, detailed, close, meticulous, scrupulous, assiduous, conscientious, painstaking, methodical, careful, sedulous, complete, comprehensive, elaborate, full, intensive, extensive, widespread, sweeping, searching, all-embracing
