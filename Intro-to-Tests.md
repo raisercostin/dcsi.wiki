@@ -100,4 +100,11 @@ Type of tests
     - mock tests are too fragile because they are used usually in a whitebox testing context
     - are more behaviour tests 
   - behavioural testing
+- Testing bad practices
+  - fragile tests
+  - tests that are not working
+  - degenerate tests
+    - small tests that doesn't any value
+- bad tests lead to no test at all
 - Who writes the tests?
+
