@@ -86,3 +86,18 @@ Type of tests
 * Cleanup/Initialize before tests
   * The test must start from **a known** state (not necessary clean)
   * When test finish you want to manually inspect the state
+
+## Advanced
+- Tipuri de teste
+  - regression tests - expected is recorded and later used as reference, good for legacy systems and systems with complex behaviour, ideal for e2e
+  - e2e - end to end tests
+  - whitebox testing
+    - internal testing: depends on the internals of the application, based on **a lot more assumptions**, fragile testing (tests are broken when the internals are changed), the internals are changed more than the contract
+  - blackbox testing
+    - test against **the surface** (api/interface) that is a published contract
+  - fragile testing
+  - mock testing
+    - mock tests are too fragile because they are used usually in a whitebox testing context
+    - are more behaviour tests 
+  - behavioural testing
+- Who writes the tests?
