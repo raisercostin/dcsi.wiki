@@ -103,7 +103,7 @@ Type of tests
 - Testing bad practices
   - fragile tests
   - tests that are not working
-  - degenerate tests
+  - degenerate tests - small ROI (Return Of Investment)
     - small tests that doesn't any value
   - 100% code coverage by tests
     - leads to testing the getters and setters
