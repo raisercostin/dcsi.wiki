@@ -18,7 +18,7 @@ We investigate a failed test from the most probable cause to least probable
 see also [[Test Driven Development]]
 
 # Notes
-- Do not comment tests add @Ignore
+- Do not comment tests add @Disabled(junit5), @Ignore(junit4)
 
 # QA
 1. What about testing the tests?
