@@ -83,4 +83,6 @@ Type of tests
 * Should not
   * delete existing data from repositories (databases, servers)
   * execute code that is never executed in production
-
+* Cleanup/Initialize before tests
+  * The test must start from **a known** state (not necessary clean)
+  * When test finish you want to manually inspect the state
