@@ -105,6 +105,10 @@ Type of tests
   - tests that are not working
   - degenerate tests
     - small tests that doesn't any value
+  - 100% code coverage by tests
+    - leads to testing the getters and setters
+      - https://stackoverflow.com/questions/6197370/should-unit-tests-be-written-for-getter-and-setters
+      - https://medium.com/@mabogert64/the-argument-to-test-your-getters-and-setters-b97a62c285e7
 - bad tests lead to no test at all
 - Who writes the tests?
 
