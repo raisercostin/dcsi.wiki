@@ -37,6 +37,7 @@ Type of tests
        - https://medium.com/@katalon_studio/top-3-selenium-ide-alternatives-for-firefox-chrome-a3c4dd22d86b
 
 # Libraries
+- assertj (facade fluent library to junit5)
 - junit - the stable testing library
   - testng - a more dynamic library
   - junit3
