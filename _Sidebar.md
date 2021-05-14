@@ -50,7 +50,7 @@
         * [[Principles]]
         * [[Technical Debt]]
         * [[Exception Handling]]
-        * [[Refactoring]]
+        * [[Refactoring]] [[Intro to Database Migration]]
         * [[Test Driven Development]]
     * [[Smells]]
       * [[Global State]]
@@ -88,7 +88,7 @@
       * [[Intro to Quality]] - code quality, bugs, bug levels, metabugs
     * [[Intro to Functional]]
     * [[Intro to OFM]]
-    * [[Intro to Databases]]
+    * [[Intro to Databases]] [[Intro to Database Migration]]
     * [[Intro to WebDevelopment]] - tcp, http
     * [[Data Structures]]
       * [[Intro to XML]]
