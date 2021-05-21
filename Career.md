@@ -30,5 +30,5 @@
       - read Slicing Pie
   - Alte state
 - Benefits & Costs
-  ![](https://media-exp1.licdn.com/dms/image/C4D22AQFwbVY5oC5Vww/feedshare-shrink_800/0/1616601626571?e=1623283200&v=beta&t=UOzG1ImMVayVIOLw0VS2Nuibl3NnLe8nVrMjPpbumZk)
+  ![](https://instagram.fotp8-1.fna.fbcdn.net/v/t51.2885-15/fr/e15/s1080x1080/163593696_770200833905102_49326749039294317_n.jpg?tp=1&_nc_ht=instagram.fotp8-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=p3uiqQQWtQ0AX9B3yxB&edm=AP_V10EBAAAA&ccb=7-4&oh=90cafb9c0c9c4345d599c83198cf4958&oe=60ADBFEF&_nc_sid=4f375e)
 - Taxes
