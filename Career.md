@@ -29,4 +29,6 @@
     - Grunt Work in Startups
       - read Slicing Pie
   - Alte state
+- Benefits & Costs
+  ![](https://media-exp1.licdn.com/dms/image/C4D22AQFwbVY5oC5Vww/feedshare-shrink_800/0/1616601626571?e=1623283200&v=beta&t=UOzG1ImMVayVIOLw0VS2Nuibl3NnLe8nVrMjPpbumZk)
 - Taxes
