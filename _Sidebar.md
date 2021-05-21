@@ -1,6 +1,6 @@
 # Table of Contents
   * [[Home]]
-  * [[Career]]
+  * [[Career]], salary, salariu, brut, net
   * [[Tools]]
     * [[Physical Tools|Tools#physical]]
     * [[Environment Tools|Tools#environment]]
