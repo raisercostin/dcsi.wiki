@@ -62,6 +62,15 @@ On software systems in worst case scenario the systems should be able to crash/r
 - http://web.archive.org/web/20090430014122/http://nplus1.org/articles/a-crash-course-in-failure/
 - https://www.zuehlke.com/blog/en/is-it-safe-to-let-it-crash/
 
+## Uniform Access Principle
+> The uniform access principle of computer programming was put forth by Bertrand Meyer (originally in Object-Oriented Software Construction). It states "All services offered by a module should be available through a uniform notation, which does not betray whether they are implemented through storage or through computation".
+- https://martinfowler.com/bliki/UniformAccessPrinciple.html
+- https://www.quora.com/Why-are-getters-and-setters-increasingly-considered-an-anti-pattern-in-programming-circles
+- https://en.wikipedia.org/wiki/Uniform_access_principle
+- Implementation
+  - kotlin - https://kotlinlang.org/docs/properties.html#backing-fields
+  - scala - http://joelabrahamsson.com/learning-scala-part-nine-uniform-access/
+
 # Rules - future Principles?
 - DCSS - Dumb code, smart structures
 - FailFast
