@@ -90,7 +90,7 @@
     * [[Intro to OFM]]
     * [[Intro to Databases]] [[Intro to Database Migration]]
     * [[Intro to WebDevelopment]] - tcp, http
-    * [[Data Structures]]
+    * [[Data Structures]] & money
       * [[Intro to XML]]
       * [[Intro to REST]]
     * [[Intro to Virtualization]]
