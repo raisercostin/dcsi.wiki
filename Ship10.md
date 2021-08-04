@@ -7,3 +7,9 @@ Events Platform
 
 Popcorn Platform
 - https://github.com/revomatico/javaShip2020
+
+# Features
+
+## 2021-August-04
+- [ ] Change Events Platform
+  - [ ] Show facebook events from an existing group
