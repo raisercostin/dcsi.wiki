@@ -113,6 +113,10 @@
   * [[Resources]]
   * [[Project Templates]]
   * Ships
+    * [[Ship10]] - 2021-Aug
+      * https://github.com/revomatico/events-ui
+      * https://github.com/revomatico/java-internship-2019
+      * https://github.com/revomatico/javaShip2020
     * [[Ship 1]] - 2017-May
       * [[Team 1]]
       * [[Backlog 1]]
