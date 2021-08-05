@@ -72,7 +72,7 @@ On software systems in worst case scenario the systems should be able to crash/r
   - scala - http://joelabrahamsson.com/learning-scala-part-nine-uniform-access/
 
 # Rules - future Principles?
-- [[NHS]] - Not Invented Here Syndrome
+- [[NIHS]] - Not Invented Here Syndrome
 - DCSS - Dumb code, smart structures
 - FailFast
 - Elegant Objects
