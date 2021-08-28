@@ -37,6 +37,7 @@
       * [[Exception Handling]]
       * [[Java Try With Resources]]
     * Concepts
+      * [[Code Changes]] refactor, format, eol, bugfix, newfeature
       * [[Convention Over Configuration]]
       * [[Continuous Integration]]
       * [[Continuous Delivery]]
