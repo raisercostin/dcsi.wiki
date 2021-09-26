@@ -1,5 +1,7 @@
 Profiling is the only way you should make performance optimizations. As you remember "premature optimization is the root of all evil" so don't do this till you don't have a working solution that exhibits performance problems.
 
+See also [[Intro To Performance]]
+
 Performance is a catch all term for a lot of things among:
 - Time: Fast/Slow
 - Memory footprint: Big/Small
