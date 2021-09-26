@@ -1,3 +1,8 @@
+# Types
+![](https://aripd.com/assets/img/common/posts/automated-testing-pyramid.webp)
+source https://aripd.com/posts/testing/
+
+# Bug fixing
 There are multiple bugs that can be spotted by only one visible bug (be proactive):
 1. Base Bug - Bugul de fond
 2. Investigation Bug - if investigation took more than 10 seconds (some say minutes) to understand the root cause of the bug.
