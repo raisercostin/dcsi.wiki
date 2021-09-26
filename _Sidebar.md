@@ -83,12 +83,12 @@
         * [[Intro to Python]]
         * [[Intro to Node]] javascript, npm, yarn
     * Phases
+      * [[Intro to Quality]] - code quality, bugs, bug levels, metabugs
+        * [[Intro to Tests]]
       * [[Intro to Coding]] defensive, ofensive, preconditions, postconditions
-      * [[Intro to Tests]]
       * [[Intro to Debugging]]
       * [[Intro to Profiling]], [[Intro to Performance]]
       * [[Intro to Code Review]]
-      * [[Intro to Quality]] - code quality, bugs, bug levels, metabugs
     * [[Intro to Functional]]
     * [[Intro to OFM]]
     * [[Intro to Databases]] [[Intro to Database Migration]]
