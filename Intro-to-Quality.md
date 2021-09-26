@@ -1,4 +1,9 @@
-# Types
+# Taxonomy (Test types)
+- **Load test** - measures the performance of a system under an expected load
+  - See https://aripd.com/posts/testing/ for how
+- **Stress test** - overloads a system in order to find the breaking point
+  - See https://aripd.com/posts/testing/ for how
+
 ![](https://aripd.com/assets/img/common/posts/automated-testing-pyramid.webp)
 source https://aripd.com/posts/testing/
 
