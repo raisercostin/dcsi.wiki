@@ -21,6 +21,18 @@ To improve performance you can
 - microbenchmarking
   - https://www.slideshare.net/ConstantineNosovsky/nosovsky-java-microbenchmarking
 
+# Fundamentals
+- http://blog.paralleluniverse.co/2013/10/16/spaceships2/
+- The C10M problem
+  - http://c10m.robertgraham.com/
+  - http://highscalability.com/blog/2013/5/13/the-secret-to-10-million-concurrent-connections-the-kernel-i.html
+  - https://dirtysalt.github.io/html/the-secret-to-10-million-concurrent-connections.html
+- The C10K problem
+  - https://en.wikipedia.org/wiki/C10k_problem
+  - comparison
+    - https://www.nginx.com/blog/nginx-vs-apache-our-view/
+    - https://greenice.net/apache-vs-nginx-chose-nginx-apache-300-users-case/
+
 # Tools
 - Siege is an open source regression test and benchmark utility https://github.com/JoeDog/siege
 
