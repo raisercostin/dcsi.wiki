@@ -1,5 +1,6 @@
 # Table of Contents
   * [[Home]]
+  * [[Software Books]]
   * [[Career]], salary, salariu, brut, net
   * [[Tools]]
     * [[Physical Tools|Tools#physical]]
