@@ -31,6 +31,7 @@ To improve performance you can
   - comparison
     - https://www.nginx.com/blog/nginx-vs-apache-our-view/
     - https://greenice.net/apache-vs-nginx-chose-nginx-apache-300-users-case/
+  - https://dzone.com/articles/thousands-of-socket-connections-in-java-practical
 - Other references
   - https://web.archive.org/web/20170629162739/http://blog.paralleluniverse.co/2013/10/16/spaceships2/
 
