@@ -83,8 +83,9 @@
         * [[Intro to Python]]
         * [[Intro to Node]] javascript, npm, yarn
     * Phases
-      * [[Intro to Quality]] - code quality, bugs, bug levels, metabugs
+      * [[Intro to Quality]] - QA, Quality Assurance, code quality, bugs, bug levels, metabugs
         * [[Intro to Tests]]
+        * [[Test Driven Development]] TDD
       * [[Intro to Coding]] defensive, ofensive, preconditions, postconditions
       * [[Intro to Debugging]]
       * [[Intro to Profiling]], [[Intro to Performance]]
