@@ -86,7 +86,7 @@
       * [[Intro to Coding]] defensive, ofensive, preconditions, postconditions
       * [[Intro to Tests]]
       * [[Intro to Debugging]]
-      * [[Intro to Profiling]]
+      * [[Intro to Profiling]], [[Intro to Performance]]
       * [[Intro to Code Review]]
       * [[Intro to Quality]] - code quality, bugs, bug levels, metabugs
     * [[Intro to Functional]]
