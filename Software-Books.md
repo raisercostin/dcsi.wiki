@@ -1,0 +1,16 @@
+- learning programming
+  - learning java
+    - L1
+      - https://www.goodreads.com/book/show/25625926-thinking-in-java
+      - https://www.goodreads.com/book/show/105099.Effective_Java_
+      - https://www.goodreads.com/book/show/127931.Java_Puzzler
+    - L2
+      - https://www.goodreads.com/book/show/231282.Java_Performance_Tuning
+      - https://www.goodreads.com/book/show/13227108-java-performance
+    - learning design
+      - https://www.goodreads.com/book/show/44936.Refactoring
+      - https://www.goodreads.com/book/show/44919.Working_Effectively_with_Legacy_Code
+      - https://www.goodreads.com/book/show/3735293-clean-code
+      - https://www.goodreads.com/book/show/179133.Domain_Driven_Design
+    - learning craft
+      - https://www.goodreads.com/book/show/4099.The_Pragmatic_Programmer
