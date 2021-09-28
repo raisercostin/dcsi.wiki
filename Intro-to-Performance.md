@@ -7,7 +7,8 @@ Is not premature optimization when the BigO is changed.
 
 - Something to have in mind when [["prematurely optimizing" stuf|principles#poe---premature-optimization-is-evil]] something is the relative magnitude between operations
   ![cpu latency](https://rianjs.net/ext/computing-cycles-normalize-to-seconds-latency.png)
-  - see https://swetava.wordpress.com/2018/10/21/latency-numbers-every-programmer-should-know/
+  - http://perfsolutions.blogspot.com/2014/05/time-scale-of-system-latencies.html
+  - https://swetava.wordpress.com/2018/10/21/latency-numbers-every-programmer-should-know/
   - https://colin-scott.github.io/personal_website/research/interactive_latency.html
   - https://imgur.com/8LIwV4C
 
