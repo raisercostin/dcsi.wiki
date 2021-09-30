@@ -29,5 +29,9 @@ by Andrew S. Tanenbaum,  David Wetherall - https://www.goodreads.com/book/show/8
   - algorithms - Introduction to Algorithms
 Book by Thomas H. Cormen - https://www.goodreads.com/book/show/108986.Introduction_to_Algorithms
 
+## Help editing this wiki
+- how to add images https://ardalis.com/add-images-easily-to-github/
+  - issue > new > paste image from clipboard > copy the link > cancel issue creation
+
 ## Table of content
 [[_TOC_]]
