@@ -109,3 +109,47 @@ class LombokTest {
 
 ![image](https://user-images.githubusercontent.com/1624467/135443590-ba7f3429-f124-4af6-bc58-e1f77bc1fd09.png)
 
+
+
+
+# Lombok field defaults
+
+When using lombok `@FieldDefaults(level = AccessLevel.PUBLIC, makeFinal = true)` and need to override some default fields it is mandatory to also use the `@Builder.Default` on the targeted fields otherwise the field will not be overridden.
+
+Also in the `lombok.config` file the following setting is needed:
+```
+lombok.anyConstructor.addConstructorProperties=true
+```
+If the `@lombok.NoArgsConstructor` is enabled then the `com.fasterxml.jackson.annotation.JsonCreator` should be added to one of constructors in `onConstructor` configuration
+
+Using lombok-1.18.20, the expexcted behaviour would be achieved as follows:
+
+```
+@Slf4j
+@Value
+@lombok.AllArgsConstructor(access = AccessLevel.PUBLIC, onConstructor_ = { @ConstructorBinding })
+//@lombok.NoArgsConstructor(access = AccessLevel.PRIVATE, force = true)
+//if enabled add com.fasterxml.jackson.annotation.JsonCreator to one of constructors. see onConstructor
+@lombok.With
+@lombok.Builder(toBuilder = true)
+@lombok.Getter(value = AccessLevel.NONE)
+@lombok.Setter(value = AccessLevel.NONE)
+@FieldDefaults(level = AccessLevel.PUBLIC, makeFinal = true)
+@ConfigurationProperties(prefix = "lsports.kafka.preplay")
+public class LsportsKafkaConfig {
+
+  public static LsportsKafkaConfig readPreplayConfig() {
+    return RichConfig.readConfig("classpath:lsports-kafka.conf", "lsports.kafka.preplay",
+      LsportsKafkaConfig.class);
+  }
+
+  public String topic;
+  public String brokerAddress;
+  @Builder.Default
+  public long bufferMemorySize = 26000002;
+  @Builder.Default
+  public long maxRequestSize = 25000002;
+}
+```
+
+![image](https://user-images.githubusercontent.com/1624467/135444253-e76636bf-1618-4fa3-b380-69fb6faa8a7c.png)
