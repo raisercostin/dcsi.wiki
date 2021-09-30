@@ -82,6 +82,7 @@
         * [[Intro to Ruby]]
         * [[Intro to Python]]
         * [[Intro to Node]] javascript, npm, yarn
+    * [[Coding Style]]
     * Phases
       * [[Intro to Quality]] - QA, Quality Assurance, code quality, bugs, bug levels, metabugs
         * [[Intro to Tests]]
