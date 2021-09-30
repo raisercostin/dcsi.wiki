@@ -18,6 +18,15 @@ Random list of things to review. See also [[Coding Style]] and [[Java Coding Sty
   - [ ] `collection.size() >= 1` => `collection.nonEmpty()` or `!collection.isEmpty()`
   - [ ] `collection.size() != 0` => `collection.nonEmpty()` or `!collection.isEmpty()`
   - [ ] `collection.size() > 0` => `collection.nonEmpty()` or `!collection.isEmpty()`
+  - [ ] filtering and counting instead of directly counting will store a collection (what about size() on a iterator?)
+    `collection.filter(predicate).size()` => `collection.count(predicate)`
+    ```
+    public int activeMarketsCount() {
+      return RichIterable.ofVavr(this.markets)
+        .filter(m -> m.isActiveForOffer())
+        .size();
+    }
+    ```
 - ideally lambda expressions that do not need anything from context should be `private static final` fields.
 - json serialization
   - can happen on fields that are `Iterable<T>`
