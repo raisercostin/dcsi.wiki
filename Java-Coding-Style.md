@@ -153,3 +153,19 @@ public class LsportsKafkaConfig {
 ```
 
 ![image](https://user-images.githubusercontent.com/1624467/135444253-e76636bf-1618-4fa3-b380-69fb6faa8a7c.png)
+
+# JPA
+
+- All time fields that are stored in database should be like this. Exceptions should be discussed. (#1784)
+  ```
+  @Column(columnDefinition = "TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP NOT NULL")
+  OffsetDateTime date;
+  ```
+- All database entities should have a created and updated field managed by database
+  ```
+  @Column(columnDefinition = "TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP NOT NULL")
+  OffsetDateTime created;
+  @Column(columnDefinition = "TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP NOT NULL")
+  @UpdateTimestamp
+  OffsetDateTime updated;
+  ```
