@@ -4,3 +4,90 @@
 - CR2: Don't swallow exception. At least log it at trace level
   - java: Worst case scenario for handling is `logger.trace("Swallowed error",ex);`
 - CR3: Don't convert an exception to a message and lose the stacktrace
+
+
+# Advices
+- [ ] always use ConstructorInjection - no object build in phases
+- [ ] combine `Match.Fixture.MatchSettle.MatchStatus` and `Stats` and `TimeStatusCode` and `MatchStatusFromFeed`
+- [ ] on collections 
+  - [ ] do not compare size with zero use isEmpty
+    - bad: `collection.size() == 0`
+      - this will need to create any intermediary collection. (for example will produce entire stream)
+    - good: `collection.isEmpty()`
+      - this will short circuit any collection
+  - [ ] `collection.size() >= 1` => `collection.nonEmpty()` or `!collection.isEmpty()`
+  - [ ] `collection.size() != 0` => `collection.nonEmpty()` or `!collection.isEmpty()`
+  - [ ] `collection.size() > 0` => `collection.nonEmpty()` or `!collection.isEmpty()`
+- json serialization
+  - can happen on fields that are `Iterable<T>`
+  - can happen on fields that are `Iterator<T>` (iterable only once)
+- [ ] log and operations done on log
+  - search `log.debug(` with `+`
+  - sample: `log.debug("feedCache matches premarkets " + livematch.asMap().keySet());`
+- [ ] CPU is 100% from a bug or too many live games
+  - [ ] switch XML processing from jaxb to Jackson
+  - [ ] switch reading collections from java directly to vavr
+    - [ ] convert jaxb to jackson annotations
+    - [ ] add tests for preplayOdds for sports
+- [ ] buffering: from multiple calls to same URL all except the last should be discarded to process only the latest
+- [ ] use json response instead of XML. might be more reliable and uniform
+- [ ] remove conversion between vavr and standard
+  - [ ] asJava
+  - [ ] toJava
+- [ ] `@lombok.ToString` has performance issues because is easy to call toString on objects. `@ToString(onlyExplicitlyIncluded = true)` should be a default. Attention ToString is automatically included for any `@Data`, `@Value` maybe others.
+- [ ] Do not convert java collections to vavr just to iterate once. Use `Iterator.ofAll(...)` that returns a Traversable. If the collection needs to be kept a toStream() can be called that is evaluated lazy.
+- [ ] search `Vavr.list(` and try to use native vavr
+- [ ] fix most `//TODO`
+- [ ] check `ignored update feedTimestamp 2020-12-12T13:47:15Z/hb:6 is older than current 2020-12-12T18:15Z/hb:0`
+- [ ] vavr instead of `collection.filter()` is better to `collection.iterator().filter`. The second doesn't create an intermediate collection
+- [ ] in vavr doing `map/filter/...` operations on the iterator is faster. You can convert it to the desired datastructure very late or at least to stream since you're not sure.
+- [ ] Vavr deserializer converts `java.List` to `Seq` or anything else. For big file is best to keep it native to java. After that we can get iterators to them as needed.
+  - [ ] `Feed` and `*Update` collections are a good candidate for this since they will be just converted to updates and domain
+  - https://www.daniellas.tech/posts/speed-of-stream.html
+- [ ] attention iterator.size will consume it
+- [ ] use `Vavr.sortedIterator`
+  ```
+  /**Having an iterator by sorting we want to get a new iterator not a vavr collection that is more heavy:time & memory.*/
+  public static <T> Iterator<T> sortedIterator(Iterator<T> original, Comparator<T> comparator) {
+    return Iterator.ofAll(original.toJavaStream().sorted(comparator).iterator());
+  }
+  ```
+- [ ] jackson vs gson - https://www.ericdecanini.com/2020/10/13/benchmarking-gson-vs-jackson-vs-moshi-2020/
+- [ ] All money in UX should have two decimals `#.##`
+- [ ] All money in backend as BigDecimal (not double, float, Double, float, Long, long, Integer, int, String)
+- [ ] All time stored as OffsetDateTime (not ZonedDateTime, Local, ... )
+- [ ] In tables standard fields:
+  - id - generated
+  - code - String - business unique id (ideally, not mandatory). Could also be userCode, leagueCode.
+  - created
+  - updated
+  - whom
+- [ ] In Model fields code fields should be prefixed by the type of data for example: userCode, leagueCode, guildCode, sportCode, matchCode
+  - This is translated in json and you don't have the type information
+- [ ] UI should consume `*Model` classes not `*Domain`
+
+# Library Usage
+- [ ] Always use constructor injection. This also solves problems on instantiating hierarchies of objects and checks that they are not having cycles.
+  - For example this will generate a constructor based on the fields that are final or `@NonNull`. The other field will be injected later. Notice also additional constructor.
+    ```
+    @Service
+    @RequiredArgsConstructor(onConstructor_ = @Autowired)
+    @NoArgsConstructor(access = AccessLevel.PRIVATE, force = true)
+    @lombok.experimental.FieldDefaults(makeFinal = true, level = AccessLevel.PRIVATE)
+    public class XUserApi {
+      public final PlayerProfileService playerProfileService1;
+      @org.checkerframework.checker.nullness.qual.NonNull
+      public PlayerProfileService playerProfileService2;
+      PlayerProfileService playerProfileService3; //automatically private final
+      @Autowired
+      @Value("${app.guest.username}")
+      @NonFinal //to not be included in RequiredArgConstructor
+      private String guestUsername;
+      //for tests
+      public XUserApi(String guestUsername, boolean guestAllow) {
+        this();
+        this.guestUsername = guestUsername;
+        this.guestAllow = guestAllow;
+      }
+    }
+    ```
