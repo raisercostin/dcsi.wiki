@@ -7,8 +7,8 @@
 
 
 # Advices
+Random list of things to review. See also [[Coding Style]] and [[Java Coding Style]]
 - [ ] always use ConstructorInjection - no object build in phases
-- [ ] combine `Match.Fixture.MatchSettle.MatchStatus` and `Stats` and `TimeStatusCode` and `MatchStatusFromFeed`
 - [ ] on collections 
   - [ ] do not compare size with zero use isEmpty
     - bad: `collection.size() == 0`
