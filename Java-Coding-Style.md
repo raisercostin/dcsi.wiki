@@ -1,0 +1,111 @@
+# Java
+
+## Lombok, Mapstruct, JPA
+There are some issues when combining these technologies.
+
+
+Advice
+- Do not pass to hibernate `vavr.Seq.asJava()` since the collection is not mutable. Use `vavr.Seq.toJavaList()`
+- The mapper can create objects
+  - forced via constructors instead builder - `@Mapper(config = GotappMapstructConfig.class, builder = @Builder(disableBuilder = true)) public interface InsisMapper {`
+  - using no args constructor
+  - using all args constructor
+
+- This is what we use in `revobet.core.domain.player.BetslipDetail` class
+
+```
+//Lombok & JPA
+// - this sample: https://stackoverflow.com/a/60900881/99248
+// https://stackoverflow.com/questions/34241718/lombok-builder-and-jpa-default-constructor
+
+//Lombok
+//Mandatory in conjunction with JPA: an equal based on fields is not desired
+@lombok.EqualsAndHashCode(onlyExplicitlyIncluded = true)
+//Mandatory in conjunction with JPA: force is needed to generate default values for final fields, that will be overriden by JPA
+@lombok.NoArgsConstructor(access = AccessLevel.PRIVATE, force = true)
+//Hides the constructor to force usage of the Builder.
+@lombok.AllArgsConstructor(access = AccessLevel.PRIVATE)
+@lombok.ToString
+//Good to just modify some values
+@lombok.With
+//Mandatory in conjunction with JPA: Some suggest that the Builder should be above Entity - https://stackoverflow.com/a/52048267/99248
+//Good to be used to modify all values
+@lombok.Builder(toBuilder = true)
+//final fields needed for imutability, the default access to public - since are final is safe 
+@lombok.experimental.FieldDefaults(makeFinal = true, level = AccessLevel.PUBLIC)
+//no getters and setters
+@lombok.Getter(value = AccessLevel.NONE)
+@lombok.Setter(value = AccessLevel.NONE)
+
+//JPA
+@javax.persistence.Entity
+@javax.persistence.Table(name = "BET_SLIP_DETAIL")
+//jpa should use field access 
+@javax.persistence.Access(AccessType.FIELD)
+public class BetSlipDetail {
+  @javax.persistence.Id
+  @javax.persistence.GeneratedValue
+  //Used also automatically as JPA
+  @lombok.EqualsAndHashCode.Include
+  Long id;
+  Long betId;
+  String matchId;
+  String marketCode;
+```
+
+- Adding `@lombok.Builder(toBuilder = true)` will be used by mapstruct but the `@AfterMapping` will need to use the `LeagueUpdate.LeagueUpdateBuilder` lombok generated class. The problem shows up if you want to call some operations on original `LeagueUpdate` class see `validateFromFeed()`:
+```
+  @Deprecated
+  @Mapping(target = "leagueCodeFromFeed", source = "league.id")
+  @Mapping(target = "leagueName", source = "league.name")
+  @Mapping(target = "locationCodeFromFeed", source = "league.country")
+  @Mapping(target = "locationName", source = "league.country")
+  @Mapping(target = "season", source = "league.season")
+  @Mapping(target = "start", source = "league.dateStart")
+  @Mapping(target = "end", source = "league.dateEnd")
+  @Mapping(target = "source", expression = "java(league)")
+  LeagueUpdate toLeague(GSLeague league, @Context GSSport context);
+
+  @AfterMapping
+  default void toLeagueAfter(@MappingTarget /*LeagueUpdate*/LeagueUpdate.LeagueUpdateBuilder leagueUpdate, GSLeague league,
+      @Context GSSport sport) {
+    leagueUpdate.sportCodeFromFeed = sport.id + "";
+    leagueUpdate.sportName = sport.name;
+    leagueUpdate.leagueCodeFromFeed = league.id;
+    //leagueUpdate.validateFromFeed(); - cannot be called on builder
+  }
+```
+
+# lombok with wither
+Also see https://github.com/rzwitserloot/lombok/issues/2150
+
+I'm using lombok-1.18.12.
+I was able to initialize the fields with
+
+```
+class LombokTest {
+  @lombok.Value
+  @lombok.NoArgsConstructor(force = true)
+  @lombok.AllArgsConstructor(access = AccessLevel.PRIVATE)
+  @lombok.With
+  @lombok.Builder(access = AccessLevel.PRIVATE)
+  //@lombok.experimental.FieldDefaults(makeFinal = true, level = AccessLevel.PUBLIC)
+  //@lombok.Getter(value = AccessLevel.NONE)
+  //@lombok.Setter(value = AccessLevel.NONE)
+  public static class Point {
+    @lombok.Builder.Default
+    private final int x = 3;
+    private final int y;
+  }
+
+  @Test
+  void testWithers() {
+    assertThat(new Point().withY(2).toString()).isEqualTo("NodesTest.Point(x=3, y=2)");
+    assertThat(new Point().withX(5).withY(2).toString()).isEqualTo("NodesTest.Point(x=5, y=2)");
+    assertThat(new Point().withX(5).toString()).isEqualTo("NodesTest.Point(x=5, y=0)");
+  }
+}
+```
+
+![image](https://user-images.githubusercontent.com/1624467/135443590-ba7f3429-f124-4af6-bc58-e1f77bc1fd09.png)
+
