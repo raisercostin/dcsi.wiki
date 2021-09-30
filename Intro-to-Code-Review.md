@@ -20,6 +20,16 @@ Random list of things to review. See also [[Coding Style]] and [[Java Coding Sty
   - [ ] `collection.size() > 0` => `collection.nonEmpty()` or `!collection.isEmpty()`
 - json serialization
   - can happen on fields that are `Iterable<T>`
+    ```
+    @AllArgsConstructor
+    @NoArgsConstructor
+    public static class OfferBetslipMarketModel {
+      public String name;
+      public String code;
+      public String marketTypeName;
+      public Iterable<OfferOutcomeModel> outcomeItems;
+    }
+    ```
   - can happen on fields that are `Iterator<T>` (iterable only once)
 - [ ] log and operations done on log
   - search `log.debug(` with `+`
