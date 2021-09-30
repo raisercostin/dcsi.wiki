@@ -18,6 +18,7 @@ Random list of things to review. See also [[Coding Style]] and [[Java Coding Sty
   - [ ] `collection.size() >= 1` => `collection.nonEmpty()` or `!collection.isEmpty()`
   - [ ] `collection.size() != 0` => `collection.nonEmpty()` or `!collection.isEmpty()`
   - [ ] `collection.size() > 0` => `collection.nonEmpty()` or `!collection.isEmpty()`
+- ideally lambda expressions that do not need anything from context should be `private static final` fields.
 - json serialization
   - can happen on fields that are `Iterable<T>`
     ```
