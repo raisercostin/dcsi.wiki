@@ -65,6 +65,7 @@
     * [[Intro to Graphical Design]]
     * [[Intro to Performance]] bigO, algorithm complexity
     * [[Intro to Agile]]
+    * [[Intro to Scripting]]
     * [[Intro to Shell]] execution, environment, registry, powershell, cmd, cmder, linux, bash, ash, csh, zsh, ksh
     * [[Intro to Wiki]]
     * [[Intro to Building]]
