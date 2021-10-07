@@ -1,12 +1,35 @@
 # Best practices
 - Logging systems
-  - javascript app (console.log)
+  - javascript app (`console.log`)
     - useful only for devs that open Development/Debug Console
+    - there is a convention that libraries do not log anything
   - server-side
     - useful for investigation post-factum (after they happened)
     - the server cannot(is not efficient to be restarted) at will (with new debug in it)
     - all clients depend on this server
     - solution: do not delete logging
+- Issues
+  - there are multiple logging libraries
+  - each library can use any of them
+  - hiper efficient: libraries think that they log to their library but this is effiently redirected to the actual library (see http://www.slf4j.org/manual.html)
+- Solutions
+  - we need a common logging library: slf4j 
+    - logging api standard: slf4j
+    - logging library: logback
+  - configure logback for some usage scenarios
+    - configure log in environments
+      - production: `classpath:logback.xml`
+      - development: `classpath:logback.xml`
+      - tests: `classpath:logback-test.xml` (overrides `classpath:logback.xml`)
+
+- Concepts
+  - level
+  - mesajul - splited for performance reasons
+    - format
+    - arguments
+  - category - hierarchical label that can influence the decision to log (ROOT = INFO, org.* = WARN, org.revobet.* = INFO, org.revobet.feed.*=ERROR)
+    - there is an inheritance mecanism for enabling disabling levels
+
 - In java you do not delete the log instructions
 - nu stergi. ai avut nevoie de loguri sa faci codul bun vor avea nevoie si mentainerii de cod
 - problema de performanta e rezolvata prin pasarea de obiecte si nu de concatenare manuala a mesajului
