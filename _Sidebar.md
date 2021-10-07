@@ -106,6 +106,7 @@
     * Admin section
       * [[Intro to Wiki Over Git]]
     * [[Intro to Libraries]] - reactive, reactor, commons, collections, apache, guava, logging, config, time, test, junit, vavr, immutable, lombok, mapping, mapstruct
+      * [[Intro to Logging]]
     * [[Intro to Concurrency]] - thread, parallelism
     * [[Intro to Types]]
     * [[Intro to Layers]] - frontend,ui,ux
