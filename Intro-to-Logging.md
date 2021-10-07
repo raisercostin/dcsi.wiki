@@ -12,6 +12,9 @@
   - there are multiple logging libraries
   - each library can use any of them
   - hiper efficient: libraries think that they log to their library but this is effiently redirected to the actual library (see http://www.slf4j.org/manual.html)
+  - as developer I might not want to see all INFO events
+    - wrong: you might miss important information
+    - if really necessary, temporarly you can put ROOT on WARN.
 - Solutions
   - we need a common logging library: slf4j 
     - logging api standard: slf4j
@@ -21,9 +24,30 @@
       - production: `classpath:logback.xml`
       - development: `classpath:logback.xml`
       - tests: `classpath:logback-test.xml` (overrides `classpath:logback.xml`)
-
+    - configure log locally on a dev machine or override by devops
+      - enable/disable levels from **command line** or **args-files**
+        ```
+        -Dapplog.level=WARN
+        -Dapplog.revobet.level=WARN
+        ```
+     - configure log at runtime
+       - `logback.xml` if outside jvm (by devops) the file can be changed and the change is detected
+         ```
+         14:27:12,832 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - Will scan for changes in [file:/D:/home/raiser/work/revobet-backend/target/classes/logback.xml] 
+         14:27:12,832 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - Setting ReconfigureOnChangeTask scanning period to 10 seconds
+         ```
+       - configure log from `FeatureService` (false -> level high: WARN , true -> level low : DEBUG)
+         ```
+         2021-10-07 14:27:14.193+0300 1836 #INFO  [main           ] Register feature LoggerFeature(debugLogKafkaInternal/null with value [false]. atCompile=[false]  atStart=[None] atRuntime=[None]) - org.jedio.feature.FeatureService.register             (FeatureService.java:19) - 
+         2021-10-07 14:27:14.193+0300 1836 #INFO  [main           ] switchLogger Logger[org.apache.kafka] to INFO                                                                            - org.jedio.feature.FeatureService.change               (LoggerFeature.java:71) - 
+         ```
+         ![image](https://user-images.githubusercontent.com/1624467/136399664-52e74b2b-751b-4fbd-b0d1-b01d5bc8b0b8.png)
+       - configure log from `FeatureService` nu are mod de disable -> revert to defaults
+         - needs to take into consideration inheritance
+         - logging feature to configure exact level or inherited
 - Concepts
-  - level
+  - level - ordered level. Enabling for INFO means also enabling for WARN and ERROR.
+    - recomandari
   - mesajul - splited for performance reasons
     - format
     - arguments
@@ -75,6 +99,12 @@ ok, am inteles principiul, imi setez eu local nivelurile
 - ERROR - something bad happened usually program should stop working
 - WARN - something is bad but we can continue
 - INFO - operation that is not repetitive, low volume
+  - default level in production where you see everything that happens in production that **is not repetitive** or **dependent on a volume**
+  - in production that has INFO enabled: you want to know everything but do not want to affect performance or visibility with a lot of log
+  - examples that should not be on info
+    - users normal usage requests -> dependent on the volume of users/calls per user
+    - jobs(kafka, quartz, etc) that run hourly or often
+      - running something at minute/second level
 - DEBUG - operation that is repeated, high volume
 - TRACE - some gory details
 
