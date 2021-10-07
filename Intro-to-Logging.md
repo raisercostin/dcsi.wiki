@@ -1,4 +1,12 @@
 # Best practices
+- Logging systems
+  - javascript app (console.log)
+    - useful only for devs that open Development/Debug Console
+  - server-side
+    - useful for investigation post-factum (after they happened)
+    - the server cannot(is not efficient to be restarted) at will (with new debug in it)
+    - all clients depend on this server
+    - solution: do not delete logging
 - In java you do not delete the log instructions
 - nu stergi. ai avut nevoie de loguri sa faci codul bun vor avea nevoie si mentainerii de cod
 - problema de performanta e rezolvata prin pasarea de obiecte si nu de concatenare manuala a mesajului
