@@ -4,6 +4,35 @@
 - problema de performanta e rezolvata prin pasarea de obiecte si nu de concatenare manuala a mesajului
 - apoi in java ai si package-ul care da un context logului
 - si poti usor configura ca orice sub un package sa nu mai fie afisat si deci sa nu consume spatiu
+- Clasele au anotarea @Slf4j
+- In loc de anotarea aia ai fi putut scrie cod in clasa private static final Logger logger = LoggerFactory.getLogger(FluxFeed.class);
+- practic fieldul log e definit in felul asta local packageului si clasei in care e
+```
+el e alt log care stie ca contextul e clasa in care e
+
+De-asta tu oricand poti aplica filtre
+
+revobet.* -> warn
+
+revobet.feed.lsports->debug
+
+revobet.controller.* ->info
+
+tu vrei root -> warn
+
+si apoi faci overwrite la packetul tau cu packageulSauClasaDeInteresVlad ->INFO/DEBUG
+
+acum iti zic ce sa-ti configurezi
+
+hai sa le comitem cu modul imediat superior celui care are loguri in acel pachet Astefel incat logul sa fie gol pentru un nou dezvoltator?
+
+Exact cum iti trebuie la development asa raman in cod si asa sunt comise
+
+Filtrarea o face cel ce are nevoie de ea. Nu comiti cod ca poate are unul din viitor nevoie de alta filtrae.
+ok, am inteles principiul, imi setez eu local nivelurile
+```
+
+
 
 # References
 - Best API/contract is slf4j: https://www.slf4j.org/manual.html
