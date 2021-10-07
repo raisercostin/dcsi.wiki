@@ -1,3 +1,11 @@
+# Best practices
+- In java you do not delete the log instructions
+- nu stergi. ai avut nevoie de loguri sa faci codul bun vor avea nevoie si mentainerii de cod
+- problema de performanta e rezolvata prin pasarea de obiecte si nu de concatenare manuala a mesajului
+- apoi in java ai si package-ul care da un context logului
+- si poti usor configura ca orice sub un package sa nu mai fie afisat si deci sa nu consume spatiu
+
+# References
 - Best API/contract is slf4j: https://www.slf4j.org/manual.html
 - Log4j is deprecated and continued by slf4j.
 - A good implementation of slf4j is logback.
