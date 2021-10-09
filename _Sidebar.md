@@ -97,7 +97,7 @@
     * [[Intro to Functional]]
     * [[Intro to OFM]]
     * [[Intro to Databases]] [[Intro to Database Migration]]
-    * [[Advance in Databases]] - optimistic lock, pessimistic lock
+    * [[Advanced in Databases]] - optimistic lock, pessimistic lock
     * [[Intro to WebDevelopment]] - tcp, http
     * [[Data Structures]] & money
       * [[Intro to XML]]
