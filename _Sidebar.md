@@ -105,7 +105,8 @@
     * [[Intro to Virtualization]]
     * Admin section
       * [[Intro to Wiki Over Git]]
-    * [[Intro to Libraries]] - reactive, reactor, commons, collections, apache, guava, logging, config, time, test, junit, vavr, immutable, lombok, mapping, mapstruct
+    * [[Intro to Libraries]] - reactive, reactor, commons, collections, apache, guava, logging, config, time, test, junit, vavr, immutable, lombok, mapping, mapstruct, time, joda
+      * [[Intro to DateTime]]
       * [[Intro to Logging]]
     * [[Intro to Concurrency]] - thread, parallelism
     * [[Intro to Types]]
