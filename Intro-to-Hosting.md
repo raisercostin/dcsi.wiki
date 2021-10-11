@@ -34,6 +34,12 @@ You have two options:
 4. It asks the DNS server to resolve the hostname from **rezolved url** to an IP.
 5. Is doing an http/https request to `http://IP:PORT` with `Request URL: **rezolved url**` added in Http Header. In our case to the IP `46.4.100.49` and `Request URL: http://darzar.com`
 
+## Email
+### Spam
+- email tester https://www.mail-tester.com/
+### Sending
+### Receiving
+
 # References
 - url host: `subdomain.domain.gTLD`
   - gTLD - generic top level domain: com, biz, net, org, ...
