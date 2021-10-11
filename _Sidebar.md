@@ -73,7 +73,7 @@
       * [[Intro to Git]]
       * [[Intro to Maven]]
       * [[Intro to Docker]]
-      * [[Intro to Hosting]] Deploy
+      * [[Intro to Hosting]] Deploy, nameserver, hostname, registrar, ssl, ddns, dns, naked domain, wildcard domain, email, smtp, pop3, imap, DKIM, SPF, spam
       * Language Environments
         * [[Intro to Java]]
         * [[Intro to JVM Landscape]]
