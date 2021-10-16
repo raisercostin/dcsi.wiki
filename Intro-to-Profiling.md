@@ -10,6 +10,11 @@ Performance is a catch all term for a lot of things among:
   - network
   - storage
 
+# Best practices
+- Two types of analysis
+  - instrumentation - you need to filter out methods/packages/libraries that are called a lot of times otherwise this will impact any conclusion
+  - sampling - you don't see the actual number of calls and each time duration but an aggregated sampled effort: `timePerCall*calls`
+
 # Tools
 - JProfiler has the most intuitive hot spot analysis. Unfortunately is poorly integrated with eclipse and is expensive. It has a 14 days evaluation license else.
 - YourKit
