@@ -19,7 +19,7 @@
     * [[Asking for Help]]
     * Aspects
       * [[Security]]
-      * [[Server & Networking]]
+      * [[Server & Networking]] load balancing,
     * [[Principles]]
       * PLS - Principle of Least Surprise
       * SRP - Single Responsibility Principle
