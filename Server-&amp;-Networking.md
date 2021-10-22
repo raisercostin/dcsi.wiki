@@ -1,0 +1,2 @@
+- Load balancing in client
+  - https://etcd.io/docs/v3.5/learning/design-client/
