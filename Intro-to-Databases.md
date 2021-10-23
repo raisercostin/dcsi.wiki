@@ -33,7 +33,9 @@
 - Rapid prototyping
   - h2
     - in memory
-    - file   
+    - file
+- CRUD
+- upsert operation - insert or update
 
 # Database clients
 - Simple
