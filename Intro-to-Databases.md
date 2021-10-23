@@ -57,5 +57,10 @@
       - Hibernate deletes by first fetching entire object - https://stackoverflow.com/questions/13210638/hibernate-delete-query
   - Hibernate - extension of JPA
 
+# Databases
+- postgres
+  - upsert 
+    - https://www.postgresql.org/docs/9.5/sql-insert.html#SQL-ON-CONFLICT
+
 # Resources
 - http://www.h2database.com/html/cheatSheet.html
