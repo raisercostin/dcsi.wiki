@@ -14,6 +14,7 @@
 - transactions
   - database
   - JPA
+    - JPA-2.2 - 2017 - https://download.oracle.com/otndocs/jcp/persistence-2_2-mrel-eval-spec/index.html
   - JTA - cross transactional
 - isolation level
 - see [[Intro to Resource Pooling]]
