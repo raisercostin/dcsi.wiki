@@ -5,6 +5,7 @@
 * [[idiom:Throw Early Catch Late]] - (thanks [[About Lucian]])
 * [[principle~Fail Fast]]
 * Don't use [[Checked Exceptions]] as they are breaking encapsulation. A lot of calling points will know about the Checked Exception.
+* use result, either, option like in https://dev.to/siy/consistent-error-propagation-and-handling-in-java-158j
 
 # Solutions
 ## 1. Wrap In RuntimeException
