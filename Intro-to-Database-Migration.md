@@ -7,7 +7,6 @@
   - real delete
     - the code already executed and didn't noticed (issues) that the column doesn't have the old name
 
-
 # Resources
 - Articles
   - https://www.martinfowler.com/articles/evodb.html
