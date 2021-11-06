@@ -34,6 +34,11 @@
       * Hollywood Principle - Don't call us We call you
       * Tell Don't Ask
     * [[Patterns]] - idioms, best practices, code smells
+    * [[Intro to Problems]] - common problems: cache, logging, config, representing date, time, money
+      * [[Intro to Libraries]] - reactive, reactor, commons, collections, apache, guava, logging, config, time, test, junit, vavr, immutable, lombok, mapping, mapstruct, time, joda, cache, Guava, Caffeine, and cache2k
+      * [[Intro to DateTime]]
+      * [[Intro to Logging]]
+      * [[Intro to Concurrency]] - thread, parallelism
     * [[Java Idioms]]
       * [[Exception Handling]]
       * [[Java Try With Resources]]
@@ -105,10 +110,6 @@
     * [[Intro to Virtualization]]
     * Admin section
       * [[Intro to Wiki Over Git]]
-    * [[Intro to Libraries]] - reactive, reactor, commons, collections, apache, guava, logging, config, time, test, junit, vavr, immutable, lombok, mapping, mapstruct, time, joda
-      * [[Intro to DateTime]]
-      * [[Intro to Logging]]
-    * [[Intro to Concurrency]] - thread, parallelism
     * [[Intro to Types]]
     * [[Intro to Layers]] - frontend,ui,ux
     * [[Intro to Culture]] - teams, psychology, principles, behaviour
