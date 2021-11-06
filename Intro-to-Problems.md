@@ -1,0 +1,3 @@
+- Caching
+  - https://cache2k.org/index.html
+  - guava cache - https://github.com/google/guava/wiki/CachesExplained
