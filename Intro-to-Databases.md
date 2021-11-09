@@ -58,6 +58,8 @@
   - Hibernate - extension of JPA
   - ebean
     - https://github.com/ebean-orm/ebean
+    - https://ebean.io
+    - a fork with avaje ebeanorm - https://mvnrepository.com/artifact/org.avaje.ebeanorm/avaje-ebeanorm/8.1.1
 
 # Databases
 - postgres
