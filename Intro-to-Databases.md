@@ -56,6 +56,8 @@
     - CONS
       - Hibernate deletes by first fetching entire object - https://stackoverflow.com/questions/13210638/hibernate-delete-query
   - Hibernate - extension of JPA
+  - ebean
+    - https://github.com/ebean-orm/ebean
 
 # Databases
 - postgres
