@@ -51,16 +51,17 @@
   - Anorm - scala
     - https://playframework.github.io/anorm/
     - https://github.com/playframework/anorm
+  - ebean
+    - https://github.com/ebean-orm/ebean
+    - https://ebean.io
+    - a fork with avaje ebeanorm - https://mvnrepository.com/artifact/org.avaje.ebeanorm/avaje-ebeanorm/8.1.1
+    - intro: https://www.baeldung.com/ebean-orm
+    - is using JPA annotations but is not an JPA impltementation
 - ORM
   - JPA
     - CONS
       - Hibernate deletes by first fetching entire object - https://stackoverflow.com/questions/13210638/hibernate-delete-query
   - Hibernate - extension of JPA
-  - ebean
-    - https://github.com/ebean-orm/ebean
-    - https://ebean.io
-    - a fork with avaje ebeanorm - https://mvnrepository.com/artifact/org.avaje.ebeanorm/avaje-ebeanorm/8.1.1
-
 # Databases
 - postgres
   - upsert 
