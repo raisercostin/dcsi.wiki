@@ -56,7 +56,7 @@
     - https://ebean.io
     - a fork with avaje ebeanorm - https://mvnrepository.com/artifact/org.avaje.ebeanorm/avaje-ebeanorm/8.1.1
     - intro: https://www.baeldung.com/ebean-orm
-    - is using JPA annotations but is not an JPA impltementation
+    - is using JPA annotations but is not an JPA implementation
 - ORM
   - JPA
     - CONS
