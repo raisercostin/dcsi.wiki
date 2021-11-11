@@ -101,7 +101,7 @@
       * [[Intro to Code Review]]
     * [[Intro to Functional]]
     * [[Intro to OFM]]
-    * [[Intro to Databases]] [[Intro to Database Migration]] ORM, ObjectRelationalMapping, Hibernate, JPA
+    * [[Intro to Databases]] [[Intro to Database Migration]] ORM, ObjectRelationalMapping, Hibernate, JPA, ebeanorm
     * [[Advanced in Databases]] - optimistic lock, pessimistic lock
     * [[Intro to WebDevelopment]] - tcp, http
     * [[Data Structures]] & money
