@@ -1,4 +1,17 @@
 # Java
+## Records
+### java15 and smaller
+Use minimal lombok
+- Lombok's `@Data` and `@Value` generate getters and setters that is a bad practice to have (to add link to argument).
+- Best to use just `@ToString @EqualsAndHashCode` based on the documentation of @Data and @Value:
+  - @Data = Equivalent to @Getter @Setter @RequiredArgsConstructor @ToString @EqualsAndHashCode
+  - @Value= Equivalent to @Getter @FieldDefaults(makeFinal=true, level=AccessLevel.PRIVATE) @AllArgsConstructor @ToString @EqualsAndHashCode
+### Java16
+- Use records
+### Kotlin
+- Use records
+### Scala
+- Use case classes
 
 ## Lombok, Mapstruct, JPA
 There are some issues when combining these technologies.
