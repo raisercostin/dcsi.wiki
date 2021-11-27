@@ -110,7 +110,7 @@
     * [[Intro to Virtualization]]
     * Admin section
       * [[Intro to Wiki Over Git]]
-    * [[Intro to Types]]
+    * [[Intro to Types]] value, record, case class, alias
     * [[Intro to Layers]] - frontend,ui,ux
     * [[Intro to Culture]] - teams, psychology, principles, behaviour
     * [[Intro to 41]] - aboriginal linux, google whitepapers
