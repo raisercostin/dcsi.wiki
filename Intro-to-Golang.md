@@ -1,3 +1,7 @@
-- Official
-  - https://go.dev
-  - https://github.com/golang/go
+- Install on windows
+  - `scoop install go`
+- Resources
+  - Official
+    - https://go.dev
+    - https://github.com/golang/go
+    - tour - https://go.dev/tour/
