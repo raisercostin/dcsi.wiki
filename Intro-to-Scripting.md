@@ -1,3 +1,13 @@
+# Things to try
+- Use go (golang)
+  - PROS
+    - normal typed language
+    - cross platform
+    - compiled executable
+  - CONS
+  - advices
+    - https://www.reddit.com/r/golang/comments/anx4nq/is_go_a_better_replacement_for_lengthy_bash_script/
+
 # Best practices
 - Use a modern shell (bash, zsh)
   - Do not use csh, ksh or other old shell
