@@ -1,10 +1,18 @@
 # Things to try
 - Use go (golang)
+  - practices
+    - use modules instead of path
+      - https://magefile.org/
+      - https://www.reddit.com/r/golang/comments/anx4nq/is_go_a_better_replacement_for_lengthy_bash_script/
+  - landscape
+    - mage - build tool like make in go
   - PROS
     - normal typed language
     - cross platform
     - compiled executable
   - CONS
+  - refs
+    - https://github.com/golang/go
   - advices
     - https://www.reddit.com/r/golang/comments/anx4nq/is_go_a_better_replacement_for_lengthy_bash_script/
 
