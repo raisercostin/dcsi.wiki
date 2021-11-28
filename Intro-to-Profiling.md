@@ -17,6 +17,7 @@ Performance is a catch all term for a lot of things among:
 
 # Tools
 - JProfiler has the most intuitive hot spot analysis. Unfortunately is poorly integrated with eclipse and is expensive. It has a 14 days evaluation license else.
+  - https://www.ej-technologies.com/resources/jprofiler/help/doc/main/memory.html
 - YourKit
 
 # Resources
