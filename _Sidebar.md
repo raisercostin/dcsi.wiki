@@ -85,6 +85,7 @@
         * [[Intro to Scala]]
         * [[Intro to Kotlin]]
         * [[Intro to Javascript]]
+        * [[Intro to Golang]]
         * [[Intro to Ruby]]
         * [[Intro to Python]]
         * [[Intro to Node]] javascript, npm, yarn
