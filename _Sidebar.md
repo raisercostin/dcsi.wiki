@@ -65,6 +65,7 @@
     * [[Intro to Paradigms]] Object Oriented, Functional, Procedural, Asynchronous
     * [[Intro to Logic]]
     * [[Intro to Decision Levels]] : business, financials, domain, product, architecture, high level design, low level design, coding, debugging, quality, roles, stakeholders
+    * [[Intro to Steps]]
     * [[Intro to Software Architecture]]
     * [[Intro to Software Design]]
     * [[Intro to Graphical Design]]
