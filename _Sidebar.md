@@ -86,6 +86,7 @@
         * [[Intro to Scala]]
         * [[Intro to Kotlin]]
         * [[Intro to Javascript]]
+        * [[Intro to Typescript]]
         * [[Intro to Golang]]
         * [[Intro to Ruby]]
         * [[Intro to Python]]
