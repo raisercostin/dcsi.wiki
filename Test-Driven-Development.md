@@ -1,7 +1,7 @@
 ## TDD mantra
-1. break/add a test or merge :D
+1. break/add a test :D
 2. pre-cleanup, pre-design ([[Refactor]] to prepare for new features
-3. fix the test (hack the fix)
+3. fix the test (hack the fix) - cowboy programming
 4. cleanup ([[Refactor]] to reduce [[Technical Debt]])
 5. repeat from 1
 
