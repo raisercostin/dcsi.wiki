@@ -86,7 +86,7 @@
         * [[Intro to Scala]]
         * [[Intro to Kotlin]]
         * [[Intro to Javascript]]
-        * [[Intro to Typescript]]
+        * [[Intro to Typescript]] binding, implicit, explicit, default (global), callsite, lambda, callback, function
         * [[Intro to Golang]]
         * [[Intro to Ruby]]
         * [[Intro to Python]]
