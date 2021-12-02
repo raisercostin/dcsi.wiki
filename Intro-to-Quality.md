@@ -14,9 +14,10 @@ There are multiple bugs that can be spotted by only one visible bug (be proactiv
 3. Similar Bugs - Bugs that occur similarly in other places. The probability is higher if DRY principle is broken. You should search for such places.
 4. Class Bugs - The entire class of similar bugs. For example similar kind of validation or all the NullPointerExceptions that are possible in the entire code. A solution is code review.
 5. Process Bugs - The bug was possible by a bad process or a way of doing things. Introspection analysis can help, following practices and amending ways of doing things to be harder to make mistakes.
-   - Type Constraints
-     - strong typing
-   - Design Constraints
+   - Software Constraints - removal of error prone code/design, see principles
+     - Type Constraints
+       - strong typing
+     - Design Constraints
    - Human rules
 
 Fixing not only the first type of bugs should gradually improve the quality.
