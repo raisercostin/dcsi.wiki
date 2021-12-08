@@ -22,6 +22,7 @@ There are several activities in software development
        - Analysis
        - Publish Specification (and the requirements that supports) - document the speciffcation as an issue task list ?
        - Incorporate feedback from team, and eventually modify requirements and start with analysis again.
+         - The feedback can be perceived as new requirements items added to the problem
   - Low level MVP spec
     - What should be done from a practical viewpoint. What is doable taking into consideration the finite funds, time and knowledge.
   - Low level next stages specs
