@@ -31,3 +31,12 @@ There are several activities in software development
   - MVP design
     - Based on MVP Specification, considering the impact of the Ideal Specification as design forces but keep in mind YAGNI.
 - coding
+
+
+---
+
+```
+spec1 = analysis(req1)
+spec2 = combine(spec1,analysis(req2)) - combine checks any inconsistencies
+spec3 = combine(spec2,analysis(req3)) - combine checks any inconsistencies
+```
