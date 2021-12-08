@@ -19,6 +19,7 @@ There are several activities in software development
   - next stages specs
     - DO not do this. YAGNI.
 - design
+  - **How the system will be constructed** top-down based on **what needs to be done**
   - MVP design
     - Based on MVP Specification, considering the impact of the Ideal Specification as design forces but keep in mind YAGNI.
 - coding
