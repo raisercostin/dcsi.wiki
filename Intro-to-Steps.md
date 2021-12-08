@@ -18,6 +18,7 @@ There are several activities in software development
     - What should be done from a practical viewpoint. What is doable taking into consideration the finite funds, time and knowledge.
   - next stages specs
     - DO not do this. YAGNI.
-- MVP design
-  - Based on MVP Specification, considering the impact of the Ideal Specification as design forces but keep in mind YAGNI.
+- design
+  - MVP design
+    - Based on MVP Specification, considering the impact of the Ideal Specification as design forces but keep in mind YAGNI.
 - coding
