@@ -7,16 +7,16 @@ There are several activities in software development
     - previous work
     - interviews
 - analysis => specification
-  - ideal spec
+  - high level ideal spec
     - How an ideal possible system implementing all requirements (because infinite funds and time) would look like. Not under the hood. How will be used? -> High level specification -> Consistency (forces decision between contradictory things)
      - This is how the ideal system should be.
      - Steps
        - Analysis
        - Publish Specification (and the requirements that supports) - document the speciffcation as an issue task list ?
        - Incorporate feedback from team, and eventually modify requirements and start with analysis again.
-  - MVP spec
+  - Low level MVP spec
     - What should be done from a practical viewpoint. What is doable taking into consideration the finite funds, time and knowledge.
-  - next stages specs
+  - Low level next stages specs
     - DO not do this. YAGNI.
 - design
   - **How the system will be constructed** top-down based on **what needs to be done**
