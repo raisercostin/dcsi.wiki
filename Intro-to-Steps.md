@@ -1,11 +1,19 @@
 There are several activities in software development
 - requirements => list of requirements
   - List of random, unconnected things that might be needed on a topic. Facts desired from the software.
-  - needed
-  - not in scope
+  - dimensions/attributes on each requirement
+    - they must have priority based on impact
+    - needed
+    - not in scope - to be explicit on what is NOT needed
   - sources of information
     - previous work
-    - interviews
+      - other requirements, specs, designs, implementations
+    - interviews with some stakeholders
+      - they are gathered from all stakeholders (everybody that have a saying related to the final product)
+        - payers - who pays for the product
+        - users - who will use the end product
+          - there are multiple roles for the users
+       - users' managers - who think that they will use the product but will not
 - analysis => specification
   - high level ideal spec
     - How an ideal possible system implementing all requirements (because infinite funds and time) would look like. Not under the hood. How will be used? -> High level specification -> Consistency (forces decision between contradictory things)
