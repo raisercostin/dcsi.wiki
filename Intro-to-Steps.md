@@ -1,1 +1,23 @@
-See https://gitlab.com/revomatico/client/revobet/revobet-client-team/-/issues/4219
+There are several activities in software development
+- requirements => list of requirements
+  - List of random, unconnected things that might be needed on a topic. Facts desired from the software.
+  - needed
+  - not in scope
+  - sources of information
+    - previous work
+    - interviews
+- analysis => specification
+  - ideal spec
+    - How an ideal possible system implementing all requirements (because infinite funds and time) would look like. Not under the hood. How will be used? -> High level specification -> Consistency (forces decision between contradictory things)
+     - This is how the ideal system should be.
+     - Steps
+       - Analysis
+       - Publish Specification (and the requirements that supports) - document the speciffcation as an issue task list ?
+       - Incorporate feedback from team, and eventually modify requirements and start with analysis again.
+  - MVP spec
+    - What should be done from a practical viewpoint. What is doable taking into consideration the finite funds, time and knowledge.
+  - next stages specs
+    - DO not do this. YAGNI.
+- MVP design
+  - Based on MVP Specification, considering the impact of the Ideal Specification as design forces but keep in mind YAGNI.
+- coding
