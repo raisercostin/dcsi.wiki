@@ -20,7 +20,7 @@ There are several activities in software development
      - This is how the ideal system should be.
      - Steps
        - Analysis
-       - Publish Specification (and the requirements that supports) - document the speciffcation as an issue task list ?
+       - Publish Specification (and the requirements that supports) - document the specification as an issue task list ?
        - Incorporate feedback from team, and eventually modify requirements and start with analysis again.
          - The feedback can be perceived as new requirements items added to the problem
   - Low level MVP spec
