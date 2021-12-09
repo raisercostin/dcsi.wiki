@@ -10,7 +10,7 @@ Vavr is a functional collection library. Is inspired by scala but is idiomatic t
   - all collections are monadic: map, flatMap, filter
   - all collections have fluent interface
 - CONS
-  - none
+  - heavy (a lot of supporting operations - handling redblack trees for example)
 
 References
 - 1st Log - The Essence of Vavr One - http://blog.vavr.io/vavr-one-log-01/
