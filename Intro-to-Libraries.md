@@ -11,6 +11,7 @@ Vavr is a functional collection library. Is inspired by scala but is idiomatic t
   - all collections have fluent interface
 - CONS
   - heavy (a lot of supporting operations - handling redblack trees for example)
+  - see https://github.com/raisercostin/software-wiki/wiki/Coding-Style#java
 
 References
 - 1st Log - The Essence of Vavr One - http://blog.vavr.io/vavr-one-log-01/
