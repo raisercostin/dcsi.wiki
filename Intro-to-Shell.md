@@ -112,3 +112,5 @@ example
      - https://github.com/asdf-vm/asdf
      - https://danielstrunk.me/blog/2016/asdf-version-manager/
 - see [[Config Java Tools]]
+- basic linux commands
+  - ![image](https://user-images.githubusercontent.com/1624467/145670714-05e840ea-2657-47f9-a13e-cb862967cfe8.png)
