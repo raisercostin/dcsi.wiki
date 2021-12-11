@@ -1,4 +1,5 @@
-
+# Concepts
+- nextTick - https://vuejsdevelopers.com/2019/01/22/vue-what-is-next-tick/
 ### Subscribe - Publish principle
 - https://itnext.io/why-every-beginner-front-end-developer-should-know-publish-subscribe-pattern-72a12cd68d44
 
