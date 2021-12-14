@@ -71,6 +71,15 @@ On software systems in worst case scenario the systems should be able to crash/r
   - kotlin - https://kotlinlang.org/docs/properties.html#backing-fields
   - scala - http://joelabrahamsson.com/learning-scala-part-nine-uniform-access/
 
+## Composition over Inheritance
+> To favor composition over inheritance is a design principle that gives the design higher flexibility. It is more natural to build business-domain classes out of various components than trying to find commonality between them and creating a family tree
+  - other names: composite reuse principle
+  - https://en.wikipedia.org/wiki/Composition_over_inheritance
+  - https://refactoring.guru/replace-inheritance-with-delegation
+  - https://www.matsim.org/docs/devguide/prefer-composition-and-delegation-over-inheritance
+  - https://www.geeksforgeeks.org/delegation-vs-inheritance-java/
+
+
 # Rules - future Principles?
 - [[NIHS]] - Not Invented Here Syndrome
 - DCSS - Dumb code, smart structures
