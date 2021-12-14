@@ -72,9 +72,13 @@ On software systems in worst case scenario the systems should be able to crash/r
   - scala - http://joelabrahamsson.com/learning-scala-part-nine-uniform-access/
 
 ## Composition over Inheritance
-> To favor composition over inheritance is a design principle that gives the design higher flexibility. It is more natural to build business-domain classes out of various components than trying to find commonality between them and creating a family tree
-  - other names: composite reuse principle
+- other names: composite reuse principle
+- articles
   - https://en.wikipedia.org/wiki/Composition_over_inheritance
+    > To favor composition over inheritance is a design principle that gives the design higher flexibility. It is more natural to build business-domain classes out of various components than trying to find commonality between them and creating a family tree
+    > Composition relation is more flexible as it may be changed on runtime, while sub-typing relations are static and need recompilation in many languages.
+    > Some languages, notably Go,and Rust use type composition exclusively.[4]
+    > see also composition helpers for each language
   - https://refactoring.guru/replace-inheritance-with-delegation
   - https://www.matsim.org/docs/devguide/prefer-composition-and-delegation-over-inheritance
   - https://www.geeksforgeeks.org/delegation-vs-inheritance-java/
