@@ -1,3 +1,5 @@
+- Generator functions
+  - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function*
 - Promises & async-await
   - https://blog.bitsrc.io/keep-your-promises-in-typescript-using-async-await-7bdc57041308
 - Error handling
