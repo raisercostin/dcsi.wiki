@@ -1,3 +1,7 @@
+- Promises & async-await
+  - https://blog.bitsrc.io/keep-your-promises-in-typescript-using-async-await-7bdc57041308
+- Error handling
+  - https://www.toptal.com/nodejs/node-js-error-handling
 - callsite & binding
   - binding types: implicit, explicit, default (global)
   - lambda(that stores the callsite) vs function reference/callback (that doesn't store the callsite)
