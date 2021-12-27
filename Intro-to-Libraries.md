@@ -82,6 +82,8 @@ There are multiple reactive-stream implementations
 - http://javaeeconfig.blogspot.ro/2014/08/overview-of-existing-configuration.html
 - compare & samples
   - https://medium.com/@hussachai/configurations-are-you-doing-it-wrong-e4ea2672a4a9
+- https://github.com/Netflix/archaius/wiki/Features
+
 ## Working with time
 - `java3` - `java7`
   - use `joda-time` library: 
