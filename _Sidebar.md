@@ -117,7 +117,7 @@
     * [[Intro to Layers]] - frontend,ui,ux
     * [[Intro to Culture]] - teams, psychology, principles, behaviour
     * [[Intro to 41]] - aboriginal linux, google whitepapers
-    * [[Intro to Security]] - ssl, handshake, tsl, https, basic auth
+    * [[Intro to Security]] - ssl, handshake, tsl, https, basic auth, tokens, refresh, jwt tokens
   * Advanced
     * [[Advanced Java]]
     * [[Circuit Breaker]], retry, bulkhead, RateLimit, resilience
