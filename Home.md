@@ -8,6 +8,9 @@ See [more tools at github.com marketplace](https://github.com/marketplace) and [
 This is the 4th practice session from September 2017
 
 ## Resources
+- presentations
+  - [Basics of Computer Security](https://drive.google.com/drive/folders/0B4xJ6jT06hywTkphbnlzSllPOTA)
+  - [Crash Course on Dev](https://docs.google.com/presentation/d/1hNr-M8HO-XaX1WuUxEnpwqCpdz-0Hzz95aEq2i8W4OA/present)
 - private chat on slack - https://dcsi-team.slack.com
 - working space
   - this wiki - https://github.com/raisercostin/dcsi.wiki.git
