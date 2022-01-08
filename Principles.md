@@ -95,7 +95,11 @@ On software systems in worst case scenario the systems should be able to crash/r
   (good information > incomplete information > wrong information)
 - Conservative code (open close principle)
   Do write code to fix your problem/test and only your problem/test. All the other cases should be "fixed" only if they suffer from that bug.
-
+- Demeter Law
+  - PRO
+    - https://en.wikipedia.org/wiki/Law_of_Demeter
+  - CONS
+    - https://www.tedinski.com/2018/12/18/the-law-of-demeter.html
 # Compare
 - YAGNI vs KISS
   - https://stackoverflow.com/questions/25999724/whats-the-difference-between-principles-yagni-and-kiss
