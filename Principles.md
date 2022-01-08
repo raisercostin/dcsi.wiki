@@ -96,6 +96,7 @@ On software systems in worst case scenario the systems should be able to crash/r
 - Conservative code (open close principle)
   Do write code to fix your problem/test and only your problem/test. All the other cases should be "fixed" only if they suffer from that bug.
 - Demeter Law
+   - Parallel: E suficient sa se inteleaga ce inseamna Law of Demeter si impactul asupra designului. Exista forte care complica designul. Exista forte care il simplifica. Daca suntem constienti putem lua decizii mai bune. O paralela ar fi un sistem in care ai masina, jenti, cauciuc, vintil si aer/azot. Daca doar ca sa schimbi din aer in azot trebuie sa schimbi masina sau jentile … ai cam incalcat law of demeter.
   - PRO
     - https://en.wikipedia.org/wiki/Law_of_Demeter
   - CONS
