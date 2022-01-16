@@ -110,5 +110,6 @@ There are multiple reactive-stream implementations
 - Dependency Injection: spring/guice
 - mapstruct - http://mapstruct.org/
 - client app: command line interpretor - CLI
+  - https://argparse4j.github.io/
 - suggested by guava - https://github.com/google/guava/wiki/FriendsOfGuava
 - standard java - https://docs.oracle.com/javase/tutorial/
