@@ -1,5 +1,5 @@
 # Concepts
-- authentication vs authorization
+- authentication vs authorization - https://auth0.com/intro-to-iam/authentication-vs-authorization/
   - **Authentication** is the process of confirming the identity of a user or a device (i.e., an entity) by showing "credentials"/"factors":
     - presenting a hard to fake object: ID, passport, papers, sigil, ring, badge
     - you own a device (like a mobile phone so you can receive an SMS with a code)
@@ -8,19 +8,19 @@
       - some tokes printed (like in two factor auth where you generate a list)
       - responding questions about your account (bank) your history(windows asking your pet name)
   - **Authorization** refers to the process of verifying what resources entities (users or devices) can access, or what actions they can perform, i.e., their access rights.
-  - https://auth0.com/intro-to-iam/authentication-vs-authorization/
-- security tokens
-  - ![](https://images.ctfassets.net/cdy7uua7fh8z/3sf7RRsy81bt3zcXMnHUSe/2171fdab4ffeb0987c329aa897038abc/rt-and-at.png)
-  - Access tokens are issued to third-party clients by an authorization server with the approval of the resource owner. The client uses the access token to access the protected resources hosted by the resource server.
-  - Refresh Tokens are credentials used to obtain access tokens. Refresh tokens are issued to the client by the authorization server and are used to obtain a new access token when the current access token becomes invalid or expires, or to obtain additional access tokens with identical or narrower scope.
-    - https://auth0.com/learn/refresh-tokens/
-  - https://auth0.com/docs/security/tokens
-  - https://developer.okta.com/blog/2020/12/21/beginners-guide-to-jwt
-  - https://openid.net/specs/openid-connect-core-1_0.html#OfflineAccess
-  - https://stackoverflow.com/questions/38986005/what-is-the-purpose-of-a-refresh-token
-  - https://www.rfc-editor.org/rfc/rfc6749#section-1.4
-  - http://www.ietf.org/mail-archive/web/oauth/current/msg06687.html
-  - https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
+    - usually authorization is handled by tickets/security tokens.
+    - security tokens
+      - ![](https://images.ctfassets.net/cdy7uua7fh8z/3sf7RRsy81bt3zcXMnHUSe/2171fdab4ffeb0987c329aa897038abc/rt-and-at.png)
+      - Access tokens are issued to third-party clients by an authorization server with the approval of the resource owner. The client uses the access token to access the protected resources hosted by the resource server.
+      - Refresh Tokens are credentials used to obtain access tokens. Refresh tokens are issued to the client by the authorization server and are used to obtain a new access token when the current access token becomes invalid or expires, or to obtain additional access tokens with identical or narrower scope.
+        - https://auth0.com/learn/refresh-tokens/
+      - https://auth0.com/docs/security/tokens
+      - https://developer.okta.com/blog/2020/12/21/beginners-guide-to-jwt
+      - https://openid.net/specs/openid-connect-core-1_0.html#OfflineAccess
+      - https://stackoverflow.com/questions/38986005/what-is-the-purpose-of-a-refresh-token
+      - https://www.rfc-editor.org/rfc/rfc6749#section-1.4
+      - http://www.ietf.org/mail-archive/web/oauth/current/msg06687.html
+      - https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
 - PKI - Public Key Infrastructure
 
 # Tools
