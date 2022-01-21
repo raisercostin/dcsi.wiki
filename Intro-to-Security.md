@@ -1,11 +1,12 @@
 # Concepts
 - authentication vs authorization
-  - Authentication is the process of confirming the identity of a user or a device (i.e., an entity) by showing "credentials"
+  - Authentication is the process of confirming the identity of a user or a device (i.e., an entity) by showing "credentials"/"factors":
     - presenting a hard to fake object: ID, passport, papers, sigil, ring, badge
     - you own a device (like a mobile phone so you can receive an SMS with a code)
     - showing the system that you know something
       - username and password
       - some tokes printed (like in two factor auth where you generate a list)
+      - responding questions about your account (bank) your history(windows asking your pet name)
   - https://auth0.com/intro-to-iam/authentication-vs-authorization/
 - security tokens
   - ![](https://images.ctfassets.net/cdy7uua7fh8z/3sf7RRsy81bt3zcXMnHUSe/2171fdab4ffeb0987c329aa897038abc/rt-and-at.png)
