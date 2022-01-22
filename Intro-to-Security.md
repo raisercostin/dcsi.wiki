@@ -25,12 +25,15 @@
       - http://www.ietf.org/mail-archive/web/oauth/current/msg06687.html
       - [refresh-tokens-what-are-they-and-when-to-use-them][tokens-diagram]
   - types of tokens
-    - some are following JSON Web Token (JWT) standard - https://jwt.io/introduction
+    - JWT - JSON Web Token - https://jwt.io/introduction
       - JSON Web Token (JWT) - https://datatracker.ietf.org/doc/html/rfc7519
       - JSON Web Token Best Current Practices - https://datatracker.ietf.org/doc/html/rfc8725
       - claims - statements about an entity (typically, the user) and additional data
-
-    - assignments - https://www.iana.org/assignments/jwt/jwt.xhtml
+        - registered claims - iss (issuer), exp (expiration time), sub (subject), aud (audience), see rfc7519
+        - public claims - https://www.iana.org/assignments/jwt/jwt.xhtml
+        - private claims - rest
+    - SWT - Simple Web Tokens - can only be symmetrically signed by a shared secret using the HMAC algorithm
+    - SAML - Security Assertion Markup Language Tokens - xml
 - PKI - Public Key Infrastructure
 
 [tokens-diagram]: https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
