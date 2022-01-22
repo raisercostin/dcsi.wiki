@@ -10,7 +10,7 @@
   - **Authorization** refers to the process of verifying what resources entities (users or devices) can access, or what actions they can perform, i.e., their access rights.
     - usually authorization is handled by tickets/security tokens.
     - security tokens
-      - <img src="https://images.ctfassets.net/cdy7uua7fh8z/3sf7RRsy81bt3zcXMnHUSe/2171fdab4ffeb0987c329aa897038abc/rt-and-at.png" width="200"> ([from][1]) 
+      - <img src="https://images.ctfassets.net/cdy7uua7fh8z/3sf7RRsy81bt3zcXMnHUSe/2171fdab4ffeb0987c329aa897038abc/rt-and-at.png" width="200"> ([from][tokens-diagram]) 
       - oauth2 uses access and refresh tokens that are opaque
       - oidc (open id connect) uses ID tokens that contain identity data
       - **Access tokens** are issued to third-party clients by an authorization server with the approval of the resource owner. The client uses the access token to access the protected resources hosted by the resource server.
@@ -23,7 +23,7 @@
       - https://stackoverflow.com/questions/38986005/what-is-the-purpose-of-a-refresh-token
       - https://www.rfc-editor.org/rfc/rfc6749#section-1.4
       - http://www.ietf.org/mail-archive/web/oauth/current/msg06687.html
-      - [1]: https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/ refresh-tokens-what-are-they-and-when-to-use-them
+      - [tokens-diagram][tokens-diagram] [tokens-diagram]: https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
   - types of tokens
     - some are following JSON Web Token (JWT) standard - https://jwt.io/introduction
 - PKI - Public Key Infrastructure
