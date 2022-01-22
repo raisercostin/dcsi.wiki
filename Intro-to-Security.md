@@ -23,10 +23,12 @@
       - https://stackoverflow.com/questions/38986005/what-is-the-purpose-of-a-refresh-token
       - https://www.rfc-editor.org/rfc/rfc6749#section-1.4
       - http://www.ietf.org/mail-archive/web/oauth/current/msg06687.html
-      - [tokens-diagram][tokens-diagram] [tokens-diagram]: https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
+      - [refresh-tokens-what-are-they-and-when-to-use-them][tokens-diagram]
   - types of tokens
     - some are following JSON Web Token (JWT) standard - https://jwt.io/introduction
 - PKI - Public Key Infrastructure
+
+[tokens-diagram]: https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
 
 # Tools
 - https://jwt.io/ online token decoding
