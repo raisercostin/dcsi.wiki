@@ -38,6 +38,16 @@
 
 [tokens-diagram]: https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
 
+# Implementation spec
+- [ ] The server should report that the **access token expired** (now it just fails with 500 - `Failed to create XUserInfo from token` caused by `Token is not active` )
+- [x] The client should use it's refresh token to get a new access token
+- [ ] strategies to get new access token **from best to worst**
+  1. [ ] client decodes jwt token and find outs the expiration moment
+  2. [ ] server returns 401 - upon the expiration message returned by server with 401 - https://stackoverflow.com/questions/8855297/token-expired-json-rest-api-error-code
+  3. [x] client has an expiration policy - automatically via a configurable timeout in client
+     - is already implemented like that but we should let the authorization server to decide the expiration policy that will be used to set the expiration inside **jwt token**
+  4. [ ] client uses refresh token - the server could return a new access token directly => only if it receives a refresh token => but this is a bad practice
+
 # Tools
 - https://jwt.io/ online token decoding
 - https://token.dev/
