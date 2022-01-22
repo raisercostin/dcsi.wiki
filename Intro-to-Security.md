@@ -26,6 +26,11 @@
       - [refresh-tokens-what-are-they-and-when-to-use-them][tokens-diagram]
   - types of tokens
     - some are following JSON Web Token (JWT) standard - https://jwt.io/introduction
+      - JSON Web Token (JWT) - https://datatracker.ietf.org/doc/html/rfc7519
+      - JSON Web Token Best Current Practices - https://datatracker.ietf.org/doc/html/rfc8725
+      - claims - statements about an entity (typically, the user) and additional data
+
+    - assignments - https://www.iana.org/assignments/jwt/jwt.xhtml
 - PKI - Public Key Infrastructure
 
 [tokens-diagram]: https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
