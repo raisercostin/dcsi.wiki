@@ -11,8 +11,11 @@
     - usually authorization is handled by tickets/security tokens.
     - security tokens
       - ![](https://images.ctfassets.net/cdy7uua7fh8z/3sf7RRsy81bt3zcXMnHUSe/2171fdab4ffeb0987c329aa897038abc/rt-and-at.png)
-      - Access tokens are issued to third-party clients by an authorization server with the approval of the resource owner. The client uses the access token to access the protected resources hosted by the resource server.
-      - Refresh Tokens are credentials used to obtain access tokens. Refresh tokens are issued to the client by the authorization server and are used to obtain a new access token when the current access token becomes invalid or expires, or to obtain additional access tokens with identical or narrower scope.
+      - oauth2 uses access and refresh tokens that are opaque
+      - oidc (open id connect) uses ID tokens that contain identity data
+      - **Access tokens** are issued to third-party clients by an authorization server with the approval of the resource owner. The client uses the access token to access the protected resources hosted by the resource server.
+        - some are following JSON Web Token (JWT) standard - https://jwt.io/introduction
+      - **Refresh Tokens** are credentials used to obtain access tokens. Refresh tokens are issued to the client by the authorization server and are used to obtain a new access token when the current access token becomes invalid or expires, or to obtain additional access tokens with identical or narrower scope.
         - https://auth0.com/learn/refresh-tokens/
       - https://auth0.com/docs/security/tokens
       - https://developer.okta.com/blog/2020/12/21/beginners-guide-to-jwt
