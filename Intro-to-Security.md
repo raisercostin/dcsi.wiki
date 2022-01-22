@@ -10,7 +10,7 @@
   - **Authorization** refers to the process of verifying what resources entities (users or devices) can access, or what actions they can perform, i.e., their access rights.
     - usually authorization is handled by tickets/security tokens.
     - security tokens
-      - <img src="https://images.ctfassets.net/cdy7uua7fh8z/3sf7RRsy81bt3zcXMnHUSe/2171fdab4ffeb0987c329aa897038abc/rt-and-at.png" width="200"> ([from][tokens-diagram]) 
+      - <img src="https://images.ctfassets.net/cdy7uua7fh8z/3sf7RRsy81bt3zcXMnHUSe/2171fdab4ffeb0987c329aa897038abc/rt-and-at.png" width="300"> ([from][tokens-diagram]) - In the diagram above, SPA = Single-Page Application; AS = Authorization Server; RS = Resource Server; AT = Access Token; RT = Refresh Token.
       - oauth2 uses access and refresh tokens that are opaque
       - oidc (open id connect) uses ID tokens that contain identity data
       - **Access tokens** are issued to third-party clients by an authorization server with the approval of the resource owner. The client uses the access token to access the protected resources hosted by the resource server.
