@@ -43,6 +43,7 @@
 There are a lot of discussions related to what to do with access and refresh token.
 The latest and clearest explanations I found are at 
 - https://pragmaticwebsecurity.com/articles/oauthoidc/refresh-token-protection-implications.html
+- https://auth0.com/docs/secure/tokens/refresh-tokens#for-single-page-apps
 
 It looks like there is convergence on the fact that:
 - both reach the client app (browser)
