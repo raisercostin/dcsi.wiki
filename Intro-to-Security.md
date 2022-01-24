@@ -19,7 +19,11 @@
         - https://auth0.com/learn/refresh-tokens/
       - **Access Tokens vs Refresh Tokens**
         - It looks like the essential distinction between them (in 2021) is that **Refresh Tokens are revokable**. For this reason they are not so efficient to be obtained (think numberOfUsers multiplied by numberOfCallsPerSecond) and they behave like session tokens that must be maintained and distributed. This state support revocability: you can delete all existing sessions for a user or for all users and force a complete re-authentication if in doubt. Meanwhile the access tokens can be checked on the spot (with a lesser network effort) but they plant a non-revokable window that must be as short as possible.
-        - https://mailarchive.ietf.org/arch/msg/oauth/vSmJ0zjQzZFjeFbRz_qpvjfpAeU/
+        - The initial difference (2007-2014ish?) was in the fact that refresh tokens where laying in a backend server that needed to do actions in background on behalf of a user. The refresh token in that case was safer and couldn't be stolen by a client app and was paired also with a client id and client secret.
+        - The best analysis on topic are
+          - https://pragmaticwebsecurity.com/articles/oauthoidc/refresh-token-protection-implications.html
+          - and https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
+          - https://mailarchive.ietf.org/arch/msg/oauth/vSmJ0zjQzZFjeFbRz_qpvjfpAeU/
       - https://auth0.com/docs/security/tokens
       - https://developer.okta.com/blog/2020/12/21/beginners-guide-to-jwt
       - https://openid.net/specs/openid-connect-core-1_0.html#OfflineAccess
