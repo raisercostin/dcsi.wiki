@@ -24,13 +24,21 @@
           - https://pragmaticwebsecurity.com/articles/oauthoidc/refresh-token-protection-implications.html
           - and https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
           - https://mailarchive.ietf.org/arch/msg/oauth/vSmJ0zjQzZFjeFbRz_qpvjfpAeU/
-      - https://auth0.com/docs/security/tokens
-      - https://developer.okta.com/blog/2020/12/21/beginners-guide-to-jwt
-      - https://openid.net/specs/openid-connect-core-1_0.html#OfflineAccess
-      - https://stackoverflow.com/questions/38986005/what-is-the-purpose-of-a-refresh-token
-      - https://www.rfc-editor.org/rfc/rfc6749#section-1.4
-      - http://www.ietf.org/mail-archive/web/oauth/current/msg06687.html
-      - [refresh-tokens-what-are-they-and-when-to-use-them][tokens-diagram]
+      - Maybe we should switch the talk to **Revokable Tokens** vs **NonRevokable Tokens**
+        - **Revokable Tokens** - tokens that must be checked with authorization server, could be chained (see RTR - refresh token rotation), can be used to create **NonRevokable Tokens**
+          - can be long lived but that depends on how often the user must be bothered with credentials (username/password) to get a new one
+          - can be invalidated on RTR or any other suspect behaviour
+        - **NonRevokable Tokens** - tokens that are self contained and do not need to be checked with authorization server
+          - are useful for big data, distributed servers/api calls to scale horizontally
+          - should be short lived
+      - References about tokens
+        - https://auth0.com/docs/security/tokens
+        - https://developer.okta.com/blog/2020/12/21/beginners-guide-to-jwt
+        - https://openid.net/specs/openid-connect-core-1_0.html#OfflineAccess
+        - https://stackoverflow.com/questions/38986005/what-is-the-purpose-of-a-refresh-token
+        - https://www.rfc-editor.org/rfc/rfc6749#section-1.4
+        - http://www.ietf.org/mail-archive/web/oauth/current/msg06687.html
+        - [refresh-tokens-what-are-they-and-when-to-use-them][tokens-diagram]
   - types of tokens
     - JWT - JSON Web Token - https://jwt.io/introduction
       - JSON Web Token (JWT) - https://datatracker.ietf.org/doc/html/rfc7519
