@@ -39,14 +39,61 @@
 [tokens-diagram]: https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
 
 # Implementation spec
+## Analysis2
+There are a lot of discussions related to what to do with access and refresh token.
+The latest and clearest explanations I found are at 
+- https://pragmaticwebsecurity.com/articles/oauthoidc/refresh-token-protection-implications.html
+
+It looks like there is convergence on the fact that:
+- both reach the client app (browser)
+- refresh token should be sent only when a new access token is needed and only to the authorization server (so a specific path if is the same server)
+- they could be stored in memory, cookies or storage (but will be accessible from javascript)
+  - in memory is the most secure but they are lost when tab/browser is closed
+  - as cookies - if used as cookies the client code doesn't need to know anything
+    - **httpOnly** cookies to limit their use
+    - refresh token should be only for authorization server and specific path
+  - you must be careful to the javascript that you have
+- if used as local storage the client must intercept calls and add them to header as **Bearer** tokens.
+- Initially RefreshTokens where released to backend servers to be able to access resources on behalf of the user. But the backends were more secure. When used in browser they must be used with RTR.
+
+Additional hints:
+- **Refresh Token Rotation (RTR)** you could minimise the steal and use of refresh tokens by chaining them one after another. whenever someone wants to fork your chain you will discover by having an invalidated refresh token that will force a complete reauthentication
+  - a refresh token should be used only once when a new refresh token is generated
+  - when a bad refresh token is used all refresh tokens could be invalidated and the user forced to reauthenticate on all devices
+
+## Analysis1
+In connection with #4295 . Now that the authorization token verification is done, after 1min, the token will expire.
 - [ ] The server should report that the **access token expired** (now it just fails with 500 - `Failed to create XUserInfo from token` caused by `Token is not active` )
 - [x] The client should use it's refresh token to get a new access token
+  - [ ] current implementation (@maku2 ) returns only the access token while ignores refresh token.
+    - From here https://auth0.com/docs/secure/tokens/refresh-tokens/get-refresh-tokens I deduce that both can be returned to the client app:
+      - Access token will be used to call the resource server (in our case the backend server but all urls) - and it will be checked fast without further presure on the authorization server (keycloak)
+      - Refresh token will be used to call the authorization server (in our case the backend server getAccess tokens) - and it will be slower since will translate into a call to the authorization serve (keycloak) and could also lead to a reauthentication
+    - Anyway **both** are needed in the client, otherwise we will need a "session" mechanism in the intermediate layer that will create a 3rd token: session token and will keep in memory the connection between refresh token and session token.
 - [ ] strategies to get new access token **from best to worst**
+  - These strategies are analyzed extensively in oauth and are named **authorization flows**.
+  - See more references on refresh vs access tokens
+  - Considered Strategies/Options/Flows from best to worst:
   1. [ ] client decodes jwt token and find outs the expiration moment
   2. [ ] server returns 401 - upon the expiration message returned by server with 401 - https://stackoverflow.com/questions/8855297/token-expired-json-rest-api-error-code
+     - [ ] #4356 if access token expires (or any 401) reason the userinfo is not called anymore, a refresh token should be called
   3. [x] client has an expiration policy - automatically via a configurable timeout in client
      - is already implemented like that but we should let the authorization server to decide the expiration policy that will be used to set the expiration inside **jwt token**
   4. [ ] client uses refresh token - the server could return a new access token directly => only if it receives a refresh token => but this is a bad practice
+
+## References
+- https://github.com/raisercostin/software-wiki/wiki/Intro-to-Security
+- https://openid.net/specs/openid-connect-core-1_0.html#OfflineAccess
+- https://auth0.com/learn/refresh-tokens/
+- authorization flows - https://auth0.com/docs/get-started/authentication-and-authorization-flow/which-oauth-2-0-flow-should-i-use
+- refresh vs access tokens 
+  - https://stackoverflow.com/questions/69800098/whats-the-whole-point-of-a-jwt-refresh-token
+  - Common sense response - https://stackoverflow.com/questions/49290819/why-are-refresh-tokens-considered-insecure-for-an-spa
+  - https://stackoverflow.com/questions/57650692/where-to-store-the-refresh-token-on-the-client
+  - https://security.stackexchange.com/questions/194774/how-to-handle-refresh-tokens
+  - Password Grant Auth flow ?
+  - Authorization Code flow with PKCE - better
+    - https://medium.com/@sadnub/simple-and-secure-api-authentication-for-spas-e46bcea592ad
 
 # Tools
 - https://jwt.io/ online token decoding
