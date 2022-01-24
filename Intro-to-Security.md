@@ -17,6 +17,9 @@
         - some are JSON Web Token (JWT)
       - **Refresh Tokens** are credentials used to obtain access tokens. Refresh tokens are issued to the client by the authorization server and are used to obtain a new access token when the current access token becomes invalid or expires, or to obtain additional access tokens with identical or narrower scope.
         - https://auth0.com/learn/refresh-tokens/
+      - **Access Tokens vs Refresh Tokens**
+        - It looks like the essential distinction between them (in 2021) is that **Refresh Tokens are revokable**. For this reason they are not so efficient to be obtained (think numberOfUsers multiplied by numberOfCallsPerSecond) and they behave like session tokens that must be maintained and distributed. This state support revocability: you can delete all existing sessions for a user or for all users and force a complete re-authentication if in doubt.
+        - https://mailarchive.ietf.org/arch/msg/oauth/vSmJ0zjQzZFjeFbRz_qpvjfpAeU/
       - https://auth0.com/docs/security/tokens
       - https://developer.okta.com/blog/2020/12/21/beginners-guide-to-jwt
       - https://openid.net/specs/openid-connect-core-1_0.html#OfflineAccess
@@ -103,6 +106,8 @@ In connection with #4295 . Now that the authorization token verification is done
     - https://medium.com/@sadnub/simple-and-secure-api-authentication-for-spas-e46bcea592ad
   - https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
   - https://stackoverflow.com/questions/3487991/why-does-oauth-v2-have-both-access-and-refresh-tokens/7209263#7209263
+  - interesting response from a practical perspective https://stackoverflow.com/a/37901106/99248
+
 # Tools
 - https://jwt.io/ online token decoding
 - https://token.dev/
