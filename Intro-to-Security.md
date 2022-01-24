@@ -25,12 +25,19 @@
           - and https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
           - https://mailarchive.ietf.org/arch/msg/oauth/vSmJ0zjQzZFjeFbRz_qpvjfpAeU/
       - Maybe we should switch the talk to **Revokable Tokens** vs **NonRevokable Tokens**
-        - **Revokable Tokens** - tokens that must be checked with authorization server, could be chained (see RTR - refresh token rotation), can be used to create **NonRevokable Tokens**
-          - can be long lived but that depends on how often the user must be bothered with credentials (username/password) to get a new one
-          - can be invalidated on RTR or any other suspect behaviour
-        - **NonRevokable Tokens** - tokens that are self contained and do not need to be checked with authorization server
-          - are useful for big data, distributed servers/api calls to scale horizontally
-          - should be short lived
+        - Since the **refresh and access tokens** are terms loaded with a lot of semantics a terminology shift could help?
+          - **Revokable Tokens** - tokens that must be checked with authorization server
+            - could be chained (see RTR - refresh token rotation)
+            - can be used to create NonRevokable Tokens, but can also be used directly (when volumes are small and the check doesn't become a burden)
+            - can be long lived but that depends on how often the user must be bothered with credentials (username/password) to get a new one
+            - can be invalidated on RTR or any other suspect behavior
+          - **NonRevokable Tokens** - tokens that are self contained and do not need to be checked with authorization server
+            - are useful for big data, distributed servers/api calls to scale horizontally
+            - should be short lived (since are non revokable)
+          - ---
+          - In 2020 it become accepted that refresh token can also exist in the browser (initially was offered for backend systems) - see https://pragmaticwebsecurity.com/articles/oauthoidc/refresh-token-protection-implications. Because of this the focus was switched from the "refreshability" (how would a backend in absence of a user prolong the access to an api) to "revokability".
+          - So, to me it looks safer to read the **refresh tokens** as **Revokable Tokens** and **access tokens** as **Non-Revokable Tokens** (maybe **Fast Expiring Non Revokable Tokens**) .
+          - As a side note about good practice in 2021 a system can always start with revokable tokens and move to non-revokable when the pressure on authorization server increases. 
       - References about tokens
         - https://auth0.com/docs/security/tokens
         - https://developer.okta.com/blog/2020/12/21/beginners-guide-to-jwt
