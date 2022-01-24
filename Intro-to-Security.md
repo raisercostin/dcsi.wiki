@@ -18,7 +18,7 @@
       - **Refresh Tokens** are credentials used to obtain access tokens. Refresh tokens are issued to the client by the authorization server and are used to obtain a new access token when the current access token becomes invalid or expires, or to obtain additional access tokens with identical or narrower scope.
         - https://auth0.com/learn/refresh-tokens/
       - **Access Tokens vs Refresh Tokens**
-        - It looks like the essential distinction between them (in 2021) is that **Refresh Tokens are revokable**. For this reason they are not so efficient to be obtained (think numberOfUsers multiplied by numberOfCallsPerSecond) and they behave like session tokens that must be maintained and distributed. This state support revocability: you can delete all existing sessions for a user or for all users and force a complete re-authentication if in doubt.
+        - It looks like the essential distinction between them (in 2021) is that **Refresh Tokens are revokable**. For this reason they are not so efficient to be obtained (think numberOfUsers multiplied by numberOfCallsPerSecond) and they behave like session tokens that must be maintained and distributed. This state support revocability: you can delete all existing sessions for a user or for all users and force a complete re-authentication if in doubt. Meanwhile the access tokens can be checked on the spot (with a lesser network effort) but they plant a non-revokable window that must be as short as possible.
         - https://mailarchive.ietf.org/arch/msg/oauth/vSmJ0zjQzZFjeFbRz_qpvjfpAeU/
       - https://auth0.com/docs/security/tokens
       - https://developer.okta.com/blog/2020/12/21/beginners-guide-to-jwt
