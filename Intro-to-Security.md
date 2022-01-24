@@ -39,11 +39,10 @@
 [tokens-diagram]: https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
 
 # Implementation spec
-## Analysis2
+# Analysis2
 There are a lot of discussions related to what to do with access and refresh token.
 The latest and clearest explanations I found are at 
 - https://pragmaticwebsecurity.com/articles/oauthoidc/refresh-token-protection-implications.html
-- https://auth0.com/docs/secure/tokens/refresh-tokens#for-single-page-apps
 
 It looks like there is convergence on the fact that:
 - both reach the client app (browser)
@@ -56,12 +55,18 @@ It looks like there is convergence on the fact that:
   - you must be careful to the javascript that you have
 - if used as local storage the client must intercept calls and add them to header as **Bearer** tokens.
 - Initially RefreshTokens where released to backend servers to be able to access resources on behalf of the user. But the backends were more secure. When used in browser they must be used with RTR.
+- Also refresh tokens submits to revoking (also more expensive) meaning they must be checked by authorization server
+  - a change of client-id and client-secret will invalidate them automatically
+  - a clear of the valid refresh tokens will also invalidate the further use
 
 Additional hints:
 - **Refresh Token Rotation (RTR)** you could minimise the steal and use of refresh tokens by chaining them one after another. whenever someone wants to fork your chain you will discover by having an invalidated refresh token that will force a complete reauthentication
   - a refresh token should be used only once when a new refresh token is generated
   - when a bad refresh token is used all refresh tokens could be invalidated and the user forced to reauthenticate on all devices
-  - https://auth0.com/docs/secure/tokens/refresh-tokens/refresh-token-rotation
+   "There is a scalability reason, in that the access_token could be verifiable on the resource server without DB lookup or a call out to a central server, then the refresh token serves as the means for revoking in the "an access token good for an hour, with a refresh token good for a year or good-till-revoked."
+
+There is a security reason, the refresh_token is only ever exchanged with authorization server whereas the access_token is exchanged with resource servers.  This mitigates the risk of a long-lived access_token leaking (query param in a log file on an insecure resource server, beta or poorly coded resource server app, JS SDK client on a non https site that puts the access_token in a cookie, etc) in the "an access token good for an hour, with a refresh token good for a year or good-till-revoked" vs "an access token good-till-revoked without a refresh token." - https://mailarchive.ietf.org/arch/msg/oauth/vSmJ0zjQzZFjeFbRz_qpvjfpAeU/ 
+
 
 ## Analysis1
 In connection with #4295 . Now that the authorization token verification is done, after 1min, the token will expire.
@@ -96,7 +101,8 @@ In connection with #4295 . Now that the authorization token verification is done
   - Password Grant Auth flow ?
   - Authorization Code flow with PKCE - better
     - https://medium.com/@sadnub/simple-and-secure-api-authentication-for-spas-e46bcea592ad
-
+  - https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
+  - https://stackoverflow.com/questions/3487991/why-does-oauth-v2-have-both-access-and-refresh-tokens/7209263#7209263
 # Tools
 - https://jwt.io/ online token decoding
 - https://token.dev/
