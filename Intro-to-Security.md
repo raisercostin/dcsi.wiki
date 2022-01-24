@@ -61,6 +61,7 @@ Additional hints:
 - **Refresh Token Rotation (RTR)** you could minimise the steal and use of refresh tokens by chaining them one after another. whenever someone wants to fork your chain you will discover by having an invalidated refresh token that will force a complete reauthentication
   - a refresh token should be used only once when a new refresh token is generated
   - when a bad refresh token is used all refresh tokens could be invalidated and the user forced to reauthenticate on all devices
+  - https://auth0.com/docs/secure/tokens/refresh-tokens/refresh-token-rotation
 
 ## Analysis1
 In connection with #4295 . Now that the authorization token verification is done, after 1min, the token will expire.
