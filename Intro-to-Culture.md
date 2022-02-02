@@ -1,3 +1,18 @@
+
+
+# Notions
+- brutal feedback - see netflix culture
+- Feedback Structure
+  - Start - things that we should start doing
+  - Stop - things that we should stop doing
+  - Continue - things that we should continue to do
+- not acceptable feedback
+  - can't help in anyway
+    - cant be solved: stature, race, sex
+    - unknown on how can be solved: be smarter
+- trust the process
+
+# References
 An organization has a culture that can be expressed at the highest level via some principles.
 See
 - [amazon leadership principles](https://www.amazon.jobs/principles)
