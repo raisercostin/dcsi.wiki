@@ -12,6 +12,7 @@
     * [[Infrastructure Tools|Tools#infrastructure]]
     * [[Language Tools|Tools#language]]
     * [[Concepts as Tools|Tools#concepts]] spec maturity
+    * [[Streaming Tools]]
     * Special
       * [[fiddler]] kotlin,javascript,scala
       * [[translator]] scala->kotlin, java->kotlin
