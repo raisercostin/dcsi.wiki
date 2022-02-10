@@ -1,6 +1,10 @@
 # Concepts
 - timeouts, scheduling, setTimeout, setInterval, clearTimeout, clearInterval
   - https://johnresig.com/blog/how-javascript-timers-work/
+  - other timer/scheduling libs
+    - https://openbase.com/categories/js/best-javascript-timer-libraries
+    - https://github.com/breejs/bree
+    - https://github.com/hexagon/croner
 - nextTick - https://vuejsdevelopers.com/2019/01/22/vue-what-is-next-tick/
 - store/storage
   - localStorage - web concept, persists data between refresh, tabs, reopen of browser, a Map[String,String] so you need to `JSON.stringify`
