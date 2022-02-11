@@ -1,6 +1,7 @@
 # Concepts
 - timeouts, scheduling, setTimeout, setInterval, clearTimeout, clearInterval
   - https://johnresig.com/blog/how-javascript-timers-work/
+  - https://stackoverflow.com/questions/3627502/how-can-i-show-a-list-of-every-thread-running-spawned-by-settimeout-setinterval
   - other timer/scheduling libs
     - https://openbase.com/categories/js/best-javascript-timer-libraries
     - https://github.com/breejs/bree
