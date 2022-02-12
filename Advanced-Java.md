@@ -1,3 +1,4 @@
 - volatile
   - https://www.baeldung.com/java-volatile
 - https://blog.jooq.org/2014/11/03/10-things-you-didnt-know-about-java/
+- https://www.oreilly.com/library/view/java-concurrency-in/0321349601/
