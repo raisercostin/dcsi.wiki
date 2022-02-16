@@ -2,6 +2,7 @@
   - win32api mfc com asp
     - https://forums.codeguru.com/showthread.php?476672-What-is-the-difference-between-win32api-win32-vc-mfc-(etc-)-anything-is-helpful
 - The `DotNet`, `.net` Framework
+  - https://milan.milanovic.org/post/a-brief-walk-through-net-ecosystem/
   - https://twitter.com/buhakmeh/status/1250145168549912578
     - ![image](https://user-images.githubusercontent.com/1624467/154219321-fdfda0dd-0150-4073-9070-688227c313b0.png)
     - <a href="https://time.graphics/pt/line/593132" target="_blank" rel="noopener noreferrer">![dotnet-timeline](https://user-images.githubusercontent.com/1624467/154226935-9a08f982-6cc2-40fa-8e58-1439f86ba76e.png)</a>
