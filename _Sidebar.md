@@ -126,6 +126,7 @@
     * [[Advanced Java]]
     * [[Circuit Breaker]], retry, bulkhead, RateLimit, resilience
     * [[Immutable]], purity, pure functions, functional style
+    * [[Identification]] Surrogate vs Natural Keys, database, rest, microservice
   * [[Infrastructure]] devops, docker, containers, kubernetes, k8s, private cloud, continous deployment
   * [[Resources]]
   * [[Project Templates]]
