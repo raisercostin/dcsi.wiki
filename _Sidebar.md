@@ -83,16 +83,18 @@
       * [[Intro to Docker]]
       * [[Intro to Hosting]] Deploy, nameserver, hostname, registrar, ssl, ddns, dns, naked domain, wildcard domain, email, smtp, pop3, imap, DKIM, SPF, spam
       * Language Environments
-        * [[Intro to Java]]
         * [[Intro to JVM Landscape]]
-        * [[Intro to Scala]]
-        * [[Intro to Kotlin]]
-        * [[Intro to Javascript]]
-        * [[Intro to Typescript]] binding, implicit, explicit, default (global), callsite, lambda, callback, function, promise, async await
+          * [[Intro to Java]]
+          * [[Intro to Scala]]
+          * [[Intro to Kotlin]]
+        * [[Intro to Javascript Landscape]]
+          * [[Intro to Javascript]]
+          * [[Intro to Typescript]] binding, implicit, explicit, default (global), callsite, lambda, callback, function, promise, async await
+          * [[Intro to Node]] javascript, npm, yarn
+        * [[Intro to DotNet Landscape]] C# csharp
         * [[Intro to Golang]]
         * [[Intro to Ruby]]
         * [[Intro to Python]]
-        * [[Intro to Node]] javascript, npm, yarn
     * [[Coding Style]]
       * [[Java Coding Style]]
       * [[Javascript Coding Style]]
