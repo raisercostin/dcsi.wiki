@@ -7,4 +7,5 @@
     - <a href="https://time.graphics/pt/line/593132" target="_blank" rel="noopener noreferrer">![dotnet-timeline](https://user-images.githubusercontent.com/1624467/154226935-9a08f982-6cc2-40fa-8e58-1439f86ba76e.png)</a>
   - https://www.reddit.com/r/dotnet/comments/rcg391/net_history_timeline_its_not_finished_yet_so_if/
   - https//fsharp.org/history
+  - https://dzone.com/articles/what-every-cnet-developer-need-to-know-in-2019
 - Languages
