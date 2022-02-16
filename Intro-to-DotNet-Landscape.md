@@ -1,5 +1,6 @@
 - Before DotNet
   - win32api mfc com asp
+    - https://forums.codeguru.com/showthread.php?476672-What-is-the-difference-between-win32api-win32-vc-mfc-(etc-)-anything-is-helpful
 - The `DotNet`, `.net` Framework
   - https://twitter.com/buhakmeh/status/1250145168549912578
     - ![image](https://user-images.githubusercontent.com/1624467/154219321-fdfda0dd-0150-4073-9070-688227c313b0.png)
