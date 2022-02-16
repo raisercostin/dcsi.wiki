@@ -4,7 +4,7 @@
 - The `DotNet`, `.net` Framework
   - https://twitter.com/buhakmeh/status/1250145168549912578
     - ![image](https://user-images.githubusercontent.com/1624467/154219321-fdfda0dd-0150-4073-9070-688227c313b0.png)
-    - <a href="https://time.graphics/pt/line/593132" target="_blank" alt="dotnet-timeline">![dotnet-timeline](https://user-images.githubusercontent.com/1624467/154226935-9a08f982-6cc2-40fa-8e58-1439f86ba76e.png)</a>
+    - <gl-link href="https://time.graphics/pt/line/593132" target="_blank" rel="noopener noreferrer">![dotnet-timeline](https://user-images.githubusercontent.com/1624467/154226935-9a08f982-6cc2-40fa-8e58-1439f86ba76e.png)</gl-link>
   - https://www.reddit.com/r/dotnet/comments/rcg391/net_history_timeline_its_not_finished_yet_so_if/
   - https//fsharp.org/history
 - Languages
