@@ -112,6 +112,7 @@ In connection with #4295 . Now that the authorization token verification is done
 
 ## References
 - https://github.com/raisercostin/software-wiki/wiki/Intro-to-Security
+- https://courses.pragmaticwebsecurity.com/courses/introduction-to-oauth-2-0-and-openid-connect
 - https://openid.net/specs/openid-connect-core-1_0.html#OfflineAccess
 - https://auth0.com/learn/refresh-tokens/
 - authorization flows - https://auth0.com/docs/get-started/authentication-and-authorization-flow/which-oauth-2-0-flow-should-i-use
