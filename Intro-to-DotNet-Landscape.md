@@ -1,0 +1,9 @@
+- Before DotNet
+  - win32api mfc com asp
+- The `DotNet`, `.net` Framework
+  - https://twitter.com/buhakmeh/status/1250145168549912578
+    - ![image](https://user-images.githubusercontent.com/1624467/154219321-fdfda0dd-0150-4073-9070-688227c313b0.png)
+    - ![image](https://i.redd.it/s2czm5lf9i481.png)
+  - https://www.reddit.com/r/dotnet/comments/rcg391/net_history_timeline_its_not_finished_yet_so_if/
+  - https//fsharp.org/history
+- Languages
