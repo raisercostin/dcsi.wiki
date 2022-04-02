@@ -69,6 +69,7 @@
     * [[Intro to Steps]]
     * [[Intro to Software Architecture]]
     * [[Intro to Software Design]]
+      - [[Constructor Injection]]
     * [[Intro to UML]] state machine diagram, class diagram, sequence diagram
     * [[Intro to Graphical Design]]
     * [[Intro to Performance]] bigO, algorithm complexity
