@@ -1,5 +1,10 @@
 These problems are the worst kind: are hard to debug, understood and solve. To attack them you should understand some concepts like: multi-threading, parallelism, threads, thread locals, race conditions, locks, deadlocks, live-locks, thread safety, concurrency,  mutex, test-and-set, semaphores, barrier, locks, latches, monitors, critical sections, rendezvous, actors, atomic operations, exclusion zone, immutability, mutual exclusion, re-entrancy, pessimistic lock, optimistic lock, transactions, isolation level, ACID, deterministic and non-deterministic algorithms, synchronous/asynchronous operations, sync/async blocks, handlers, callbacks, Futures, Promises, Streams, ReactiveStreams.
+
 # Concepts
+
+## Threads vs Green Threads
+ https://openjdk.java.net/jeps/425
+
 ## reentrant
 In the same thread you're not allowed to recall the same method. `A() -calls-> B() -> A()` or `A() -> B()` or in general you're not allowed to `A() -> ... -> A()`. This means that most probably global things are stored from the function. To be reentrant the function should not store anything (see tailrec) or only store things on the stack.
   - For example An [XPath expression is not thread-safe and not reentrant](https://docs.oracle.com/javase/7/docs/api/javax/xml/xpath/XPathExpression.html). In other words, it is the application's responsibility to make sure that one XPathExpression object is not used from more than one thread at any given time, and while the evaluate method is invoked, applications may not recursively call the evaluate method.
