@@ -1,7 +1,7 @@
 # Table of Contents
   * [[Home]]
   * [[Software Books]]
-  * [[Career]], salary, salariu, brut, net
+  * [[Career]], salary, salariu, brut, net, [[Levels]]
   * [[Tools]]
     * [[Physical Tools|Tools#physical]]
     * [[Environment Tools|Tools#environment]]
