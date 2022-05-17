@@ -21,6 +21,8 @@ Performance is a catch all term for a lot of things among:
 - YourKit
 
 # Resources
+- How to profile https://twitter.com/GeoffreyDeSmet/status/1526464502086131715
+  - https://threadreaderapp.com/thread/1526464502086131715.html
 - https://stackify.com/java-profilers-3-types/
 - http://zvikico.typepad.com/problog/2008/07/jprofiler-your-java-code-could-be-running-faster-in-under-two-hours.html
 - https://www.ej-technologies.com/products/jprofiler/ide-eclipse.html
