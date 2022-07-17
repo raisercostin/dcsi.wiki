@@ -2,7 +2,14 @@
 
 ## Must know
 
-### VAVR
+### Collections
+- Java
+- Guava
+- vavr
+- eclipse - https://www.infoq.com/articles/Refactoring-to-Eclipse-Collections/
+- RichIterable in jedio (https://github.com/raisercostin/jedi-io)
+
+#### VAVR
 Vavr is a functional collection library. Is inspired by scala but is idiomatic to java.
 ![](https://docs.vavr.io/images/vavr-collections.png)
 ![](http://blog.vavr.io/content/images/2019/01/io.vavr-1.0-types-1.png)
