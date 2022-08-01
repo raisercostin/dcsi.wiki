@@ -48,6 +48,7 @@
         - [refresh-tokens-what-are-they-and-when-to-use-them][tokens-diagram]
   - types of tokens
     - JWT - JSON Web Token - https://jwt.io/introduction
+      - JSON Web Signature (JWS) - https://datatracker.ietf.org/doc/html/rfc7515
       - JSON Web Token (JWT) - https://datatracker.ietf.org/doc/html/rfc7519
       - JSON Web Token Best Current Practices - https://datatracker.ietf.org/doc/html/rfc8725
       - claims - statements about an entity (typically, the user) and additional data
