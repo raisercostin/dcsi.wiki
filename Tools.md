@@ -12,7 +12,8 @@
 
 # Input/Output
 - typing vs clicking
-  - http://33degree.org/pdf/NealFordProductiveProgrammer.pdf
+  - The Productive Programmer
+    - http://33degree.org/pdf/NealFordProductiveProgrammer.pdf
   - Command Palette - The command palette is an interactive list whose purpose is to execute commands. The command palette is fed entries by means of .sublime-commands files.
 
 # Environment
