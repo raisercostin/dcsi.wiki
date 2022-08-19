@@ -10,6 +10,11 @@
   - SSD
   - procesor: i7 (not i3 or i5 - they lack proper virtualization)
 
+# Input/Output
+- typing vs clicking
+  - http://33degree.org/pdf/NealFordProductiveProgrammer.pdf
+  - Command Palette - The command palette is an interactive list whose purpose is to execute commands. The command palette is fed entries by means of .sublime-commands files.
+
 # Environment
 - [[How to install OS|Install-OS-Tools]]
 
@@ -91,7 +96,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
 # Source
 ## IDE
 - important notions
-  - Command Palette - The command palette is an interactive list whose purpose is to execute commands. The command palette is fed entries by means of .sublime-commands files.
+  - Command Palette
 - eclipse jee neon 4.6
     - plugins
       - MouseFeed - (keypromoter for eclipse) - suggest keys to learn for mouse actions
