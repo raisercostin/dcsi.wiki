@@ -120,3 +120,4 @@ There are multiple reactive-stream implementations
   - https://argparse4j.github.io/
 - suggested by guava - https://github.com/google/guava/wiki/FriendsOfGuava
 - standard java - https://docs.oracle.com/javase/tutorial/
+- https://github.com/a36069/theBestOfJava
