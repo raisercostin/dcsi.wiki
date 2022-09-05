@@ -85,6 +85,8 @@ On software systems in worst case scenario the systems should be able to crash/r
 
 
 # Rules - future Principles?
+- Programming to Interfaces
+  - https://www.baeldung.com/cs/program-to-interface
 - [[NIHS]] - Not Invented Here Syndrome
 - DCSS - Dumb code, smart structures
 - FailFast
