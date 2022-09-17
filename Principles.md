@@ -87,7 +87,7 @@ On software systems in worst case scenario the systems should be able to crash/r
 # Rules - future Principles?
 - Infinite Funds Syndrome (Cost of perfection might be an order of magnitude higher than good enough solution) - The assumption of an engineer that have infinite time & funds to do a perfect software(NASA, Nuclear, Aviation) when a good enough (at a fraction of the costs) will do just fine. Usually engineers that do not keep OCD under control.
   - Solution: focus on effort and impact (ROI - Return Of Investment) = Value Gained Or Impact / Effort Quantified in Both Resources and Time to have Perfect Solution (read The Nature of Software Development)
-  - Maximum Impact is limited
+  - Maximum Impact is limited, Value is effort or negative costs and includes technical debt, lost opportunities and comes from all stakeholders
   - Effort could be infinite
   - ![image](https://user-images.githubusercontent.com/1624467/190867424-a019e91f-a16f-4921-b79e-1781de53f30a.png)
 - Programming to Interfaces
