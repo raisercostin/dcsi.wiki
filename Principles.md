@@ -85,7 +85,8 @@ On software systems in worst case scenario the systems should be able to crash/r
 
 
 # Rules - future Principles?
-- Infinite Funds Syndrome - The assumption of an engineer that have infinite time & funds to do a perfect software(NASA, Nuclear, Aviation) when a good enough (at a fraction of the costs) will do just fine.
+- Infinite Funds Syndrome - The assumption of an engineer that have infinite time & funds to do a perfect software(NASA, Nuclear, Aviation) when a good enough (at a fraction of the costs) will do just fine. Usually engineers that do not keep OCD under control.
+  - Solution: focus on effort and impact (ROI - Return Of Investment)
 - Programming to Interfaces
   - https://www.baeldung.com/cs/program-to-interface
 - [[NIHS]] - Not Invented Here Syndrome
