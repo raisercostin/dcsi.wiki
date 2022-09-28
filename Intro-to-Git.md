@@ -10,8 +10,6 @@ For install go to Install section.
 ## Configuring
 Is best to have the following configuration
 ```
-git config --global user.email someuser@somehost.some
-git config --global user.name yourUsername
 git config --global credential.helper wincred
 
 # Don't autocorrect EndOfLines between windows/linux/osx
@@ -19,6 +17,12 @@ git config --global core.autocrlf false
 
 # Use iso date format YYYY-MM-DD HH:mm:ss +Z: like in 2006-07-03 17:18:43 +0200
 git config --global log.date iso8601
+```
+
+### Credentials
+```
+git config --global user.email someuser@somehost.some
+git config --global user.name yourUsername
 ```
 
 ### Older
