@@ -11,7 +11,7 @@ For install go to Install section.
 Is best to have the following configuration
 ```
 git config --global user.email someuser@somehost.some
-git config --global user.name someGitHubUsername
+git config --global user.name yourUsername
 git config --global credential.helper wincred
 
 # Don't autocorrect EndOfLines between windows/linux/osx
@@ -19,9 +19,13 @@ git config --global core.autocrlf false
 
 # Use iso date format YYYY-MM-DD HH:mm:ss +Z: like in 2006-07-03 17:18:43 +0200
 git config --global log.date iso8601
+```
+
+### Older
+```
 
 # Configure git to use project wide, shared, local hooks like pre-commit . Add to `.githooks\` folder any hooks from `.git\hooks\*.sample` and remove sample
-git config core.hooksPath .githooks\
+#git config core.hooksPath .githooks\
 ```
 
 - For iso date see https://stackoverflow.com/questions/19742345/what-is-the-format-for-date-parameter-of-git-commit/19742762#comment82502879_19742762
