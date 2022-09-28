@@ -10,6 +10,7 @@
     - graph
 - ORM - Object Relational Mapping
 - impedance mismatch
+  - mapping object hierarchies to one or multiple tables - https://www.baeldung.com/hibernate-inheritance
 - session
 - transactions
   - database
