@@ -1,3 +1,5 @@
+Topics: rounding, ceil, floor, base, integer, decimal, precision, mantis, exponent, significant, statistics
+
 # Numeric rounding accumulation
 - When working with numbers you must be careful on rounding error accumulations
   - https://encyclopediaofmath.org/wiki/Accumulation_of_errors
