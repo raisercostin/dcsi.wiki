@@ -1,0 +1,7 @@
+# Numeric rounding accumulation
+- When working with numbers you must be careful on rounding error accumulations
+  - https://encyclopediaofmath.org/wiki/Accumulation_of_errors
+  - https://en.wikipedia.org/wiki/Round-off_error
+  - concepts:
+    - stable algorithms - An algorithm or numerical process is called stable if small changes in the input only produce small changes in the output and it is called unstable if large changes in the output are produced.[[12]](https://en.wikipedia.org/wiki/Round-off_error#cite_note-Collins_2005-12)
+- https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Tutorial:Rounding_of_numbers
