@@ -1,6 +1,18 @@
 Topics: rounding, ceil, floor, base, integer, decimal, precision, mantis, exponent, significant, statistics
 
+# Rounding is different depending on the radix
+- A number that have fixed digits in decimal might have a periodic digits in binary format (hence rounding errors)
+- https://en.wikipedia.org/wiki/Radix
+
+# Amounts of money should always be in fixed precision
+- Always use BigDecimal instead of double and float for storing amounts in arbitrary precision.
+
 # Numeric rounding accumulation
+## Samples
+- `round(X)*round(Y) is very different and always worse than `round(X*Y)`
+- sometimes for accounting purposes `round(X)` and `round(Y)` might be the real values and then is fine to use them in multiplication.
+
+# References
 - When working with numbers you must be careful on rounding error accumulations
   - https://encyclopediaofmath.org/wiki/Accumulation_of_errors
   - https://en.wikipedia.org/wiki/Round-off_error
