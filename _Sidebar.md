@@ -40,8 +40,8 @@
       * [[Intro to DateTime]]
       * [[Intro to Logging]]
       * [[Intro to Concurrency]] - thread, parallelism
-      * [[Intro to i18n]] - internationalization, encoding, unicode, big indian, little indian, ascii, utf, utf8, utf16
-      * [[Intro to numbers]] - rounding, ceil, floor, base, integer, decimal, precision, mantis, exponent, significant, statistics
+      * [[Intro to I18N]] - internationalization, encoding, unicode, big indian, little indian, ascii, utf, utf8, utf16, formatting, parsing, transliteration, charset, localization, time, timezone, zone id, zone offset, GMT
+      * [[Intro to Numbers]] - rounding, ceil, floor, base, integer, decimal, precision, mantis, exponent, significant, statistics
     * [[Java Idioms]]
       * [[Exception Handling]]
       * [[Java Try With Resources]]
