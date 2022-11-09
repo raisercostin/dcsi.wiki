@@ -1,18 +1,18 @@
 Topics: rounding, ceil, floor, base, integer, decimal, precision, mantis, exponent, significant, statistics
 
-# Rounding is different depending on the radix
+## Rounding is different depending on the radix
 - A number that have fixed digits in decimal might have a periodic digits in binary format (hence rounding errors)
 - https://en.wikipedia.org/wiki/Radix
 
-# Amounts of money should always be in fixed precision
+## Amounts of money should always be in fixed precision
 - Always use BigDecimal instead of double and float for storing amounts in arbitrary precision.
 
-# Numeric rounding accumulation
-## Samples
+## Numeric rounding accumulation
+### Samples
 - `round(X)*round(Y) is very different and always worse than `round(X*Y)`
 - sometimes for accounting purposes `round(X)` and `round(Y)` might be the real values and then is fine to use them in multiplication.
 
-# References
+### References
 - When working with numbers you must be careful on rounding error accumulations
   - https://encyclopediaofmath.org/wiki/Accumulation_of_errors
   - https://en.wikipedia.org/wiki/Round-off_error
@@ -21,3 +21,13 @@ Topics: rounding, ceil, floor, base, integer, decimal, precision, mantis, expone
     - stable algorithms - An algorithm or numerical process is called stable if small changes in the input only produce small changes in the output and it is called unstable if large changes in the output are produced.[[12]](https://en.wikipedia.org/wiki/Round-off_error#cite_note-Collins_2005-12)
   - Numerical computation guide - https://docs.oracle.com/cd/E19957-01/806-3568/ncgTOC.html
 - https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Tutorial:Rounding_of_numbers
+
+## money & double & BigDecimal
+  - Double should be used on engineering computations but even then the precision might play games on us
+  - Is best to have a system where you know for sure what is the mandatory precision
+    - infinite precision numbers: BigInteger & BigDecimal
+      - CONS: slow
+    - fixed precision?
+  - https://stackoverflow.com/questions/3413448/double-vs-bigdecimal
+  - http://java-performance.info/bigdecimal-vs-double-in-financial-calculations/
+  - https://dzone.com/articles/never-use-float-and-double-for-monetary-calculatio
