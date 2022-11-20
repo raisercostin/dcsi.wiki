@@ -1,5 +1,5 @@
 # Main commands
-[![](https://pbs.twimg.com/media/Fh6bl4DWIAAZxse?format=jpg&name=small)](https://pbs.twimg.com/media/Fh6bl4DWIAAZxse?format=jpg&name=small)
+[![](https://pbs.twimg.com/media/Fh6bl4DWIAAZxse?format=jpg&name=small)](https://pbs.twimg.com/media/Fh6bl4DWIAAZxse?format=jpg&name=4096x4096)
 
 
 For install go to Install section.
