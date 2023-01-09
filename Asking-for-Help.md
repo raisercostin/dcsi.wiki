@@ -1,4 +1,7 @@
 Read first http://www.catb.org/esr/faqs/smart-questions.html
+Is best to ask on public forums/team in order to:
+- not decide who should help
+- not repeat the question/answer for future identical problems
 
 ## Summary
 
