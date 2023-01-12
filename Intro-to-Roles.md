@@ -1,6 +1,23 @@
 - Domain Expert (Business Expert)
   - function: WHAT problem, define problems
-- Product Owner - can listen, interview, understand both domain experts and developers
+  - tools:
+    - requirements
+- Product Owner (Business Analyst) - can listen, interview, understand both domain experts and developers
   - function: WHAT solution, define what constitute a solution
+  - tools:
+    - requirements - what, a possible contradictory list of requests/requirements, defines what characteristics a solution should have
+    - specification - how, high level
+     | Domain Functionality   |
+--------------------------------------
+     | Software Functionality |
+- a Business Analyst(is a termen from old methodologies) analyse requirements and propose a non technical solution (for the intended business/domain functions) as specification (UI, UX, functionality) - functional concerns
+- Architect - additionally addresses the NON-Functional concerns:
+  - scalability
+  - security
+  - flexibility
+  - release lifecycle
+  - module separation/microservices
+  - integration constraints
+  - infrastructure constraints
 - Developer - 
   - function: HOW, constructs solution
