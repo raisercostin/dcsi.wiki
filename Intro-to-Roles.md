@@ -28,5 +28,27 @@
   - tools - open tools, procedures, template documents, no vendor lock-in, C4 model: context, container, components, class
     - describe context(personas,external systems/containers), containers(communication channels: ports, api, protocols), components(responsibilities)
     - principles: encapsulation, low coupling
+    - concepts: architecture(context+containers), high level design(components), low level design(classes+code)
 - Developer - 
   - function: HOW, constructs solution
+
+# Methodology & Procedures
+## Agile
+The team is responsible for self improvement. Team invents/amend/cancel procedures that works best.
+## PR
+- trunkbaseddevelopment
+  - at minimum one commit&merge per day (at the end of work) -> latency for open branch under 1-2 days
+  - independent branches to be merged
+- What worked
+  - small changes are easier to be reviewd/accepted/commented
+  - non blocking, merge with comments (is expected that the committer will address the comments)
+    - otherwise first fix the comments and then will merge
+- Problems
+  - is hard to get the coding context just looking at a merge request
+- What we discarded
+  - gerrit - to heavy
+  - commits of seniors directly in trunk
+    - break of open closed principle (that can protect you even without tests)
+
+## Pair
+- basic form of feedback
