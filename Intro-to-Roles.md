@@ -1,0 +1,6 @@
+- Domain Expert (Business Expert)
+  - function: WHAT problem, define problems
+- Product Owner - can listen, interview, understand both domain experts and developers
+  - function: WHAT solution, define what constitute a solution
+- Developer - 
+  - function: HOW, constructs solution
