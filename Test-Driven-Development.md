@@ -3,6 +3,8 @@
    - bug: reproduce and then fix
    - feature: to add behaviour while keeping everything the same
 1. break/add a test :D
+   - junit test ideally
+   - specific manual steps - not ideally
 2. pre-cleanup, pre-design ([[Refactor]] to prepare for new features
 3. fix the test (hack the fix) - cowboy programming, otherwise you fall for analytical paralysis
    - ideally using OCP
