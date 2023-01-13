@@ -1,16 +1,16 @@
 ## TDD mantra
-0. define a practical goal:
+1. define a practical goal:
    - bug: reproduce and then fix
    - feature: to add behaviour while keeping everything the same
-1. break/add a test :D
+2. break/add a test :D
    - junit test ideally
    - specific manual steps - not ideally
-2. pre-cleanup, pre-design
+3. pre-cleanup, pre-design
    - [[Refactor]] to understand and/or prepare for new features
-3. fix the test (hack the fix) - cowboy programming, otherwise you fall for analytical paralysis
+4. fix the test (hack the fix) - cowboy programming, otherwise you fall for analytical paralysis
    - ideally using OCP
-4. cleanup ([[Refactor]] to reduce [[Technical Debt]] see also [Broken Window Theory](https://en.wikipedia.org/wiki/Broken_windows_theory) and Boy Scout Rule)
-5. repeat from 1
+5. cleanup ([[Refactor]] to reduce [[Technical Debt]] see also [Broken Window Theory](https://en.wikipedia.org/wiki/Broken_windows_theory) and Boy Scout Rule)
+6. repeat from 1
 
 ## Why tests are helpful
 * good upfront design
