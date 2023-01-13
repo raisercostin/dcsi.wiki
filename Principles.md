@@ -113,6 +113,9 @@ On software systems in worst case scenario the systems should be able to crash/r
   - https://stackoverflow.com/questions/25999724/whats-the-difference-between-principles-yagni-and-kiss
   - https://enterprisecraftsmanship.com/2015/06/15/kiss-revisited/
 
+# Code smells
+- magical values
+
 # References
 - all
   - http://principles-wiki.net/principles:open-closed_principle?s[]=open&s[]=closed
