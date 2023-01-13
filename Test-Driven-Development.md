@@ -5,7 +5,8 @@
 1. break/add a test :D
    - junit test ideally
    - specific manual steps - not ideally
-2. pre-cleanup, pre-design ([[Refactor]] to prepare for new features
+2. pre-cleanup, pre-design
+   - [[Refactor]] to understand and/or prepare for new features
 3. fix the test (hack the fix) - cowboy programming, otherwise you fall for analytical paralysis
    - ideally using OCP
 4. cleanup ([[Refactor]] to reduce [[Technical Debt]] see also [Broken Window Theory](https://en.wikipedia.org/wiki/Broken_windows_theory) and Boy Scout Rule)
