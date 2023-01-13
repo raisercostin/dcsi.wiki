@@ -26,6 +26,7 @@ Fix bugs in one place, future reuse and improvements done in one place.
   - magical value 1. what is a good name for it?
   - magical value 0. what is a good name for it?
   - magical value 400. what is a good name for it?
+  - magical value "EUR". what is a good name for it?
 
 ## Fail Fast
 - http://principles-wiki.net/principles:fail_fast
