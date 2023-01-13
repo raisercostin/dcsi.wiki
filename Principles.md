@@ -22,7 +22,7 @@ There are principles, philosophies, paradigms, rules of thumb, adagios, mantras,
 ## DRY - Dont Repeat Yourself
 Fix bugs in one place, future reuse and improvements done in one place.
 - http://principles-wiki.net/principles:don_t_repeat_yourself
-- remove magical values (use constants that you can use everywhre)
+- remove magical values (use constants that you can use everywhere). They should represent intent (not the actual value), meaning there might be multiple constant names for same magical value each of them representing different intention.
   - magical value 1. what is a good name for it?
   - magical value 0. what is a good name for it?
   - magical value 400. what is a good name for it?
