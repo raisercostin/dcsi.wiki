@@ -213,7 +213,17 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
 
 ## OFM - orthodox file manager 
   - windows 
-    - totalcmd - https://www.ghisler.com/download.htm
+    - totalcmd - https://www.ghisler.com/download.htm: `scoop install totalcmder`
+      - minimal config
+        - Display
+          - [x] show hidden files
+        - Operation
+          - [x] Left mouse button (Windows standard)
+        - Edit/View
+          - Editor
+            - [x] using notepad++ (`scoop install notepadplusplus`) - `D:\home\raiser-apps\apps\notepadplusplus\current\notepad++.exe "%1"`
+          - Internal viewer
+            - [x] use irfanview (`scoop install irfanview`): `D:\home\raiser-apps\apps\irfanview\current\i_view64.exe "%1"`
     - FAR - http://farmanager.com/download.php?l=en
     - mc (Midnight Commander port for windows) - https://sourceforge.net/projects/mcwin32/
   - linux        
