@@ -1,4 +1,5 @@
 Topics: rounding, ceil, floor, base, integer, decimal, precision, mantis, exponent, significant, statistics
+Read this https://jvns.ca/blog/2023/01/13/examples-of-floating-point-problems/
 
 ## Rounding is different depending on the radix
 - A number that have fixed digits in decimal might have a periodic digits in binary format (hence rounding errors)
