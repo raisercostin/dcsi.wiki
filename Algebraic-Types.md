@@ -1,0 +1,2 @@
+- intro to cats library - https://blog.rockthejvm.com/cats-typeclass-hierarchy/
+  - monoid, flatmap, map
