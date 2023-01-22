@@ -118,6 +118,7 @@
     * [[Data Structures]] & money
       * [[Intro to XML]]
       * [[Intro to REST]]
+      * [[Algebraic Types]] - cats
     * [[Intro to Virtualization]]
     * Admin section
       * [[Intro to Wiki Over Git]]
