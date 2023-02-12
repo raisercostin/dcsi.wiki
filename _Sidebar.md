@@ -67,6 +67,7 @@
   * [[Intros]]
     * [[Intro to Paradigms]] Object Oriented, Functional, Procedural, Asynchronous
     * [[Intro to Logic]]
+    * [[Intro to Product]] UX, UI, business, technical, backend, frontend
     * [[Intro to Roles]]
     * [[Intro to Decision Levels]] : business, financials, domain, product, architecture, high level design, low level design, coding, debugging, quality, roles, stakeholders
     * [[Intro to Steps]]
