@@ -1,4 +1,8 @@
-These problems are the worst kind: are hard to debug, understood and solve. To attack them you should understand some concepts like: multi-threading, parallelism, threads, thread locals, race conditions, locks, deadlocks, live-locks, thread safety, concurrency,  mutex, test-and-set, semaphores, barrier, locks, latches, monitors, critical sections, rendezvous, actors, atomic operations, exclusion zone, immutability, mutual exclusion, re-entrancy, pessimistic lock, optimistic lock, transactions, isolation level, ACID, deterministic and non-deterministic algorithms, synchronous/asynchronous operations, sync/async blocks, handlers, callbacks, Futures, Promises, Streams, ReactiveStreams.
+These problems are the worst kind: are hard to debug, understood and solve. To attack them you should understand some concepts like: 
+- pessimistic lock
+- optimistic lock
+- test-and-set
+- others: multi-threading, parallelism, threads, thread locals, race conditions, locks, deadlocks, live-locks, thread safety, concurrency,  mutex, semaphores, barrier, locks, latches, monitors, critical sections, rendezvous, actors, atomic operations, exclusion zone, immutability, mutual exclusion, re-entrancy, , transactions, isolation level, ACID, deterministic and non-deterministic algorithms, synchronous/asynchronous operations, sync/async blocks, handlers, callbacks, Futures, Promises, Streams, ReactiveStreams.
 
 # Concepts
 
