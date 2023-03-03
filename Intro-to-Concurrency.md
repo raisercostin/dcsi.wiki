@@ -5,6 +5,18 @@ These problems are the worst kind: are hard to debug, understood and solve. To a
   - ![image](https://user-images.githubusercontent.com/1624467/222781254-a0a79cfa-57e9-4c78-b2ec-1382197b9522.png)
 - others: multi-threading, parallelism, threads, thread locals, race conditions, locks, deadlocks, live-locks, thread safety, concurrency,  mutex, semaphores, barrier, locks, latches, monitors, critical sections, rendezvous, actors, atomic operations, exclusion zone, immutability, mutual exclusion, re-entrancy, transactions, isolation level, ACID, deterministic and non-deterministic algorithms, synchronous/asynchronous operations, sync/async blocks, handlers, callbacks, Futures, Promises, Streams, ReactiveStreams
 
+## Growth Reading List
+- Working Effectively With Legacy Code
+- Domain Driven Design
+- Refactoring: Improving the Design of Existing Code
+- NoSQL Distilled
+- Effective Java
+- Java Puzzlers: Traps, Pitfalls, and Corner Cases
+- Java Concurrency in Practice
+- Concurrent Programming in Java: Design Principles and Pattern
+- Beautiful Code: Leading Programmers Explain How They Think
+- Java Concurrency
+
 # Concepts
 
 ## Threads vs Green Threads
