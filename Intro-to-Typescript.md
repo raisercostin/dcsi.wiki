@@ -1,3 +1,7 @@
+# Basic
+- https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html
+
+# Advanced
 - Generator functions
   - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function*
 - Promises & async-await
