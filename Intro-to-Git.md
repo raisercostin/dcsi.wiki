@@ -45,6 +45,25 @@ git config --global user.name yourUsername
 ## Rebasing
 - https://dev.to/maxwell_dev/the-git-rebase-introduction-i-wish-id-had
 
+Working with rebase
+```
+git checkout -b dev/costin1
+git checkout -b dev/costin2
+tortoisegitproc /command:revisiongraph
+git checkout -b dev/costin3
+git checkout -b dev/costin3 master
+git checkout -b dev/costin4 master
+ 
+git checkout master
+git checkout master --force
+git checkout -b dev/costin4
+git commit -am "fix"
+git push --force
+git push --set-upstream origin dev/costin4
+git push --set-upstream origin dev/costin3
+git fetch -v --progress --prune "origin"
+```
+
 ## Replace master branch with another branch
 - https://git.tutorialhorizon.com/2014/10/05/replace-the-master-branch-with-another-branch-in-git/
 
