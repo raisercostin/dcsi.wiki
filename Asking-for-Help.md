@@ -12,6 +12,11 @@ Is best to ask on public forums/team in order to:
       - http://lmgtfy.com/?q=let+me+google+that+for+you
       - http://LetMeGoogleThatForYou.com/?q=let+me+google+that+for+you
 2. Not recommended to spend days on trying to find the solution.
+   Traps:
+   - 5 more minutes and will work
+   - I'm deleting all and start again
+   - I'm not asking for help because I feel for sure is not above my competence level
+   - Is better not to ask to make progress by myself. It worth the effort.
 3. Ask for help. The responses:
    - Easy -> Keep on investigating.
    - Heavy -> Here's a hint and come back after: X time/effort/done your homework. The hint could be:
