@@ -17,7 +17,7 @@ Is best to ask on public forums/team in order to:
    - I'm deleting all and start again
    - I'm not asking for help because I feel for sure is not above my competence level
    - Is better not to ask to make progress by myself. It worth the effort.
-3. Ask for help. The responses:
+3. Ask for help. The lead must be involved in the decision regarding the COST for the still unknown value. The responses:
    - Easy -> Keep on investigating.
    - Heavy -> Here's a hint and come back after: X time/effort/done your homework. The hint could be:
      - Read this
