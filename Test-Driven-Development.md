@@ -9,7 +9,7 @@
    - [[Refactor]] to understand and/or prepare for new features
 4. fix the test (hack the fix) - cowboy programming, otherwise you fall for analytical paralysis
    - ideally using OCP
-5. cleanup ([[Refactor]] to reduce [[Technical Debt]] see also [Broken Window Theory](https://en.wikipedia.org/wiki/Broken_windows_theory) and Boy Scout Rule)
+5. cleanup ([[Refactor]] to reduce [[Technical Debt]] see also [Broken Window Theory](https://en.wikipedia.org/wiki/Broken_windows_theory) and [Scout Rule](https://github.com/raisercostin/software-wiki/wiki/Principles#scout-rule)
 6. repeat from 1
 
 ## Why tests are helpful
