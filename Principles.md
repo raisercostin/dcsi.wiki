@@ -88,6 +88,8 @@ On software systems in worst case scenario the systems should be able to crash/r
   - https://www.matsim.org/docs/devguide/prefer-composition-and-delegation-over-inheritance
   - https://www.geeksforgeeks.org/delegation-vs-inheritance-java/
 
+# Scout Rule
+- https://biratkirat.medium.com/step-8-the-boy-scout-rule-robert-c-martin-uncle-bob-9ac839778385
 
 # Rules - future Principles?
 - Infinite Funds Syndrome (Cost of perfection might be an order of magnitude higher than good enough solution) - The assumption of an engineer that have infinite time & funds to do a perfect software(NASA, Nuclear, Aviation) when a good enough (at a fraction of the costs) will do just fine. Usually engineers that do not keep OCD under control.
