@@ -9,6 +9,7 @@
     * [[Source Tools|Tools#source]]
     * [[Information Tools|Tools#information]]
     * [[Collaboration Tools|Tools#collaboration]]
+      * [[Team Syncing]]
     * [[Infrastructure Tools|Tools#infrastructure]]
     * [[Language Tools|Tools#language]]
     * [[Concepts as Tools|Tools#concepts]] spec maturity
