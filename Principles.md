@@ -118,6 +118,9 @@ On software systems in worst case scenario the systems should be able to crash/r
 ## Talk with the duck
   - https://colterreed.com/talk-to-the-duck/
   - https://en.wikipedia.org/wiki/Rubber_duck_debugging
+  - now the duck could also be
+    - your fellow developers on stackoverflow or reddit
+    - AI - https://chat.openai.com/chat
 
 # Compare
 - YAGNI vs KISS
