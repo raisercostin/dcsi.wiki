@@ -115,6 +115,10 @@ On software systems in worst case scenario the systems should be able to crash/r
     - https://en.wikipedia.org/wiki/Law_of_Demeter
   - CONS
     - https://www.tedinski.com/2018/12/18/the-law-of-demeter.html
+## Talk with the duck
+  - https://colterreed.com/talk-to-the-duck/
+  - https://en.wikipedia.org/wiki/Rubber_duck_debugging
+
 # Compare
 - YAGNI vs KISS
   - https://stackoverflow.com/questions/25999724/whats-the-difference-between-principles-yagni-and-kiss
