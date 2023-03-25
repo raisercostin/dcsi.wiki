@@ -1,9 +1,10 @@
-There are principles, philosophies, paradigms, rules of thumb, adagios, mantras, best practices, patterns, anti-patterns, idioms, code smells etc. Some of them applies to the way things are (items and the relationship between them), some of them talk about a process or thinking process (how to move from one state to other). The first are called design principles, the later process principles.
+Design is a battlefield of multiple acting forces that each drags/push/**force** the design in a specific way. One some we need to act immediately for some we let them to build pressure and will act later when the decision becomes clearer. Nevertheless is good to understand the stressors.
 
-# Intro
-- Dumb Code Smart Structures
-- Null is not an Object
-- Array is not an Object
+Design can be learned organically: first learn some fixed forms, after spent entire life getting rid of them.
+
+The **fixed forms** are principles, philosophies, paradigms, patterns, anti-patterns, idioms, code smells, rules of thumb, adagios, mantras, best practices etc. Some of them applies to the way things are (items and the relationship between them), some of them talk about a process or thinking process (how to move from one state to other). The first are called design principles, the later process principles.
+
+The following is a list of **principles** that are the highest kind of rules that can guide a novice on resolving situations/tendencies of any type of computing entity: code, components, packages, containers, systems.
 
 ## SRP - Single Responsibility Principle
 - enables composable features
@@ -88,10 +89,22 @@ On software systems in worst case scenario the systems should be able to crash/r
   - https://www.matsim.org/docs/devguide/prefer-composition-and-delegation-over-inheritance
   - https://www.geeksforgeeks.org/delegation-vs-inheritance-java/
 
-# Scout Rule
+## Scout Rule
 - https://biratkirat.medium.com/step-8-the-boy-scout-rule-robert-c-martin-uncle-bob-9ac839778385
 
+## Demeter Law
+This "law" is a little more controversial than others. There  
+- Parallel: E suficient sa se inteleaga ce inseamna Law of Demeter si impactul asupra designului. Exista forte care complica designul. Exista forte care il simplifica. Daca suntem constienti putem lua decizii mai bune. O paralela ar fi un sistem in care ai masina, jenti, cauciuc, vintil si aer/azot. Daca doar ca sa schimbi din aer in azot trebuie sa schimbi masina sau jentile … ai cam incalcat law of demeter.
+- PRO
+  - https://en.wikipedia.org/wiki/Law_of_Demeter
+- CONS
+  - https://www.tedinski.com/2018/12/18/the-law-of-demeter.html
+
+
 # Rules - future Principles?
+- Dumb Code Smart Structures
+- Null is not an Object
+- Array is not an Object
 - Infinite Funds Syndrome (Cost of perfection might be an order of magnitude higher than good enough solution) - The assumption of an engineer that have infinite time & funds to do a perfect software(NASA, Nuclear, Aviation) when a good enough (at a fraction of the costs) will do just fine. Usually engineers that do not keep OCD under control.
   - Solution: focus on effort and impact (ROI - Return Of Investment) = Value Gained Or Impact / Effort Quantified in Both Resources and Time to have Perfect Solution (read The Nature of Software Development)
   - Maximum Impact is limited, Value is effort or negative costs and includes technical debt, lost opportunities and comes from all stakeholders
@@ -109,12 +122,7 @@ On software systems in worst case scenario the systems should be able to crash/r
   (good information > incomplete information > wrong information)
 - Conservative code (open close principle)
   Do write code to fix your problem/test and only your problem/test. All the other cases should be "fixed" only if they suffer from that bug.
-- Demeter Law
-   - Parallel: E suficient sa se inteleaga ce inseamna Law of Demeter si impactul asupra designului. Exista forte care complica designul. Exista forte care il simplifica. Daca suntem constienti putem lua decizii mai bune. O paralela ar fi un sistem in care ai masina, jenti, cauciuc, vintil si aer/azot. Daca doar ca sa schimbi din aer in azot trebuie sa schimbi masina sau jentile … ai cam incalcat law of demeter.
-  - PRO
-    - https://en.wikipedia.org/wiki/Law_of_Demeter
-  - CONS
-    - https://www.tedinski.com/2018/12/18/the-law-of-demeter.html
+
 ## Talk with the duck
   - https://colterreed.com/talk-to-the-duck/
   - https://en.wikipedia.org/wiki/Rubber_duck_debugging
