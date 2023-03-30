@@ -46,3 +46,16 @@ In the same thread you're not allowed to recall the same method. `A() -calls-> B
   - https://docs.oracle.com/javase/1.5.0/docs/guide/misc/threadPrimitiveDeprecation.html
   - https://www.javaspecialists.eu/archive/Issue056.html
   - https://stackoverflow.com/questions/23317332/alternate-to-thread-stop-in-java-8
+
+# More
+(by antonia)
+- https://github.com/raisercostin/software-wiki/wiki/Intro-to-Concurrency
+- https://docs.spring.io/spring-statemachine/docs/1.1.x/reference/html/sm-persist.html
+- https://docs.spring.io/spring-statemachine/docs/1.1.x/reference/html/sm-interceptor.html
+- https://www.baeldung.com/jpa-optimistic-locking
+- https://www.baeldung.com/jpa-pessimistic-locking
+- https://www.baeldung.com/spring-data-jpa-modifying-annotation
+- https://www.baeldung.com/jpa-transaction-required-exception
+- https://www.baeldung.com/spring-transactions-read-only
+- https://www.baeldung.com/transaction-configuration-with-jpa-and-spring
+- https://gamedevbeginner.com/state-machines-in-unity-how-and-when-to-use-them/
