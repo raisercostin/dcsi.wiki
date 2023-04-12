@@ -100,6 +100,9 @@ This "law" is a little more controversial than others. There
 - CONS
   - https://www.tedinski.com/2018/12/18/the-law-of-demeter.html
 
+## CQRS - Command Query (Responsibility) Separation/Segregation
+- https://martinfowler.com/bliki/CommandQuerySeparation.html
+- https://www.eventstore.com/cqrs-pattern
 
 # Rules - future Principles?
 - Dumb Code Smart Structures
