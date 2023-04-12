@@ -105,6 +105,7 @@ This "law" is a little more controversial than others. There
 - https://www.eventstore.com/cqrs-pattern
 
 # Rules - future Principles?
+- Event sourcing
 - Dumb Code Smart Structures
 - Null is not an Object
 - Array is not an Object
