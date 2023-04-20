@@ -126,6 +126,10 @@ This "law" is a little more controversial than others. There
   (good information > incomplete information > wrong information)
 - Conservative code (open close principle)
   Do write code to fix your problem/test and only your problem/test. All the other cases should be "fixed" only if they suffer from that bug.
+- Uniform Access Principle
+  > See also Uniform Access Principle: "uniform access principle The uniform access principle states that variables and parameterless functions should be accessed using the same syntax. Scala supports this principle by not allowing parentheses to be placed at call sites of parameterless functions. As a result, a parameterless function definition can be changed to a val, or vice versa, without affecting client code."
+  - https://docs.scala-lang.org/glossary/index.html#uniform-access-principle
+  - https://martinfowler.com/bliki/UniformAccessPrinciple.html
 
 ## Talk with the duck
   - https://colterreed.com/talk-to-the-duck/
