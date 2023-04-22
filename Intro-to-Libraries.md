@@ -49,8 +49,9 @@ References
 
 ## Reactive Streams
 There are multiple reactive-stream implementations
-- anti-reactive - https://nurkiewicz.github.io/talks/2018/reactive-lessons
-  - too hard to read
+- CONS
+  - anti-reactive - https://nurkiewicz.github.io/talks/2018/reactive-lessons
+    - too hard to read
   - raisercostin experience
     - To many breaks of principle of least surprise.
       - Operations have too many gotcha, quirks, strange or un-intuitive behaviour.
