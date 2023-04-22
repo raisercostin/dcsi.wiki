@@ -51,6 +51,14 @@ References
 There are multiple reactive-stream implementations
 - anti-reactive - https://nurkiewicz.github.io/talks/2018/reactive-lessons
   - too hard to read
+  - raisercostin experience
+    - To many breaks of principle of least surprise.
+      - Operations have too many gotcha, quirks, strange or un-intuitive behaviour.
+        - how concat, merge differ?
+        - how subscribeOn, publishOn differ?
+        - when and how to execute subsequential, parallel
+          - these are also influenced by schedulers/executors
+      - Publishers(Flux, Mono) that aren't subscribed to do not execute and is easy to miss on this
 - short intro - https://www.baeldung.com/reactor-core
 - slides - https://www.slideshare.net/Pivotal/project-reactor-now-and-tomorrow
 - reactor https://projectreactor.io/ - best if jdk8, supported by springframework/pivotal, support in kotlin too
