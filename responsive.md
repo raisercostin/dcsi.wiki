@@ -1,4 +1,4 @@
-- Standard (srcset)
+- Standard (srcset, sizes, picture)
   - https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design
   - https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images
   - Sample - https://mdn.github.io/learning-area/html/multimedia-and-embedding/responsive-images/not-responsive.html
