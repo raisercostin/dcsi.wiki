@@ -12,3 +12,5 @@
   - *art direction problem* - The general problem whereby you want to serve different cropped images in that way, for various layouts, is commonly known as the art direction problem.
   - markdown responsive images
     - https://www.bennettnotes.com/notes/hugo-responsive-images-with-markdown-render-hook/
+- Conclusion
+  - Humans shouldn't doing this - https://cloudfour.com/thinks/responsive-images-101-part-9-image-breakpoints/#humans-shouldnt-be-doing-this
