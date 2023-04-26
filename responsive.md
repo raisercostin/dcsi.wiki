@@ -8,6 +8,13 @@
 - Study
   - https://cloudfour.com/thinks/responsive-images-101-definitions/
   - background css responsive images - https://cloudfour.com/thinks/responsive-images-101-part-8-css-images/
+  - https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images
+  - https://cloudfour.com/thinks/responsive-images-101-part-9-image-breakpoints/#humans-shouldnt-be-doing-this
+  - image services
+    - https://cloudfour.com/thinks/image-resizing-services/
+    - https://docs.google.com/spreadsheets/d/1e4qdGEoq7tqDCnY7iSSnl3OFoWkzhRfVAly-73A3uCc/edit#gid=0
+    - nginx plugins
+      - https://www.nginx.com/blog/responsive-images-without-headaches-nginx-plus/
 - Problems
   - *art direction problem* - The general problem whereby you want to serve different cropped images in that way, for various layouts, is commonly known as the art direction problem.
   - markdown responsive images
