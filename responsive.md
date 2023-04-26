@@ -2,6 +2,9 @@
   - https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design
   - https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images
   - Sample - https://mdn.github.io/learning-area/html/multimedia-and-embedding/responsive-images/not-responsive.html
+- Services - cloudification
+  - https://developers.cloudflare.com/images/image-resizing/responsive-images/
+  - https://cloudinary.com/blog/responsive_images_with_srcset_sizes_and_cloudinary#cloudification
 - Study
   - https://cloudfour.com/thinks/responsive-images-101-definitions/
   - background css responsive images - https://cloudfour.com/thinks/responsive-images-101-part-8-css-images/
