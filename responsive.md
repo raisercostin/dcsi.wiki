@@ -8,4 +8,7 @@
 - Study
   - https://cloudfour.com/thinks/responsive-images-101-definitions/
   - background css responsive images - https://cloudfour.com/thinks/responsive-images-101-part-8-css-images/
-- *art direction problem* - The general problem whereby you want to serve different cropped images in that way, for various layouts, is commonly known as the art direction problem.
+- Problems
+  - *art direction problem* - The general problem whereby you want to serve different cropped images in that way, for various layouts, is commonly known as the art direction problem.
+  - markdown responsive images
+    - https://www.bennettnotes.com/notes/hugo-responsive-images-with-markdown-render-hook/
