@@ -9,6 +9,8 @@
     - key-value
     - graph
 - ORM - Object Relational Mapping
+- ORM vs non ORM
+  - https://github.com/bwajtr/java-persistence-frameworks-comparison
 - impedance mismatch
   - mapping object hierarchies to one or multiple tables - https://www.baeldung.com/hibernate-inheritance
 - session
