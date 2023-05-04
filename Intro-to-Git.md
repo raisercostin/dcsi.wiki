@@ -18,6 +18,7 @@ git config --global credential.helper wincred
 
 # Don't autocorrect EndOfLines between windows/linux/osx
 git config --global core.autocrlf false
+git config --global pull.rebase true
 
 # Use iso date format YYYY-MM-DD HH:mm:ss +Z: like in 2006-07-03 17:18:43 +0200
 git config --global log.date iso8601
