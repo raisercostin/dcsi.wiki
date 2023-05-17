@@ -12,6 +12,8 @@ The following is a list of **principles** that are the highest kind of rules tha
 ## PLS - Principle of Least Surprise
 - http://principles-wiki.net/principles:principle_of_least_surprise
 - https://en.wikipedia.org/wiki/Principle_of_least_astonishment
+- A special form of breaking/violating PLS is **puzzlers**
+  Please do not write puzzlers and do not fall for the game of understanding them except once when you convert them to proper, explicit behavior.
 
 ## KISS - Keep It Simple
 - http://principles-wiki.net/principles:keep_it_simple_stupid
