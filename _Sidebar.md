@@ -24,7 +24,7 @@
       * [[Security]]
       * [[Server & Networking]] load balancing,
     * [[Principles]]
-      * PLS - Principle of Least Surprise
+      * PLS - Principle of Least Surprise (akka no puzlers)
       * SRP - Single Responsibility Principle
       * KISS - Keep It Simple
       * YAGNI - You aint gona need it
