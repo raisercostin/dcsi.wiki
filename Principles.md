@@ -14,6 +14,11 @@ The following is a list of **principles** that are the highest kind of rules tha
 - https://en.wikipedia.org/wiki/Principle_of_least_astonishment
 - A special form of breaking/violating PLS is **puzzlers**
   Please do not write puzzlers and do not fall for the game of understanding them except once when you convert them to proper, explicit behavior.
+  Notorious languages that are breaking PLS:
+  - bash - for a sane subset see
+    - https://google.github.io/styleguide/shellguide.html
+  - perl
+  - javascript - for a sane subset see [JavaScript: The Good Parts - Douglas Crockford](https://www.goodreads.com/author/show/1290380.Douglas_Crockford)
 
 ## KISS - Keep It Simple
 - http://principles-wiki.net/principles:keep_it_simple_stupid
