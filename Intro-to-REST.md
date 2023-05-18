@@ -3,7 +3,7 @@ REST comes from [REpresentational State Transfer](https://en.wikipedia.org/wiki/
 # Best practices
 - https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 - https://softwareengineering.stackexchange.com/a/273359/5218
-- http codes should not represent business logic
+- ⚠️ http codes should not represent business logic
   * [http code rest vs business - Google Search](https://www.google.com/search?q=http+code+rest+vs+business&rlz=1C1GCEA_enRO821RO821&oq=http+code+rest+vs+business&aqs=chrome..69i57.4143j0j7&sourceid=chrome&ie=UTF-8)
   * [rest - Should HTTP status codes be used to represent business logic errors on a server? - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/341732/should-http-status-codes-be-used-to-represent-business-logic-errors-on-a-server)
   * [rest - Why would HTTP response code be used in RESTful service to indicate business related logic? - Stack Overflow](https://stackoverflow.com/questions/51187173/why-would-http-response-code-be-used-in-restful-service-to-indicate-business-rel)
@@ -19,6 +19,11 @@ REST comes from [REpresentational State Transfer](https://en.wikipedia.org/wiki/
   * [What http error to return in case of validation and business rules in a domain driven design api - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/405223/what-http-error-to-return-in-case-of-validation-and-business-rules-in-a-domain-d)
   * [rest - Http Status Code When Downstream Validation Fails - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/399962/http-status-code-when-downstream-validation-fails)
   * [server - Should I use HTTP status codes to describe application level events - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/305250/should-i-use-http-status-codes-to-describe-application-level-events)
+    > Very insightful. The strongest argument here is the (impedance) mismatch between HTTP status codes and your app's return values. This can become a nightmare on the long run. Further, I highly support the separation of concerns between the transport (HTTP) and the payload (app data). If you mistype the URL of a service endpoint, you get a 404. If you ask the service for a non-existent item, you get an app-specific message (maybe with additional information you can use to solve the problem).
+    CONS:
+    - 1) You must make your request/response logic a subset of the HTTP rules; or 
+    - 2) You must reuse certain rules, and then the separation of concerns tends to get fuzzy.
+    - The other benefit of this approach, which is worth mentioning, is that applications should, generally speaking, not be dependent upon an underlying transport protocol (from a logical point of view).
 
 # Tools
 - postman
