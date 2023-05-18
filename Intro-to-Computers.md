@@ -1,0 +1,1 @@
+- What Every Programmer Should Know About Memory - Ulrich Drepper - https://akkadia.org/drepper/cpumemory.pdf
