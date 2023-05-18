@@ -1,5 +1,7 @@
 REST comes from [REpresentational State Transfer](https://en.wikipedia.org/wiki/Representational_state_transfer). It is a way of encoding state in the url/uri.
-- Status codes - https://www.mnot.net/blog/2017/05/11/status_codes
+- Status codes
+  - https://www.mnot.net/blog/2017/05/11/status_codes
+  - https://www.restapitutorial.com/httpstatuscodes.html
 
 # Best practices
 - https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
