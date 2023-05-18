@@ -1,4 +1,5 @@
 REST comes from [REpresentational State Transfer](https://en.wikipedia.org/wiki/Representational_state_transfer). It is a way of encoding state in the url/uri.
+- Status codes - https://www.mnot.net/blog/2017/05/11/status_codes
 
 # Best practices
 - https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
@@ -18,6 +19,8 @@ REST comes from [REpresentational State Transfer](https://en.wikipedia.org/wiki/
   * [Designing a REST API: setting business logic error codes in http headers or within the response payload - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/296793/designing-a-rest-api-setting-business-logic-error-codes-in-http-headers-or-with)
   * [What http error to return in case of validation and business rules in a domain driven design api - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/405223/what-http-error-to-return-in-case-of-validation-and-business-rules-in-a-domain-d)
   * [rest - Http Status Code When Downstream Validation Fails - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/399962/http-status-code-when-downstream-validation-fails)
+    > HTTP Status Codes are only designed to tell you about the status of your HTTP transmissions. They have no notion of "business rules."
+    > Stick to 200 and 400. When you get a 400, you can retry the request or fail it. When you get a 200, your message is valid; you can then check the returned metadata for status information from your application (i.e. whether the payment succeeded or not).
   * [server - Should I use HTTP status codes to describe application level events - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/305250/should-i-use-http-status-codes-to-describe-application-level-events)
     > Very insightful. The strongest argument here is the (impedance) mismatch between HTTP status codes and your app's return values. This can become a nightmare on the long run. Further, I highly support the separation of concerns between the transport (HTTP) and the payload (app data). If you mistype the URL of a service endpoint, you get a 404. If you ask the service for a non-existent item, you get an app-specific message (maybe with additional information you can use to solve the problem).
     CONS:
@@ -26,12 +29,17 @@ REST comes from [REpresentational State Transfer](https://en.wikipedia.org/wiki/
     - The other benefit of this approach, which is worth mentioning, is that applications should, generally speaking, not be dependent upon an underlying transport protocol (from a logical point of view).
 
 # Tools
-- postman
-  - https://www.getpostman.com/
-- [SoapUI](www.soapui.org)
+- vscode plugin
+  - https://marketplace.visualstudio.com/items?itemName=humao.rest-client
+    - simple http files similar to get/post requests but also with variables
+    - http files are sources shared with the team in the project
 - swagger
 - JSON path evaluator online
   - http://jsonpath.com/
+## Not recommended
+  - postman - https://www.getpostman.com/
+    - vendor lock-in, proprietary format, needs cloud account, forces team to make accounts, in the end you must pay for simple things
+  - [SoapUI](www.soapui.org) - old style, desktop app
 
 ## API discovery
 - [SoapUI](www.soapui.org)
