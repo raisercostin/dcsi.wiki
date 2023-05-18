@@ -7,6 +7,7 @@ REST comes from [REpresentational State Transfer](https://en.wikipedia.org/wiki/
 - idempotence - https://www.restapitutorial.com/lessons/idempotency.html
 
 # Best practices
+- api design topics - https://github.com/RestCheatSheet/api-cheat-sheet#api-design-cheat-sheet
 - https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 - https://softwareengineering.stackexchange.com/a/273359/5218
 - ⚠️ http codes should not represent business logic
