@@ -3,6 +3,9 @@ REST comes from [REpresentational State Transfer](https://en.wikipedia.org/wiki/
   - https://www.mnot.net/blog/2017/05/11/status_codes
   - https://www.restapitutorial.com/httpstatuscodes.html
 
+# Notions
+- idempotence - https://www.restapitutorial.com/lessons/idempotency.html
+
 # Best practices
 - https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 - https://softwareengineering.stackexchange.com/a/273359/5218
