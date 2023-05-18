@@ -114,6 +114,7 @@
       * [[Intro to Profiling]], [[Intro to Performance]]
       * [[Intro to Code Review]]
     * [[Intro to Functional]]
+    * [[Intro to Computers]] memory, cpu, hardware, neuman, computer science, devices
     * [[Intro to OFM]]
     * [[Intro to Databases]] [[Intro to Database Migration]] ORM, ObjectRelationalMapping, Hibernate, JPA, ebeanorm
     * [[Advanced in Databases]] - optimistic lock, pessimistic lock
