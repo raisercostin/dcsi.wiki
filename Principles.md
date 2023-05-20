@@ -6,6 +6,16 @@ The **fixed forms** are principles, philosophies, paradigms, patterns, anti-patt
 
 The following is a list of **principles** that are the highest kind of rules that can guide a novice on resolving situations/tendencies of any type of computing entity: code, components, packages, containers, systems.
 
+## Intention First
+- a style of development where you first clarify the intention: what is given, what you need and only then you focus on how (if is really needed)
+- functional is more, is intention only - because implementation is implemented once in the engine and is hidden from sight
+  - see SQL
+- imperative could be intention first if the method is first defined
+  - TDD (Design, Development) also focuses on intention first
+- focusing on intention first you have a good chance of getting rid of all **accidental complexity**
+- Corollary: 
+  - Do not add accidental complexity/data (noise)
+
 ## SRP - Single Responsibility Principle
 - enables composable features
 
@@ -112,6 +122,8 @@ This "law" is a little more controversial than others. There
 - https://www.eventstore.com/cqrs-pattern
 
 # Rules - future Principles?
+- Do not destroy information
+- Do not add accidental complexity/data (noise)
 - Event sourcing
 - Dumb Code Smart Structures
 - Null is not an Object
@@ -128,7 +140,6 @@ This "law" is a little more controversial than others. There
 - FailFast
 - Elegant Objects
 - Defer Execution - do not compute what is not needed. See functional style.
-- Do not destroy information
 - No Code > Good Code > Incomplete Code > Wrong Code
   (good information > incomplete information > wrong information)
 - Conservative code (open close principle)
