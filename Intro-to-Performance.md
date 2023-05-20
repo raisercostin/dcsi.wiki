@@ -13,7 +13,7 @@ Is not premature optimization when the BigO is changed.
   - https://colin-scott.github.io/personal_website/research/interactive_latency.html
   - https://imgur.com/8LIwV4C
   - https://www.reddit.com/r/programare/comments/yqjh6k/c%C3%A2t_de_important%C4%83_este_nota%C8%9Bia_big_o_%C8%99i_unde_ne/
-
+  - so Embedded Database vs External In-Memory Database vs External Database is affected by these latencies
 
 Performance refers to several aspects that are described well at https://en.wikipedia.org/wiki/Computer_performance
 
