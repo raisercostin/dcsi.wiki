@@ -9,7 +9,7 @@ The following is a list of **principles** that are the highest kind of rules tha
 ## Intention First
 - a style of development where you first clarify the intention: what is given, what you need and only then you focus on how (if is really needed)
 - functional is more, is intention only - because implementation is implemented once in the engine and is hidden from sight
-  - see SQL
+  - see SQL, CSS selectors, regex
 - imperative could be intention first if the method is first defined
   - TDD (Design, Development) also focuses on intention first
 - focusing on intention first you have a good chance of getting rid of all **accidental complexity**
