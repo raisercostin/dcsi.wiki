@@ -1,8 +1,8 @@
 Design is a battlefield of multiple acting forces that each drags/push/**force** the design in a specific way. One some we need to act immediately for some we let them to build pressure and will act later when the decision becomes clearer. Nevertheless is good to understand the stressors.
 
-Design can be learned organically: first learn some fixed forms, after spent entire life getting rid of them.
+Design can be learned organically: first learn some fixed forms, after that get rid of them.
 
-The **fixed forms** are principles, philosophies, paradigms, patterns, anti-patterns, idioms, code smells, rules of thumb, adagios, mantras, best practices etc. Some of them applies to the way things are (items and the relationship between them), some of them talk about a process or thinking process (how to move from one state to other). The first are called design principles, the later process principles.
+The **fixed forms** are guidelines, principles, philosophies, paradigms, patterns, anti-patterns, idioms, code smells, rules of thumb, adagios, mantras, best practices etc. Some of them applies to the way things are (items and the relationship between them), some of them talk about a process or thinking process (how to move from one state to other). The first are called design principles, the later process principles.
 
 The following is a list of **principles** that are the highest kind of rules that can guide a novice on resolving situations/tendencies of any type of computing entity: code, components, packages, containers, systems.
 
@@ -69,6 +69,7 @@ A part(component, class, api, schema, server) should be Open for extension, Clos
 
 ## DIP - Dependency Inversion Principle / IoC - Inversion of Control
 - https://martinfowler.com/bliki/InversionOfControl.html
+- https://martinfowler.com/articles/dipInTheWild.html#YouMeanDependencyInversionRight
 
 ## POE - Premature Optimization is Evil
 Premature Optimization is the Root of all Evil
