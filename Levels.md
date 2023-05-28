@@ -1,0 +1,2 @@
+- https://www.dotkam.com/2007/05/07/the-seven-stages-of-expertise-in-software-engineering/
+- [revobet - Rates & Knowledge - matrix.pdf](https://github.com/raisercostin/software-wiki/files/11585200/revobet.-.Rates.Knowledge.-.matrix.pdf)
