@@ -1,3 +1,5 @@
+# Concepts
+- etag
 # Web technologies:
   - tcp/ip
     - https://en.wikipedia.org/wiki/Internet_protocol_suite
