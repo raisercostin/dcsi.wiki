@@ -122,10 +122,33 @@ This "law" is a little more controversial than others. There
 - https://martinfowler.com/bliki/CommandQuerySeparation.html
 - https://www.eventstore.com/cqrs-pattern
 
+## Event sourcing
+- https://chat.openai.com/share/ec4d7635-f0d3-4c5f-b442-cb15efbf1b1d
+
+### Ordering
+You're right in identifying the importance of applying events in order for them to properly reflect the state of the system. This can be a particularly tricky challenge when dealing with distributed systems and multiple data sources. Here are some techniques to address this:
+- Sequence Numbers: They're the most basic way to ensure events are processed in order. Each event gets a unique, incrementing identifier. As long as all components respect the order of these identifiers, they will process the events in the correct sequence.
+- Timestamps: Timestamps are another common way to order events. However, they can be tricky to use correctly due to the risk of clock skew and the difficulty of guaranteeing exact synchronization across distributed systems.
+- Vector Clocks: Vector clocks are an extension of logical clocks and can be used in distributed systems to figure out the order of events. They provide a partial ordering of events based on causality, meaning "Event A happened before Event B". This helps in resolving conflicts when merging events from different sources.
+- Lamport Clocks: Similar to vector clocks, Lamport clocks are a logical clock system used to determine the order of events in a distributed system. It provides a partial ordering of events with the causal ordering property.
+  - https://martinfowler.com/articles/patterns-of-distributed-systems/lamport-clock.html
+- Global Transaction IDs: In some distributed systems, a global transaction ID is used to order events. This requires more coordination, as every event across the system must be associated with a globally unique ID that also encodes ordering information.
+- Kafka Offsets: If you're using Kafka, it assigns each event a unique, incremental ID called an offset. Kafka guarantees that events within a partition are in the order they were written. However, this order does not extend across partitions.
+
+### Conflicting
+When merging messages from two independent sources, one approach is to use a Conflict-free Replicated Data Type (CRDT). CRDTs are data structures that allow multiple replicas to be updated independently and concurrently, then merged with a guaranteed mathematically correct outcome.
+
+For deeper insights into these topics, you might want to consider the following resources:
+- "Distributed Systems for Fun and Profit" by Mikito Takada
+- "Designing Data-Intensive Applications" by Martin Kleppmann
+- "Data and Reality" by William Kent
+- The DynamoDB paper from Amazon
+- Blogs and articles by Leslie Lamport, inventor of Lamport Clocks
+- Resources about Apache Kafka for understanding Kafka Offsets
+
 # Rules - future Principles?
 - Do not destroy information
 - Do not add accidental complexity/data (noise)
-- Event sourcing
 - Dumb Code Smart Structures
 - Null is not an Object
 - Array is not an Object
