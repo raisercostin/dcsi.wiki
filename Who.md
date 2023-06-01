@@ -1,1 +1,6 @@
- - https://en.wikipedia.org/wiki/Turing_Award
+- Turing Award - https://en.wikipedia.org/wiki/Turing_Award
+- ACM - https://en.wikipedia.org/wiki/Association_for_Computing_Machinery
+- RFC - https://en.wikipedia.org/wiki/Request_for_Comments
+- IETF - https://en.wikipedia.org/wiki/Internet_Engineering_Task_Force
+- IEEE - https://en.wikipedia.org/wiki/Institute_of_Electrical_and_Electronics_Engineers
+- MIT - http://web.mit.edu/romania/www/members/alumni.html
