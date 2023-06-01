@@ -125,7 +125,7 @@ This "law" is a little more controversial than others. There
 ## Event sourcing
 - https://chat.openai.com/share/ec4d7635-f0d3-4c5f-b442-cb15efbf1b1d
 
-### Ordering
+### Ordering - Causality, Time and Happens-Before
 You're right in identifying the importance of applying events in order for them to properly reflect the state of the system. This can be a particularly tricky challenge when dealing with distributed systems and multiple data sources. Here are some techniques to address this:
 - Sequence Numbers: They're the most basic way to ensure events are processed in order. Each event gets a unique, incrementing identifier. As long as all components respect the order of these identifiers, they will process the events in the correct sequence.
 - Timestamps: Timestamps are another common way to order events. However, they can be tricky to use correctly due to the risk of clock skew and the difficulty of guaranteeing exact synchronization across distributed systems.
