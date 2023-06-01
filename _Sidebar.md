@@ -23,7 +23,7 @@
     * Aspects
       * [[Security]]
       * [[Server & Networking]] load balancing,
-    * [[Principles]]
+    * [[Principles]] & Guidelines
       * PLS - Principle of Least Surprise (aka no puzzlers)
       * SRP - Single Responsibility Principle
       * KISS - Keep It Simple
@@ -36,6 +36,7 @@
       * DIP - Dependency Inversion Principle / Inversion of Control
       * Hollywood Principle - Don't call us We call you
       * Tell Don't Ask
+      * Event sourcing
     * [[Patterns]] - idioms, best practices, code smells
     * [[Intro to Problems]] - common problems: cache, logging, config, representing date, time, money
       * [[Intro to Libraries]] - reactive, reactor, commons, collections, apache, guava, logging, config, time, test, junit, vavr, immutable, lombok, mapping, mapstruct, time, joda, cache, Guava, Caffeine, and cache2k
