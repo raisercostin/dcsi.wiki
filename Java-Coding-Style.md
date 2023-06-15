@@ -11,7 +11,7 @@ Use minimal lombok
 - Best to use just `@ToString @EqualsAndHashCode` based on the documentation of @Data and @Value:
   - @Data = Equivalent to @Getter @Setter @RequiredArgsConstructor @ToString @EqualsAndHashCode
   - @Value= Equivalent to @Getter @FieldDefaults(makeFinal=true, level=AccessLevel.PRIVATE) @AllArgsConstructor @ToString @EqualsAndHashCode
-## 
+## Specialized
 - Lombok, Mapstruct, JPA
 - JPA
 - Exception Handling & Audit
