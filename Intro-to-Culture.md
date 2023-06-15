@@ -1,4 +1,7 @@
-
+# Interviewing
+Smart, Get things Done, Not a jerk
+- https://www.joelonsoftware.com/2006/10/25/the-guerrilla-guide-to-interviewing-version-30/
+- http://steve-yegge.blogspot.com/2008/06/done-and-gets-things-smart.html
 
 # Notions
 - brutal feedback - see netflix culture
