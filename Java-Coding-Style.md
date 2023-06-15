@@ -1,18 +1,64 @@
+### Kotlin
+- Use records
+### Scala
+- Use case classes
 # Java
 ## Records
+- Use records for java16
 ### java15 and smaller
 Use minimal lombok
 - Lombok's `@Data` and `@Value` generate getters and setters that is a bad practice to have (to add link to argument).
 - Best to use just `@ToString @EqualsAndHashCode` based on the documentation of @Data and @Value:
   - @Data = Equivalent to @Getter @Setter @RequiredArgsConstructor @ToString @EqualsAndHashCode
   - @Value= Equivalent to @Getter @FieldDefaults(makeFinal=true, level=AccessLevel.PRIVATE) @AllArgsConstructor @ToString @EqualsAndHashCode
-### Java16
-- Use records
-### Kotlin
-- Use records
-### Scala
-- Use case classes
-
+## 
+- Lombok, Mapstruct, JPA
+- JPA
+- Exception Handling & Audit
+- Formatting and cleanup configuration
+- Vavr lesons
+  - jackson should read to java Iterable/List (vavr reads native java and then converts)
+  - every step in vavr generates a new collection is not good for heap
+    - preferable to use `vavr.Iterator` or `RichIterable`
+  - jackson write can use Iterable for writing which is perfect. You don't need to have full structures but just to iterate on some
+  - domain should be in VAVR since is imutable and can be changed while iterating over without any concurrency issues
+- Vavr - use `RichIterable`
+  - `RichIterable.fromVavr` - should be used on top of any `vavr.Traversable`. This is just a wrapper so is O(1).
+  - `RichIterable.fromJava` - should be used on top of any `java.Collection` or `java.Iterable`. This is just a wrapper so is O(1).
+  - The operations on RichIterable are transitory so will not create intermediate vavr collections.
+  - If needed a `memoizeAsJava()` or `memoizeAsVavr` will create a collection and use the iterable on that further. In this way the previous filters/maps will not be applied on each iterator.
+  - Sorting/reversing and other operations will be transfered in java collections that are faster than vavr.
+  - In the future we might change the RichIterable implementation to be based on
+    - paguro - https://github.com/GlenKPeterson/Paguro
+      - see XForm - Functional transformations, like Clojure's transducers
+    - bifurcan
+      - virtual collections - https://github.com/lacuna/bifurcan#virtual-collections
+  - See more on https://github.com/lacuna/bifurcan/blob/master/doc/comparison.md
+- Vavr & jackson
+  - jackson library reads java lists then converts to vavr collections. Let's keep the java collections better or Iterable?
+- Doubles - see https://github.com/raisercostin/revomatico/wiki/Data-Structures
+  - search, remove or replace with BigDecimal any reference to
+    - `double` and `Double` field - replace with `BigDecimal`
+    - `doubleValue()` - conversion to double
+    - `new Double(value)` - with `BigDecimal.valueOf(value)`
+    - `Double.parseDouble(stringValue)` - with `new BigDecimal(stringValue)`
+    - com.google.common.math.DoubleMath
+    - comparing double using `==` or `equals` or `comparator` with the expectation to get a 0 in case of equality
+    - (!warning!) comparing Double or BigDecimal must be make with an epsilon/precision
+- Antipatterns
+  - `sorted` follwed by `reverse` or `reverseOrder`
+    - `.sorted(selector).reverse()` => `.sorted(comparator.reverse())`
+  - `sortBy` followed by `reverse`
+    - `.sortBy(selector).reverse()` => `.sorted(Comparator.comparing((T outcome) -> selector).reversed())`
+    - `.sortBy(selector).reverse()` => `.sortBy(-selector)` if is possible
+  - `sortBy` followed by `sortBy` - use a single sort(comparator)
+  - RichIterable has a sortByReversed
+    - `.sortBy(selector).reverse()` => `(RichIterable)list.sortByReversed(selector)`
+- Libraries
+  - async-http-client library
+    - WebClient (or WebClientLocation that is the jedio wrapper) that is very good async library
+    - Do Not Use
+      - Unirest, apache-http-client (sync/async), fibers
 ## Lombok, Mapstruct, JPA
 There are some issues when combining these technologies.
 
