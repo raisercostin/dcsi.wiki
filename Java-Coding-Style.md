@@ -1,16 +1,18 @@
-### Kotlin
-- Use records
-### Scala
-- Use case classes
-# Java
+# References
+- https://github.com/twitter-archive/commons/blob/master/src/java/com/twitter/common/styleguide.md
+- https://google.github.io/styleguide/javaguide.html
+
 ## Records
 - Use records for java16
-### java15 and smaller
-Use minimal lombok
-- Lombok's `@Data` and `@Value` generate getters and setters that is a bad practice to have (to add link to argument).
-- Best to use just `@ToString @EqualsAndHashCode` based on the documentation of @Data and @Value:
-  - @Data = Equivalent to @Getter @Setter @RequiredArgsConstructor @ToString @EqualsAndHashCode
-  - @Value= Equivalent to @Getter @FieldDefaults(makeFinal=true, level=AccessLevel.PRIVATE) @AllArgsConstructor @ToString @EqualsAndHashCode
+- java15 and smaller
+  - Use minimal lombok
+    - Lombok's `@Data` and `@Value` generate getters and setters that is a bad practice to have (to add link to argument).
+    - Best to use just `@ToString @EqualsAndHashCode` based on the documentation of @Data and @Value:
+      - @Data = Equivalent to @Getter @Setter @RequiredArgsConstructor @ToString @EqualsAndHashCode
+      - @Value= Equivalent to @Getter @FieldDefaults(makeFinal=true, level=AccessLevel.PRIVATE) @AllArgsConstructor @ToString @EqualsAndHashCode
+- Kotlin - Use records
+- Scala - Use case classes
+
 ## Specialized
 - Lombok, Mapstruct, JPA
 - JPA
