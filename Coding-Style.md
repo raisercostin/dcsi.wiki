@@ -13,6 +13,7 @@ Standing on the shoulders of giants:
   - https://google.github.io/styleguide/
 
 # Java
+- go - https://github.com/raisercostin/software-wiki/wiki/Java-Coding-Style
 - Lombok, Mapstruct, JPA
 - JPA
 - Exception Handling & Audit
