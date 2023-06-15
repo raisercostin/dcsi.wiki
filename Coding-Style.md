@@ -8,8 +8,4 @@ Standing on the shoulders of giants:
   - https://twitter.github.io/effectivescala/
 - Others
   - https://google.github.io/styleguide/
-
-# Java
-- https://github.com/twitter-archive/commons/blob/master/src/java/com/twitter/common/styleguide.md
-- https://google.github.io/styleguide/javaguide.html
-- https://github.com/raisercostin/software-wiki/wiki/Java-Coding-Style
+- Java - [[Java-Coding-Style]]
