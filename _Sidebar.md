@@ -16,6 +16,7 @@
     * [[Language Tools|Tools#language]]
     * [[Concepts as Tools|Tools#concepts]] spec maturity
     * [[Streaming Tools]]
+    * [[Process Tools]] psychology, analytical paralysis
     * Special
       * [[fiddler]] kotlin,javascript,scala
       * [[translator]] scala->kotlin, java->kotlin
