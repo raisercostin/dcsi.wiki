@@ -4,16 +4,16 @@ Standing on the shoulders of giants:
   - http://contribute.jquery.org/style-guide/js/#equality
 - Vue
   - https://vuejs.org/v2/style-guide/
-- Java
-  - https://github.com/twitter-archive/commons/blob/master/src/java/com/twitter/common/styleguide.md
-  - https://google.github.io/styleguide/javaguide.html
 - Scala
   - https://twitter.github.io/effectivescala/
 - Others
   - https://google.github.io/styleguide/
 
 # Java
-- go - https://github.com/raisercostin/software-wiki/wiki/Java-Coding-Style
+- Java
+  - https://github.com/raisercostin/software-wiki/wiki/Java-Coding-Style
+  - https://github.com/twitter-archive/commons/blob/master/src/java/com/twitter/common/styleguide.md
+  - https://google.github.io/styleguide/javaguide.html
 - Lombok, Mapstruct, JPA
 - JPA
 - Exception Handling & Audit
