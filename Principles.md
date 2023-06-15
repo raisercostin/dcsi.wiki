@@ -148,8 +148,33 @@ For deeper insights into these topics, you might want to consider the following 
 - Blogs and articles by Leslie Lamport, inventor of Lamport Clocks
 - Resources about Apache Kafka for understanding Kafka Offsets
 
+## Preserve information
+- Do not destroy/discard information. For example when ignoring properties you might ignore important information that is there but is invisible for software.
+```
+  @JsonIgnoreProperties(ignoreUnknown = true)
+  public class ServiceResponse {
+    public String id;
+    public String code;
+    //public String message;
+  }
+```
+- In this case you can use `@JsonAnySetter` with a map.
+  ```
+  @JsonIgnore
+  public Map<String, Object> dynamic = Maps.newTreeMap();
+
+  @JsonAnyGetter
+  private Map<String, Object> getValues() {
+    return dynamic;
+  }
+
+  @JsonAnySetter
+  public void set(String name, Object value) {
+    dynamic.put(name, value);
+  }
+  ```
+
 # Rules - future Principles?
-- Do not destroy information
 - Do not add accidental complexity/data (noise)
 - Dumb Code Smart Structures
 - Null is not an Object
