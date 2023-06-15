@@ -1,0 +1,1 @@
+- analytical paralysis, get things done (not just be smart) - see [[Test-Driven-Development]]
