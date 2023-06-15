@@ -149,15 +149,16 @@ For deeper insights into these topics, you might want to consider the following 
 - Resources about Apache Kafka for understanding Kafka Offsets
 
 ## Preserve information
-- Do not destroy/discard information. For example when ignoring properties you might ignore important information that is there but is invisible for software.
-```
+- Do not destroy/discard information.
+- For example when ignoring properties you might ignore important information that is there but is invisible for software.
+  ```
   @JsonIgnoreProperties(ignoreUnknown = true)
   public class ServiceResponse {
     public String id;
     public String code;
     //public String message;
   }
-```
+  ```
 - In this case you can use `@JsonAnySetter` with a map.
   ```
   @JsonIgnore
