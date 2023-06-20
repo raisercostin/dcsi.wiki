@@ -174,6 +174,19 @@ For deeper insights into these topics, you might want to consider the following 
     dynamic.put(name, value);
   }
   ```
+- Sample that breaks
+  - Bad
+    ```
+    }catch(Exception e){
+      //Do nothing with e
+    }
+    ```
+  - Best - preserving information in e
+    ```
+    }catch(Exception e){
+      log.debug("Ignoring exception but still log if we need to start debug",e);
+    }
+    ```
 
 # Rules - future Principles?
 - Do not add accidental complexity/data (noise)
