@@ -181,12 +181,13 @@ For deeper insights into these topics, you might want to consider the following 
       //Do nothing with e
     }
     ```
-  - Best - preserving information in e
+  - Best - preserving information existing in exception
     ```
     }catch(Exception e){
       log.debug("Ignoring exception but still log if we need to start debug",e);
     }
     ```
+   ⚠️ If this exception is a legitimate business error we inform at debug level. We don't want to log normal business situations with stacktraces. On some circumstances we might want to investigate and need to know full details. Think: what if an NPE is thrown in such try? NPE is not a business error but a development error. So in strange cases we need to be able to enable debug and see what is happening. But in the rest business errors we don't need to log anything.
 
 # Rules - future Principles?
 - Do not add accidental complexity/data (noise)
