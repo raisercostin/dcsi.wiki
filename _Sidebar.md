@@ -39,6 +39,7 @@
       * Hollywood Principle - Don't call us We call you
       * Tell Don't Ask
       * Event sourcing
+      * NIHS - Not invented here syndrome
     * [[Patterns]] - idioms, best practices, code smells
     * [[Intro to Problems]] - common problems: cache, logging, config, representing date, time, money
       * [[Intro to Libraries]] - reactive, reactor, commons, collections, apache, guava, logging, config, time, test, junit, vavr, immutable, lombok, mapping, mapstruct, time, joda, cache, Guava, Caffeine, and cache2k
