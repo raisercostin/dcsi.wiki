@@ -189,6 +189,22 @@ For deeper insights into these topics, you might want to consider the following 
     ```
    ⚠️ If this exception is a legitimate business error we inform at debug level. We don't want to log normal business situations with stacktraces. On some circumstances we might want to investigate and need to know full details. Think: what if an NPE is thrown in such try? NPE is not a business error but a development error. So in strange cases we need to be able to enable debug and see what is happening. But in the rest business errors we don't need to log anything.
 
+# Not Invented Here
+- After 20years of professional coding (30 of coding) I still discover myself that I'm breaking this while still thinking that I'm cured. This happens at higher and higher levels. The levels are:
+  - loops and functions - assembler, basic didn't have for,while but goto and labels.
+    - Use the language instructions.
+  - basic data structures and algorithms: lists, maps, arrays, stacks, lists, queues, arrays.
+    - Use the language standard libraries
+  - advanced data structures and algorithms: multimaps, trees, traversals, graphs
+    - Use common libraries.
+      - java: guava, vavr, apache commons
+  - general problems: configuration, logging, persistence access (database & like), rest api client and server
+  - domain specific problems/patterns
+    - Read, understand and use code written by colleagues
+- https://en.wikipedia.org/wiki/Not_invented_here
+
+
+
 # Rules - future Principles?
 - Do not add accidental complexity/data (noise)
 - Dumb Code Smart Structures
@@ -201,7 +217,6 @@ For deeper insights into these topics, you might want to consider the following 
   - ![image](https://user-images.githubusercontent.com/1624467/190867424-a019e91f-a16f-4921-b79e-1781de53f30a.png)
 - Programming to Interfaces
   - https://www.baeldung.com/cs/program-to-interface
-- [[NIHS]] - Not Invented Here Syndrome
 - DCSS - Dumb code, smart structures
 - FailFast
 - Elegant Objects
