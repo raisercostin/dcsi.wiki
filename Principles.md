@@ -189,7 +189,7 @@ For deeper insights into these topics, you might want to consider the following 
     ```
    ⚠️ If this exception is a legitimate business error we inform at debug level. We don't want to log normal business situations with stacktraces. On some circumstances we might want to investigate and need to know full details. Think: what if an NPE is thrown in such try? NPE is not a business error but a development error. So in strange cases we need to be able to enable debug and see what is happening. But in the rest business errors we don't need to log anything.
 
-# Not Invented Here
+# NIHS - Not Invented Here Syndrome
 - After 20years of professional coding (30 of coding) I still discover myself that I'm breaking this while still thinking that I'm cured. This happens at higher and higher levels. The levels are:
   - loops and functions - assembler, basic didn't have for,while but goto and labels.
     - Use the language instructions.
@@ -201,9 +201,14 @@ For deeper insights into these topics, you might want to consider the following 
   - general problems: configuration, logging, persistence access (database & like), rest api client and server
   - domain specific problems/patterns
     - Read, understand and use code written by colleagues
+    - Use libraries used by domain/industry
+  - frameworks: web, integration
+    - Use frameworks where others already decided on a selection of libraries that go well together.
+  - products: email, database
+    - Use external self contained products with minimal code changes (plugins)
+  - services: search, mail distribution, hosting
+    - Use external services/SAAS - no need to invent scalability, maintenance, procedures, etc.
 - https://en.wikipedia.org/wiki/Not_invented_here
-
-
 
 # Rules - future Principles?
 - Do not add accidental complexity/data (noise)
