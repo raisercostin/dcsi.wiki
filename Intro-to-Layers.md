@@ -5,12 +5,19 @@ Trditional layers are: frontent, backend.
 This layers pertains to how the external world interacts with your software.
 
 ## Frontend notions
-- performance metrics
-  - stable ones - https://web.dev/vitals/#stable
   - https://web.dev/user-centric-performance-metrics
-- TBT - Total Blocking Time - https://web.dev/tbt
-- TTI - Time To Interactive - https://web.dev/tti
-- 
+  - core web vitals - https://web.dev/vitals/#stable: LCP, FID, CLS
+    - ![image](https://github.com/raisercostin/software-wiki/assets/1624467/40ac92ec-1cf2-4799-939f-746a95bf7eac)
+- metrics
+  - FCP - First Content Paint - https://web.dev/fcp
+  - LCP - Largest Content Paint - https://web.dev/lcp
+  - FID - First Input Delay - https://web.dev/fid
+  - INP - Interaction To Next Paint - https://web.dev/inp
+    - replaces FID in 2024 - First Input Delay - https://web.dev/fid
+  - TTI - Time To Interactive - https://web.dev/tti
+  - TBT - Total Blocking Time - https://web.dev/tbt
+  - CLS - Cumulative Layout Shift
+  - TTFB - Time to First Byte
 
 ## Frontend types
 There are several types of frontend applications that depend on how they are consumed: from mobile devices, desktop and laptop computers, other applications:
