@@ -5,7 +5,10 @@ Trditional layers are: frontent, backend.
 This layers pertains to how the external world interacts with your software.
 
 ## Frontend notions
-- TBT - Total Blocking Time - https://web.dev/tbt/?utm_source=devtools
+- https://web.dev/user-centric-performance-metrics
+- TBT - Total Blocking Time - https://web.dev/tbt
+- TTI - Time To Interactive - https://web.dev/tti
+- 
 
 ## Frontend types
 There are several types of frontend applications that depend on how they are consumed: from mobile devices, desktop and laptop computers, other applications:
