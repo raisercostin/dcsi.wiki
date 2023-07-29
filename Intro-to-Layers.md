@@ -5,7 +5,9 @@ Trditional layers are: frontent, backend.
 This layers pertains to how the external world interacts with your software.
 
 ## Frontend notions
-- https://web.dev/user-centric-performance-metrics
+- performance metrics
+  - stable ones - https://web.dev/vitals/#stable
+  - https://web.dev/user-centric-performance-metrics
 - TBT - Total Blocking Time - https://web.dev/tbt
 - TTI - Time To Interactive - https://web.dev/tti
 - 
