@@ -87,7 +87,7 @@ There are several types of frontend applications that depend on how they are con
     - angular.js
     - react.js
 ## Problems
-- width and height on images
+### Images Width and Height
   - About why we put width and height on an img that might contradict the "responsivness" . I talked with chatgpt4 here - https://chat.openai.com/share/30675f6d-fa87-4b4c-a05e-e278e16badd1
   - The short answer is that if the browser knows the aspect ratio of image without waiting till it downloads it then will be able to do layout computations faster and will not need to re-layout later.
   - ChatGPT says that the actual values do not matter so instead of 600x400 you could also give 3px and 2px . Else I doubt this since sometimes in css you could have enough space to let the image use the original space.
