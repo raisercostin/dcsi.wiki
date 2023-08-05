@@ -18,6 +18,8 @@ This layers pertains to how the external world interacts with your software.
   - TBT - Total Blocking Time - https://web.dev/tbt
   - CLS - Cumulative Layout Shift
   - TTFB - Time to First Byte
+- Notions
+  - FOUT - flash of unstyled text - https://web.dev/codelab-preload-web-fonts/
 
 ## Frontend types
 There are several types of frontend applications that depend on how they are consumed: from mobile devices, desktop and laptop computers, other applications:
