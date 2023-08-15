@@ -1,3 +1,8 @@
+- Planning
+  - What is the targeted End? - https://bitfieldconsulting.com/golang/career
+    - Seniority
+    - Management
+    - Independence
 - Colaboration forms
   - Romania
     - https://www.contzilla.ro/cum-poti-sa-colaborezi-cu-o-persoana-fizica-pe-firma/
