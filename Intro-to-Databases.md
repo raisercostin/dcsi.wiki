@@ -1,3 +1,17 @@
+# Best practices
+## Persistence layer
+  - JOOQ queries
+    - https://github.com/jOOQ/jOOQ
+  - spring JdbcTemplate queries
+  - deprecated
+    - returning Object[] from queries instead of POJO
+      - see https://stackoverflow.com/questions/13012584/jpa-how-to-convert-a-native-query-result-set-to-pojo-class-collection
+    - hibernate mappings
+    - hibernate queries
+    - hibernate native queries
+    - hibernate automagic fetch/lazy for one-to-many, many-to-one, many-to-many
+    - jdbc low level api
+
 # Concepts & Notions
 - Relational vs Non Relational Databases
   - Relational
