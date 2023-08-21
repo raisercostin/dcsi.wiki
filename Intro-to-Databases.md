@@ -2,6 +2,7 @@
 ## Persistence layer
   - JOOQ queries
     - https://github.com/jOOQ/jOOQ
+    - Please start to use jooq for queries instead of hibernate/jpa if is possible. Jooq respects much better the Principle of least surprise. No special sessions, no strange java abstractions on top of queries, dirty detection, special collections, etc. Is a much safer library than hibernate and jpa.
   - spring JdbcTemplate queries
   - deprecated
     - returning Object[] from queries instead of POJO
