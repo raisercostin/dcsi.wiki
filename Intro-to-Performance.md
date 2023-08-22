@@ -1,3 +1,8 @@
+# Books
+- Cormen - Data structures and algorithms - https://www.goodreads.com/book/show/108986.Introduction_to_Algorithms
+
+# Info
+
 BigO notation is important on understanding when performance should be a concern and when not.
 
 ![](https://www.geeksforgeeks.org/wp-content/uploads/mypic.png)
