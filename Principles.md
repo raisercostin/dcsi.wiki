@@ -57,6 +57,7 @@ Fix bugs in one place, future reuse and improvements done in one place.
 ## Hollywood Principle - Don't call us We call you
 - https://deviq.com/hollywood-principle/
 
+<a id="OCP"></a>
 ## OCP - Open Closed Principle
 A part(component, class, api, schema, server) should be Open for extension, Closed for modification
 - https://en.wikipedia.org/wiki/Open/closed_principle
