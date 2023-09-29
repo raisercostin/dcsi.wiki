@@ -8,6 +8,7 @@
 source https://aripd.com/posts/testing/
 
 # Bug fixing
+For one bug/activity there are multiple parallel feedback loops that should be analyzed in order to understand better and lower the probability of next similar mistake.
 There are multiple bugs that can be spotted by only one visible bug (be proactive):
 1. Base Bug - Bugul de fond
 2. Investigation Bug - if investigation took more than 10 seconds (some say minutes) to understand the root cause of the bug.
