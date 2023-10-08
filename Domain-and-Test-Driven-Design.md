@@ -64,7 +64,7 @@ There are tests
    - testing mapping params in controller - low value
    - testing code in service - huge value -> best ROI
 
-```
+```java
 package namek.auth;
 
 import static org.assertj.core.api.Assertions.assertThat;
@@ -73,9 +73,15 @@ import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 
-/***
- */
 class UserServiceTest {
+  @Test
+  void test() {
+    UserService us = new UserService(null, null);
+    //HttpAuthService auth = HttpAuthService.createForTests();
+    LocalSessionContext lsc = new LocalSessionContext();
+    assertThat(us.login(lsc.createSession(), "admin", "adminpass2").get().toString()).isEqualTo("");
+  }
+
   /***
    * Don't have persistance, serialization.
    * Technology adaptor.
