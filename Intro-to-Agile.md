@@ -16,3 +16,5 @@ Self organizing team
 - permanent improvement of team processes by tryng not to repeat solutions for
   - base problems
   - higher level problems
+
+![image](https://github.com/raisercostin/software-wiki/assets/1624467/0985d03d-8d41-41e9-ba62-3290a9002dd3)
