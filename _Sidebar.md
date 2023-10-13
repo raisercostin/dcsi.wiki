@@ -15,6 +15,7 @@
     * [[Infrastructure Tools|Tools#infrastructure]]
     * [[Language Tools|Tools#language]]
     * [[Concepts as Tools|Tools#concepts]] spec maturity
+      * [[Classes of Objects]]
     * [[Streaming Tools]]
     * [[Process Tools]] psychology, analytical paralysis
     * Special
