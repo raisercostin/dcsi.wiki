@@ -1,6 +1,6 @@
 ## Clasification
 The objects can be classified by the roles/behavior they exhibit:
-- **Structural Objects** - Long term wired objects
+- **Application Wired Objects** - Long term wired objects
   - These are objects that once created will stay and provide a "structure" of your app. A lot of times are singletones but not always.
   - Examples: services, repositories, catalogs
 - **Transfer Objects**
