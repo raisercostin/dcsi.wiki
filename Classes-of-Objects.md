@@ -1,9 +1,9 @@
 ## Clasification
 The objects can be classified by the roles/behavior they exhibit:
-- Structural Objects - Long term wired objects
+- **Structural Objects** - Long term wired objects
   - These are objects that once created will stay and provide a "structure" of your app. A lot of times are singletones but not always.
   - Examples: services, repositories, catalogs
-- Transfer objects
+- **Transfer Objects**
   - Input
   - Output
   - These are objects that exist to send information to a method and get the information back, but they are also short lived.
