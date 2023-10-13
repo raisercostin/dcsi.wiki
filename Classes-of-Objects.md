@@ -23,3 +23,7 @@ The objects can be classified by the roles/behavior they exhibit:
 
 ## Practices to asses
 - Is best to have only Domain Objects without mixing them with Structures and Structures Companions? Instead of returning `Option<Foo>` isn't better to create a `FooState` that is included in `Foo` ?
+
+## Legacy Refactoring Techniques
+- Add preconditions and postconditions
+- Fail fast. Think about where to move the exception/error condition to be called much sooner. In the end you will find the exact place that have the bug.
