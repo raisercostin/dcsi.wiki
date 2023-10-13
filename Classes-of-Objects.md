@@ -19,5 +19,7 @@ The objects can be classified by the roles/behavior they exhibit:
   - The need for setter/field injection show that there are circular dependencies.
   - A special form of circular dependency that is acceptable is one where one component is depending but can also create a second component: `new FirstComponent(){this.second = new SecondComponent(this);}`
   - Circular dependencies require a special lifecycle management: minimally in a form of creation and then registration and more often via a dependency injection framework.
+- Use **Companion Objects** instead of static methods. Create a field `instance` on a class that self instantiate it. Then refer the "static" methods via this instance field. This keeps the advantage of having normal classes: methods that can implement interfaces but also simple singleton.
+
 ## Practices to asses
 - Is best to have only Domain Objects without mixing them with Structures and Structures Companions? Instead of returning `Option<Foo>` isn't better to create a `FooState` that is included in `Foo` ?
