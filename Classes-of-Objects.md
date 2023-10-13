@@ -7,7 +7,11 @@ The objects can be classified by the roles/behavior they exhibit:
   - Input
   - Output
   - These are objects that exist to send information to a method and get the information back, but they are also short lived.
-
+- **Data Structures** - they are the data structures and attached algorithms to them: `List`, `Queue`, `Tree`, `RedBlackTree`, `Table`, etc.
+- **Structural Objects** - they companion objects of the Data Structures and Algorithms them (think `Map.Entry`, `Option.Some`, `Option.None`, `Try.Success`, `Try.Failure`, `Monad`, `Mono`, `Flux`). They get intermixed with domain objects
+- **Domain Objects** - objects that reflect the domain relation ships
+- **State Objects** are Domain Objects that contain state fields like: `state`, `description`, `isValid`, `reason` besides the normal fields.
+  - They are needed to replace a mix of Domain Objects with Structure Objects
 
 ## God practices
 - A function(method, component) should not receive and return Structural Objects. That is because the wiring is done at the beginning and that also forces the dependencies to be explicit.
@@ -15,3 +19,5 @@ The objects can be classified by the roles/behavior they exhibit:
   - The need for setter/field injection show that there are circular dependencies.
   - A special form of circular dependency that is acceptable is one where one component is depending but can also create a second component: `new FirstComponent(){this.second = new SecondComponent(this);}`
   - Circular dependencies require a special lifecycle management: minimally in a form of creation and then registration and more often via a dependency injection framework.
+## Practices to asses
+- Is best to have only Domain Objects without mixing them with Structures and Structures Companions? Instead of returning `Option<Foo>` isn't better to create a `FooState` that is included in `Foo` ?
