@@ -20,6 +20,7 @@ The objects can be classified by the roles/behavior they exhibit:
   - A special form of circular dependency that is acceptable is one where one component is depending but can also create a second component: `new FirstComponent(){this.second = new SecondComponent(this);}`
   - Circular dependencies require a special lifecycle management: minimally in a form of creation and then registration and more often via a dependency injection framework.
 - Use **Companion Objects** instead of static methods. Create a field `instance` on a class that self instantiate it. Then refer the "static" methods via this instance field. This keeps the advantage of having normal classes: methods that can implement interfaces but also simple singleton.
+- Never discard information. You can always later reduce it. If you have Security concerns delay them. Is not good to reduce information deep down. The system will not be debug/developer friendly. Like in premature optimization is the root of all evil, premature discarding of information is also evil.
 - see also https://github.com/raisercostin/software-wiki/wiki/Domain-and-Test-Driven-Design
 
 ## Practices to asses
