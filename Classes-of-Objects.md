@@ -29,3 +29,5 @@ The objects can be classified by the roles/behavior they exhibit:
 ## Legacy Refactoring Techniques
 - Add preconditions and postconditions
 - Fail fast. Think about where to move the exception/error condition to be called much sooner. In the end you will find the exact place that have the bug.
+
+- Do not purposely re-design before hacking the fix because the design might change anyway as a result of the new constraints added in test. Also this is the reason whitebox testing is fragile. So first add new constraints in the test, fix the test, redesign. Sometimes you are forced to redesign before because the technical debt blocks you in understanding or in easily changing current code. Read "Refactoring.Working with legacy code" in order to understand the code transformation process.
