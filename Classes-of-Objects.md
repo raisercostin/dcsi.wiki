@@ -36,3 +36,4 @@ The objects can be classified by the roles/behavior they exhibit:
 
 ## Problems
 - Refactoring triggers also data migration strategies: lenient input, fixing on the fly, @JsonAlias and @JsonSetter are usefull.
+- Searchable items
