@@ -1,3 +1,5 @@
+https://github.com/raisercostin/software-wiki/wiki/Intro-to-Steps
+
 ## 2023-10-19
 Algorithm for development
 
