@@ -12,6 +12,7 @@ The objects can be classified by the roles/behavior they exhibit:
 - **Domain Objects** - objects that reflect the domain relation ships
 - **State Objects** are Domain Objects that contain state fields like: `state`, `description`, `isValid`, `reason` besides the normal fields.
   - They are needed to replace a mix of Domain Objects with Structure Objects
+  - Sometimes modeled as DataStructures of domain objects but better to be modeled similar with NullObjects
 - Technical classification - useful for compiling
   - paramethers
   - fields
