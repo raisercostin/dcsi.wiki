@@ -12,6 +12,9 @@ The objects can be classified by the roles/behavior they exhibit:
 - **Domain Objects** - objects that reflect the domain relation ships
 - **State Objects** are Domain Objects that contain state fields like: `state`, `description`, `isValid`, `reason` besides the normal fields.
   - They are needed to replace a mix of Domain Objects with Structure Objects
+- Technical classification - useful for compiling
+  - paramethers
+  - fields
 
 ## God practices
 - A function(method, component) should not receive and return Structural Objects. That is because the wiring is done at the beginning and that also forces the dependencies to be explicit.
