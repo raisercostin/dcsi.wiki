@@ -1,4 +1,5 @@
-https://github.com/raisercostin/software-wiki/wiki/Intro-to-Steps
+[[Intro-to-Steps]]
+[[Classes-of-Objects]]
 
 ## 2023-10-19
 Algorithm for development
