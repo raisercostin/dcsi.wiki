@@ -8,7 +8,7 @@ The objects can be classified by the roles/behavior they exhibit:
   - Output
   - These are objects that exist to send information to a method and get the information back, but they are also short lived.
 - **Data Structures** - they are the data structures and attached algorithms to them: `List`, `Queue`, `Tree`, `RedBlackTree`, `Table`, etc.
-- **Structural Objects** - they companion objects of the Data Structures and Algorithms them (think `Map.Entry`, `Option.Some`, `Option.None`, `Try.Success`, `Try.Failure`, `Monad`, `Mono`, `Flux`). They get intermixed with domain objects
+- **Data Structures Companion Objects** - they companion objects of the Data Structures and Algorithms them (think `Map.Entry`, `Option.Some`, `Option.None`, `Try.Success`, `Try.Failure`, `Monad`, `Mono`, `Flux`). They get intermixed with domain objects
 - **Domain Objects** - objects that reflect the domain relation ships
 - **State Objects** are Domain Objects that contain state fields like: `state`, `description`, `isValid`, `reason` besides the normal fields.
   - They are needed to replace a mix of Domain Objects with Structure Objects
