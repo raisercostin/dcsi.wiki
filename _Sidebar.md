@@ -1,5 +1,6 @@
 # Table of Contents
   * [[Home]]
+  * [[Development Algorithm]]
   * [[Who]]'s who
   * [[Software Books]]
   * [[Career]], salary, salariu, brut, net, [[Levels]]
