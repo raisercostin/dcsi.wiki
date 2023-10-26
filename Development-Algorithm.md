@@ -1,6 +1,9 @@
 [[Intro-to-Steps]]
 [[Classes-of-Objects]]
 
+## 2023-10-26
+- developer centric coding - I want to use a method/object and this shows what are the needed arguments and those arguments should be easy to "fabric"/"create"/"lookup". Best is in some "companion" static methods (that are more powerful than constructors: meaningful names, null or other objects creation)
+
 ## 2023-10-19
 Algorithm for development
 
