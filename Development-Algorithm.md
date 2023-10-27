@@ -1,6 +1,9 @@
 [[Intro-to-Steps]]
 [[Classes-of-Objects]]
 
+## 2023-10-27
+- learning from ChatGPT about emerging trends and concepts: automated observability. The topic came as a request from me to fix the breaking of principle of least surprise when a save on a spring repository fails silently when is not called inside a transaction.
+  > Automated observability is an emerging trend that focuses on alerting developers to issues like this automatically. This is commonly seen in modern cloud-native setups but is also becoming relevant in traditional applications.
 ## 2023-10-26
 - developer centric coding - I want to use a method/object and this shows what are the needed arguments and those arguments should be easy to "fabric"/"create"/"lookup". Best is in some "companion" static methods (that are more powerful than constructors: meaningful names, null or other objects creation)
 
