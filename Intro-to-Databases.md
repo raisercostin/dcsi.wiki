@@ -1,6 +1,7 @@
 # Best practices
 ## No Hibernate/JPA
 - https://www.toptal.com/java/how-hibernate-ruined-my-career
+- https://www.reddit.com/r/java/comments/w4abyg/is_there_a_reason_to_not_use_spring_data_jpa_and/
 
 ## Persistence layer
   - JOOQ queries
