@@ -1,4 +1,7 @@
 # Best practices
+## No Hibernate/JPA
+- https://www.toptal.com/java/how-hibernate-ruined-my-career
+
 ## Persistence layer
   - JOOQ queries
     - https://github.com/jOOQ/jOOQ
