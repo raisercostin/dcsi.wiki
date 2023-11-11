@@ -4,8 +4,8 @@ Read this https://jvns.ca/blog/2023/01/13/examples-of-floating-point-problems/
 ## Libraries in java
 - standard: double, float, long, int and their object versions
 - arbitrary precision: BigInteger, BigDecimal
+  - BigDecimal: Part of Java’s standard library, ideal for high-precision arithmetic.
 - decimal4j - https://github.com/tools4j/decimal4j
-- BigDecimal: Part of Java’s standard library, ideal for high-precision arithmetic.
 - [Apache Commons Math](https://commons.apache.org/proper/commons-math/) Apache Commons Math: Comprehensive library providing advanced mathematics and statistics functions, including linear algebra, probability, and optimization.
 - [Joda-Money](https://github.com/JodaOrg/joda-money) Joda-Money: Specifically designed for handling money and currency, offering robust support for currencies and monetary amounts.
 - [Java Money (JSR 354)](https://github.com/JavaMoney/jsr354-api) Java Money (JSR 354): Standard API for representing, transporting, and performing calculations with Money and Currency.
