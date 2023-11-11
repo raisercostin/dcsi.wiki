@@ -1,7 +1,13 @@
 Topics: rounding, ceil, floor, base, integer, decimal, precision, mantis, exponent, significant, statistics
-Read this https://jvns.ca/blog/2023/01/13/examples-of-floating-point-problems/
+
+There are different needs when working with numbers in real systems
+- represent amounts/money - problems with rounding, rounding from base2 to base10 conversions but also additional currencies topic
+  - replace with java money
+  - https://www.baeldung.com/java-money-and-currency
+  - https://github.com/JavaMoney/jsr354-ri/blob/master/moneta-core/src/main/java/org/javamoney/moneta/FastMoney.java
 
 ## Java - fixed point arithmetic's (replacements of double, float)
+Read this https://jvns.ca/blog/2023/01/13/examples-of-floating-point-problems/
 - https://www.google.com/search?q=java+fast+decimal+limbrary
 - arbitrary precision: BigInteger, BigDecimal
   - BigDecimal: Part of Java’s standard library, ideal for high-precision arithmetic.
