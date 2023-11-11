@@ -1,6 +1,18 @@
 Topics: rounding, ceil, floor, base, integer, decimal, precision, mantis, exponent, significant, statistics
 Read this https://jvns.ca/blog/2023/01/13/examples-of-floating-point-problems/
 
+## Libraries in java
+- standard: double, float, long, int and their object versions
+- arbitrary precision: BigInteger, BigDecimal
+- decimal4j - https://github.com/tools4j/decimal4j
+- BigDecimal: Part of Java’s standard library, ideal for high-precision arithmetic.
+- [JScience](http://jscience.org/): Provides a robust framework for scientific computing, including units and measures, which are essential for precise calculations.
+- [EJML](https://ejml.org/) EJML (Efficient Java Matrix Library): A library for linear algebra and matrix operations, optimized for speed and memory usage.
+- [NumPy4J](https://github.com/numpy4j/numpy4j) NumPy4J: A library that allows for NumPy-like operations in Java, useful for those familiar with NumPy from Python.
+- [JGraphT](https://jgrapht.org/) - JGraphT: A library for graph theory, offering algorithms for numerical problems related to graph structures.
+- [Colt](https://dst.lbl.gov/ACSSoftware/colt/) Colt: Provides scalable scientific and technical computing in Java, with an emphasis on matrices and numerical algorithms.
+- [Java Algebra System](https://github.com/kredel/java-algebra-system) JAS (Java Algebra System): A library focused on algebra and polynomial calculations.
+
 ## Rounding is different depending on the radix
 - A number that have fixed digits in decimal might have a periodic digits in binary format (hence rounding errors)
 - https://en.wikipedia.org/wiki/Radix
