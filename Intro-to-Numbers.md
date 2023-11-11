@@ -1,4 +1,4 @@
-Topics: rounding, ceil, floor, base, integer, decimal, precision, mantis, exponent, significant, statistics
+> Topics: rounding, ceil, floor, base, integer, decimal, precision, mantis, exponent, significant, statistics
 
 There are different needs when working with numbers in real systems
 - represent amounts/money - problems with rounding, rounding from base2 to base10 conversions but also additional currencies topic
