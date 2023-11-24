@@ -11,6 +11,7 @@ Principles/rules related to exceptions:
   - even with exception handled (for example FileNotFound, or RuntimeException+file locked in a specific exception message, not generic IOException)
   - convert into a business response the strictest interpretation from the exception, root cause, messsage not entire exception, or worse base class Exception or IOException.
   - also always log as debug the exception (that will also print the stacktrace)
+- don't handle the exception twice: either convert it in business and log as debug or throw it
 - corolary: 
   - the exception variable must always be used -> compilation
   - the simplest thing: `throw new RuntimeException(e);`
