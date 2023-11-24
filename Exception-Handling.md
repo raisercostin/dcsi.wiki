@@ -14,10 +14,16 @@ Principles/rules related to exceptions:
 - corolary: 
   - the exception variable must always be used -> compilation
   - the simplest thing: `throw new RuntimeException(e);`
+    - you can configure your IDE to always put this code when the catch block is generated
+      - configure IDE with this block also for any method implementation. 'throw new RuntimeException("Not implemented yet!!!");` This works for both functions with result or without return (void).
     - as soon as possible convert the checked exception into a RuntimeException.
       - the checked exception breaks the encapsulation of the lowest method and force all the upper layers to know about that
       - the handling of the exception most of the time cannot be done at the lower level: for example can be handled by sending an email, logging, retrying, etc
 - design concerns: exceptions and errors are a mechanism that break the normal flow. it's hard to consider a real system (ideal systems can be imagined) without having exceptions. anyway they break the encapsulation. it's an undeclared way to return a different "response" than the actual response declared in signature. checked exceptions attempted to solve this but the practical world showed that introduce more problems that they solve
+- in the end check any codebase for the following anti-patterns:
+  - compilation: exception not used
+  - commented out exceptions
+  - explicit invocations of `printStackTrace()` use slf4j logging framework
 
 # 202X
 
