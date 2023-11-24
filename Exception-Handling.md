@@ -14,7 +14,7 @@ Principles/rules related to exceptions:
 - don't handle the exception twice: either convert it in business and log as debug or throw it
 - corolary: 
   - the exception variable must always be used -> compilation
-  - the simplest thing: `throw new RuntimeException(e);`
+  - the simplest thing: `throw new RuntimeException(e);` (@SneakyThrow lombok annotation if you have it in project)
     - you can configure your IDE to always put this code when the catch block is generated
       - configure IDE with this block also for any method implementation. 'throw new RuntimeException("Not implemented yet!!!");` This works for both functions with result or without return (void).
     - as soon as possible convert the checked exception into a RuntimeException.
@@ -30,6 +30,7 @@ Principles/rules related to exceptions:
   - compilation: exception not used
   - commented out exceptions
   - explicit invocations of `printStackTrace()` use slf4j logging framework
+- Attention to wrapped exception since the proper handling is usually based on root cause but of course context is also important.
 
 # 202X
 
