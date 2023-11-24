@@ -20,6 +20,11 @@ Principles/rules related to exceptions:
     - as soon as possible convert the checked exception into a RuntimeException.
       - the checked exception breaks the encapsulation of the lowest method and force all the upper layers to know about that
       - the handling of the exception most of the time cannot be done at the lower level: for example can be handled by sending an email, logging, retrying, etc
+- sometimes the handling is to ignore(is a small problem and can recover by ignoring). But in this case I don't want to pollute the log with stacktraces. The best pattern is:
+  ```
+  log.warn("Problem {}: {}. If you want full stacktrace enable log.", context, e.getMessage()); //this is simple with the message, no pollution of logs
+  log.debug("Problem {}: {}.", context, e);
+  ```
 - design concerns: exceptions and errors are a mechanism that break the normal flow. it's hard to consider a real system (ideal systems can be imagined) without having exceptions. anyway they break the encapsulation. it's an undeclared way to return a different "response" than the actual response declared in signature. checked exceptions attempted to solve this but the practical world showed that introduce more problems that they solve
 - in the end check any codebase for the following anti-patterns:
   - compilation: exception not used
