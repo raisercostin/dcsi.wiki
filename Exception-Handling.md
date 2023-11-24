@@ -1,3 +1,15 @@
+# 2023-11-24
+Principles/rules related to exceptions:
+- exceptions should only show unexpected behavior
+  - try not to use them as control flow
+  - when you see one in the log (stacktrace) this means that the executed code wasn't reviewed by a developer. unexpected situation.
+- don't throw information -> in order to fix them
+  - place where exception was thrown + context + state (in non pure functions, very complex in multi-threading code)
+  - to be able to reproduce the problem in investigation
+
+
+# 202X
+
 [![Download](https://img.shields.io/badge/page-idiomjava-red.svg)](label~JavaIdiom)
 
 ## Rules
