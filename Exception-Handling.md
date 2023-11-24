@@ -6,7 +6,18 @@ Principles/rules related to exceptions:
 - don't throw information -> in order to fix them
   - place where exception was thrown + context + state (in non pure functions, very complex in multi-threading code)
   - to be able to reproduce the problem in investigation
-
+- still exceptions are used for control flow (for example FileNotFound exception)
+- solution is to always log the stacktrace except if is handled as a normal business scenario (exception transformed in a business response/code)
+  - even with exception handled (for example FileNotFound, or RuntimeException+file locked in a specific exception message, not generic IOException)
+  - convert into a business response the strictest interpretation from the exception, root cause, messsage not entire exception, or worse base class Exception or IOException.
+  - also always log as debug the exception (that will also print the stacktrace)
+- corolary: 
+  - the exception variable must always be used -> compilation
+  - the simplest thing: `throw new RuntimeException(e);`
+    - as soon as possible convert the checked exception into a RuntimeException.
+      - the checked exception breaks the encapsulation of the lowest method and force all the upper layers to know about that
+      - the handling of the exception most of the time cannot be done at the lower level: for example can be handled by sending an email, logging, retrying, etc
+- design concerns: exceptions and errors are a mechanism that break the normal flow. it's hard to consider a real system (ideal systems can be imagined) without having exceptions. anyway they break the encapsulation. it's an undeclared way to return a different "response" than the actual response declared in signature. checked exceptions attempted to solve this but the practical world showed that introduce more problems that they solve
 
 # 202X
 
