@@ -1,6 +1,35 @@
 ## 
+Pentru a alege un produs trebuie sa treci prin cateva etape prin care definesti:
+- activitatile pe care vrei sa le faci si mijloacele - vezi legenda activitati
+- mijloacele - vezi legenda produselor
 
 ## Legende
+
+### Activitati/Operații si Unelte
+
+| Nume            | Scopul Operatiei/Activitati                           | Mijloace (Unelte, Produse)              |
+|-----------------|-------------------------------------------------------|-----------------------------------------|
+| Găurit          | Crearea de găuri în diverse materiale.                | Burghie, ciocane rotopercutoare.        |
+| Înșurubat       | Fixarea sau desfacerea șuruburilor.                   | Șurubelnițe electrice, mașini de înșurubat cu impact. |
+| Debitat         | Tăierea materialelor în bucăți sau forme specifice.    | Fierăstraie circulare, fierăstraie sabie, polizoare unghiulare. |
+| Frezat          | Crearea de caneluri sau forme complexe în materiale.  | Routere, freze.                         |
+| Rindeluit       | Nivelarea sau subțierea suprafețelor de lemn.         | Rindele electrice.                      |
+| Șlefuit         | Netezirea suprafețelor prin abrazare.                 | Șlefuitoare orbitale, șlefuitoare cu bandă. |
+| Demolat         | Distrugerea structurilor sau a materialelor dure.     | Ciocane rotopercutoare, ciocane demolatoare. |
+| Doborât, Tăiat  | Tăierea copacilor sau a ramurilor groase.             | Drujbe electrice sau cu motor termic.   |
+| Secționat       | Tăierea precisă a materialelor în secțiuni specifice. | Fierăstraie cu bandă, fierăstraie de masă. |
+| Fasonat         | Modelarea sau finisarea materialelor.                 | Polizoare, freze, rindele.              |
+| Cepuit          | Tăierea sau sculptarea lemnului într-un mod specific. | Rindele, dălți.                         |
+| Tocat           | Reducerea materialului în bucăți mici.                | Tocătoare de grădină.                   |
+| Tuns            | Reducerea lungimii vegetației.                        | Mașini de tuns iarba, trimmere.         |
+| Scarificat      | Aerarea și îndepărtarea stratului superficial de sol. | Scarificatoare pentru gazon.            |
+| Defrișat        | Îndepărtarea vegetației dense sau a arbuștilor.       | Drujbe, trimmere, mașini de tuns iarba. |
+| Evacuat         | Îndepărtarea deșeurilor sau a materialelor.           | Aspiratoare de șantier, suflante.       |
+| Irigat          | Aplicarea controlată a apei pentru udat.              | Sisteme de irigații, furtune.           |
+| Spălat          | Curățarea suprafețelor sau a obiectelor.              | Aparate de curățat cu presiune.         |
+| Suflat          | Îndepărtarea prafului sau a deșeurilor de pe suprafețe.| Suflante de grădină.                    |
+| Aspirat         | Curățarea prafului și a murdăriei de pe diverse suprafețe.| Aspiratoare, aspiratoare de șantier. |
+
 ### Clase, Players & Series
 
 #### Clase
@@ -48,26 +77,3 @@
 - **ADT:** Automatic Torque Drive Technology
 - **AFT:** Active Feedback-sensing Technology
 - **XPT:** eXtreme Protection Technology
-
-### Legenda Operații
-- **Găurit:** Utilizarea unui instrument pentru a crea găuri circulare în diverse materiale (lemn, metal, zidărie, etc).
-- **Înșurubat:** Procesul de fixare sau desfacere a șuruburilor folosind un șurubelniță manuală sau electrică.
-- **Debitat:** Tăierea materialelor în bucăți sau forme specifice, de obicei cu un fierăstrău sau un polizor.
-- **Frezat:** Crearea de caneluri, margini sau forme complexe în material (precum lemn sau metal) folosind o freză.
-- **Rindeluit:** Îndepărtarea straturilor subțiri de material (de obicei lemn) pentru a obține o suprafață netedă și nivelată.
-- **Șlefuit:** Procesul de netezire a suprafețelor prin abrazare, utilizând hârtie abrazivă sau șmirghel electric.
-- **Demolat:** Distrugerea sau descompunerea structurilor, precum pereți din beton sau cărămidă, folosind un ciocan rotopercutor sau unelte de demolare.
-- **Doborât:** Tăierea și îndepărtarea copacilor sau a ramurilor groase, de obicei cu o drujbă.
-- **Secționat:** Tăierea precisă și controlată a materialelor în secțiuni sau forme specifice.
-- **Fasonat:** Modelarea sau finisarea materialelor pentru a obține o formă sau design specific.
-- **Cepuit:** Tăierea sau sculptarea lemnului într-un mod specific, de obicei pentru îmbinări sau detalii decorative.
-- **Tocat:** Reducerea materialului (de obicei vegetație) în bucăți mici, folosind un tocător.
-- **Tăiat:** Procesul general de separare a materialelor în bucăți mai mici sau forme diferite.
-- **Tuns:** Reducerea lungimii vegetației (precum iarba sau arbuștii) pentru a menține o înfățișare îngrijită.
-- **Scarificat:** Procesul de aerare și îndepărtare a stratului superficial din sol sau gazon.
-- **Defrișat:** Îndepărtarea vegetației dense sau a arbuștilor pentru a curăța un teren.
-- **Evacuat:** Îndepărtarea deșeurilor sau a materialelor nedorite de pe un sit de lucru.
-- **Irigat:** Aplicarea controlată a apei pentru a uda solul sau plantele.
-- **Spălat:** Curățarea suprafețelor sau a obiectelor folosind apă sau soluții de curățare.
-- **Suflat:** Îndepărtarea prafului, frunzelor sau altor deșeuri de pe suprafețe, folosind un suflantă.
-- **Aspirat:** Curățarea prafului și a murdăriei de pe diverse suprafețe sau din spații înguste, folosind un aspirator.
