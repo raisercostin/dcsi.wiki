@@ -76,6 +76,8 @@ Fiecare pas ajuta la filtrarea listei de produse.
 | Corded              | MT Series             | Professional       | -                 | -                | TIDAL           | TE Series
 
 ### Legenda Features
+Tipuri de functionalitati independente de producator pentru ca fiecare are denumirile lui.
+
 #### Makita
 - **BL:** BrushLess (Motor fără perii)
 - **AWS:** Auto-Start Wireless System
