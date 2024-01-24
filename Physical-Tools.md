@@ -1,7 +1,12 @@
-## 
+## Algoritmul de gasire a unui produs
+
 Pentru a alege un produs trebuie sa treci prin cateva etape prin care definesti:
-- activitatile pe care vrei sa le faci si mijloacele - vezi legenda activitati
-- mijloacele - vezi legenda produselor
+1. **activitatile** pe care vrei sa le faci si mijloacele - vezi **legenda activitati si unelte**
+2. **buget si clasa** pt unelte - vezi **legenda clase**
+3. **producator si seria** - bugetul iti va permite doar anumiti producatori si serii de la ei - vezi **legenda Serii**
+4. **features** - vezi **Legenda Features**
+
+Fiecare pas ajuta la filtrarea listei de produse.
 
 ## Legende
 
