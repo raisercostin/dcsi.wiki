@@ -14,3 +14,5 @@ Code transformations are:
 - to classify 
   * merge
   * rebases
+
+Se also changelog - https://keepachangelog.com
