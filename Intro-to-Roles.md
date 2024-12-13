@@ -8,11 +8,8 @@
   - tools:
     - requirements - what, a possible contradictory list of requests/requirements, defines what characteristics a solution should have
     - specification - how, high level
-
      | Domain Functionality   |
-
---------------------------------------
-
+     --------------------------------------
      | Software Functionality |
 
 - a Business Analyst(is a termen from old methodologies) analyse requirements and propose a non technical solution (for the intended business/domain functions) as specification (UI, UX, functionality) - functional concerns
@@ -52,3 +49,7 @@ The team is responsible for self improvement. Team invents/amend/cancel procedur
 
 ## Pair
 - basic form of feedback
+
+## Data Roles
+
+![image](https://github.com/user-attachments/assets/eeec05fe-cfcc-4f3a-96a9-cb6c7fd8a3be)
