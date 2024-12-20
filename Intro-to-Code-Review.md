@@ -3,7 +3,7 @@
 ## Costin's take on this
 
 - Code changes are needed.
-- Is good to have the why (reason for change) in an agreed issue (nor as a comment in a change/pull/merge request, nor in a comment in a chat app as such information is lost).
+- Is good to have the why (reason for change) in an agreed issue (not as a comment in a change/pull/merge request, nor in a comment in a chat app as such information is lost).
 - Several principles come in handy:
   - SRP for the responsibility of the change request - See [[Code-Changes]].
   - Open Closed Principle should guide any non trivial changes.
