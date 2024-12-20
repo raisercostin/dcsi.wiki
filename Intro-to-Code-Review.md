@@ -1,12 +1,21 @@
 # Intro to Code Review
 
+## Code review resouces
+- https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/
+- https://google.github.io/eng-practices/
+  - https://google.github.io/eng-practices/review/reviewer/
+- Respectful Changes - https://chromium.googlesource.com/chromium/src/+/refs/heads/main/docs/cl_respect.md
+- Respectful Code Reviews - https://chromium.googlesource.com/chromium/src/+/refs/heads/main/docs/cr_respect.md
+- https://mrjoelkemp.medium.com/giving-better-code-reviews-16109e0fdd36
+- https://blog.pragmaticengineer.com/pull-request-or-diff-best-practices/
+
+## Concrete advices
 - CR1: An exception should be handled only once. Don't log it and throw again.
 - CR2: Don't swallow exception. At least log it at trace level
   - java: Worst case scenario for handling is `logger.trace("Swallowed error",ex);`
 - CR3: Don't convert an exception to a message and lose the stacktrace
 
-
-# Advices
+## Advices
 Random list of things to review. See also [[Coding Style]] and [[Java Coding Style]]
 - [ ] always use ConstructorInjection - no object build in phases
 - [ ] on collections 
