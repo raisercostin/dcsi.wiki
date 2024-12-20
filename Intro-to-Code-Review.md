@@ -1,5 +1,17 @@
 # Intro to Code Review
 
+## Costin's take on this
+
+- Code changes are needed.
+- Is good to have the why (reason for change) in an agreed issue (nor as a comment in a change/pull/merge request, nor in a comment in a chat app as such information is lost).
+- Several principles come in handy:
+  - SRP for the responsibility of the change request - See [[Code-Changes]].
+  - Open Closed Principle should guide any non trivial changes.
+    - **A bug fix** is an intentional break of OCP possible when all the clients are under control or can be assessed related to the impact. Even then a gradual change with a feature flag is best.
+    - **New features** is not breaking OCP as are extensions.
+  - More complex changes are breaking the OCP and needs more careful investigation.
+- Consider design direction. A design through which the current change is a small step. The Design Direction is not visible and should be explained in the why. But consider that not necessary all steps will be taken to fully implement the change. Add more value first. See the book The Nature of Software Development.
+
 ## Code review resouces
 - https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/
 - https://google.github.io/eng-practices/
