@@ -1,6 +1,6 @@
 # Intro to Code Review
 
-## Costin's take on this
+## Untangled: Code Review
 
 - Code changes are needed.
 - **Issue** - Is good to have the why (reason for change) in an agreed issue (not as a comment in a change/pull/merge request, nor in a comment in a chat app as such information is lost).
