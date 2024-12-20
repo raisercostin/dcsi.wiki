@@ -1,5 +1,6 @@
 # Table of Contents
   * [[Home]]
+  * [[Advices]]
   * [[Development Algorithm]]
   * [[Who]]'s who
   * [[Software Books]]
