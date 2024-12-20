@@ -5,6 +5,7 @@
 - Code changes are needed.
 - **Issue** - Is good to have the why (reason for change) in an agreed issue (not as a comment in a change/pull/merge request, nor in a comment in a chat app as such information is lost).
 - **Test** - The most formal definition of the why is a new test that fails on the current code.
+- **Design Direction** - This concept pays respect to the various forces that influence the shape of the code. You can envision a solution but this is not possible to reach in one step. So then at least you clarify where you want to go and then proceed with first step that adds already value. There is a chance the design will never complete as various forces will show up: other stake holders, other more important changes, new risks and events. The Design Direction is not visible and should be explained in the why. But consider that not necessary all steps will be taken to fully implement the change. Add more value first. See the book The Nature of Software Development.
 - Several principles come in handy:
   - [[SRP (Single Responsibility Principle)|Principles#srp---single-responsibility-principle]] for the responsibility of the change request - See [[Code-Changes]].
   - [[OCP (Open Closed Principle)|Principles#ocp---open-closed-principle]] should guide any non trivial changes.
@@ -13,7 +14,6 @@
     - **A bug fix** is an intentional break of OCP possible when all the clients are under control or can be assessed related to the impact. Even then a gradual change with a feature flag is best. This should happen with minimal coding that pass the test.
     - **New features** is not breaking OCP as are extensions.
   - More complex changes are breaking the OCP and needs more careful investigation.
-- Consider design direction. A design through which the current change is a small step. The Design Direction is not visible and should be explained in the why. But consider that not necessary all steps will be taken to fully implement the change. Add more value first. See the book The Nature of Software Development.
 
 ## Code review resouces
 - https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/
