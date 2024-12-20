@@ -3,11 +3,14 @@
 ## Costin's take on this
 
 - Code changes are needed.
-- Is good to have the why (reason for change) in an agreed issue (not as a comment in a change/pull/merge request, nor in a comment in a chat app as such information is lost).
+- **Issue** - Is good to have the why (reason for change) in an agreed issue (not as a comment in a change/pull/merge request, nor in a comment in a chat app as such information is lost).
+- **Test** - The most formal definition of the why is a new test that fails on the current code.
 - Several principles come in handy:
-  - SRP for the responsibility of the change request - See [[Code-Changes]].
-  - Open Closed Principle should guide any non trivial changes.
-    - **A bug fix** is an intentional break of OCP possible when all the clients are under control or can be assessed related to the impact. Even then a gradual change with a feature flag is best.
+  - [[SRP]] for the responsibility of the change request - See [[Code-Changes]].
+  - [[Open Closed Principle|OCP]] should guide any non trivial changes.
+    - **Pre redesign** is a refactoring based change that tries to keep everything as before. Behaviorally this is as a no-change. Unfortunately we don't have tools now that asses if a change is pure refactoring. Here we must trust the proposal that only such changes where done. All the tests should still pass. If they are high level there should be no reason for them to change.
+    - **Post change redesign** is a refactoring at the end of the passing test where the quality of design is improved. Attention: big **post change redesign** could suffer from over design and a break of [[You aren't gonna need it|YAGNI]] principle.
+    - **A bug fix** is an intentional break of OCP possible when all the clients are under control or can be assessed related to the impact. Even then a gradual change with a feature flag is best. This should happen with minimal coding that pass the test.
     - **New features** is not breaking OCP as are extensions.
   - More complex changes are breaking the OCP and needs more careful investigation.
 - Consider design direction. A design through which the current change is a small step. The Design Direction is not visible and should be explained in the why. But consider that not necessary all steps will be taken to fully implement the change. Add more value first. See the book The Nature of Software Development.
