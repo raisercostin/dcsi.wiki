@@ -15,4 +15,8 @@ Code transformations are:
   * merge
   * rebases
 
-Se also changelog - https://keepachangelog.com
+Se also
+- changelog - https://keepachangelog.com
+- conventional commits - https://www.conventionalcommits.org/en/v1.0.0/#summary
+- https://github.com/conventional-changelog/commitlint/tree/master/%40commitlint/config-conventional
+- https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#type
