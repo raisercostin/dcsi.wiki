@@ -15,6 +15,42 @@ Code transformations are:
   * merge
   * rebases
 
+## Comments
+Clean Code tip: Write clean commit messages
+
+It’s the best tool to document the reason for change in your code.
+
+Here are 5 tips on how I write commits in my team:
+
+1. Explain the WHY
+
+❌ Add endpoint
+✅ Add endpoint to enable users to download purchase history
+
+2. Summarize WHAT the commit does, not HOW it does it:
+
+❌ Changed the button color by updating CSS file 
+✅ Update primary button color for better contrast
+
+3. Use present tense with imperative mood
+
+❌ I have removed
+✅ Remove ...
+
+4. Add link reference to the actual work item
+
+❌ Fix login bug when user is inactive
+✅ d342da: Fix login bug when user is inactive
+
+5. Don’t include file names - they are in the Git details
+❌ Update dependencies in package.json
+✅ Update dependencies to address security vulnerabilities 
+
+Clean commit messages are part of internal software quality.
+
+From https://craftbettersoftware.com/p/write-clean-commit-messages
+###
+
 Se also
 - changelog - https://keepachangelog.com
 - conventional commits - https://www.conventionalcommits.org/en/v1.0.0/#summary
