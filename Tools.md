@@ -212,6 +212,7 @@ PUP - Potentially Unwanted Program (AntiMalware, anti bloatware)
     - ssh
 
 ## OFM - orthodox file manager 
+  - mc tutorial - https://www.youtube.com/watch?v=fJOkuaihAek
   - windows 
     - totalcmd - https://www.ghisler.com/download.htm: `scoop install totalcmder`
       - minimal config
