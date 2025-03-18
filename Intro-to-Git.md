@@ -22,6 +22,19 @@ git config --global pull.rebase true
 
 # Use iso date format YYYY-MM-DD HH:mm:ss +Z: like in 2006-07-03 17:18:43 +0200
 git config --global log.date iso8601
+
+git config --global credential.helper="C:/Users/CostinGrigore/scoop/apps/git/current/mingw64/bin/git-credential-manager.exe"
+git config --global user.name "Costin Grigore"
+git config --global user.email "costin.grigore@regnology.net"
+
+echo windows longpaths
+git config --global core.longpaths true
+--
+
+
+<!--EndFragment-->
+</body>
+</html>
 ```
 
 ### Credentials
