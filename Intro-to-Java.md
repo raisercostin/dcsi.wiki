@@ -1,6 +1,12 @@
 # Quiz
 - https://www.javatpoint.com/core-java-quiz
 
+Fast install
+```
+scoop bucket add java
+scoop install temurin17-jdk
+```
+
 # Official docs
 - https://docs.oracle.com/javase/tutorial/
 - by versions
